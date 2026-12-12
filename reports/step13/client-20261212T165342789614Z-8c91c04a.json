@@ -1,0 +1,21 @@
+{
+  "format": "nimbus-ticket-client-v1",
+  "user": "alice",
+  "action": "prepare",
+  "result": {
+    "proposal_id": "f03c65e4-1e11-49a2-8dce-6404d16fd758",
+    "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+    "version": 2,
+    "content_hash": "548c8b34362cc61a58682a1bf6d1d554f6fa99bb65518bf805ac67e6268644f2",
+    "state": "pending",
+    "service_id": "upload",
+    "subject": "Файл report.csv загружается очень медленно, нужна помощь.",
+    "description": "Файл report.csv загружается очень медленно, нужна помощь.",
+    "priority": "P2",
+    "ticket_id": null,
+    "origin_request_id": null,
+    "created_at": "2026-12-12T16:53:42.785942+00:00",
+    "confirmed_at": null,
+    "last_error": null
+  }
+}

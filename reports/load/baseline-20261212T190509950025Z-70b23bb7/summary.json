@@ -1,0 +1,130 @@
+{
+  "format": "nimbus-load-summary-v1",
+  "config": "baseline",
+  "concurrency": 1,
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220",
+  "mixture_sha256": "2ebf8ec1eef777641cc5738edfd03b98f1b23f31f13f065ae6b8c0902b47a5a8",
+  "expected_requests": 30,
+  "measured_requests": 30,
+  "known_terminal": 30,
+  "execution_complete": true,
+  "success": {
+    "numerator": 30,
+    "denominator": 30,
+    "rate": 1.0
+  },
+  "errors": {
+    "numerator": 0,
+    "denominator": 30,
+    "rate": 0.0
+  },
+  "cancelled": {
+    "numerator": 0,
+    "denominator": 30,
+    "rate": 0.0
+  },
+  "limits": {
+    "numerator": 0,
+    "denominator": 30,
+    "rate": 0.0
+  },
+  "retried_requests": {
+    "numerator": 0,
+    "denominator": 30,
+    "rate": 0.0
+  },
+  "provider_retries": 0,
+  "unknown_outcomes": 0,
+  "http_statuses": {
+    "200": 30
+  },
+  "terminal_reasons": {},
+  "measurement_wall_seconds": 180.11938666700735,
+  "throughput": {
+    "successful_requests_per_second": 0.16655619672668545,
+    "terminal_outcomes_per_second": 0.16655619672668545
+  },
+  "latency_seconds": {
+    "all_known_terminal": {
+      "n": 30,
+      "p50": 4.412944249997963,
+      "p95": 16.668061124990345,
+      "min": 0.7295360419957433,
+      "max": 17.266065916002844,
+      "mean": 5.9685918611668365,
+      "method": "nearest_rank"
+    },
+    "successful": {
+      "n": 30,
+      "p50": 4.412944249997963,
+      "p95": 16.668061124990345,
+      "min": 0.7295360419957433,
+      "max": 17.266065916002844,
+      "mean": 5.9685918611668365,
+      "method": "nearest_rank"
+    },
+    "successful_ttft": {
+      "n": 30,
+      "p50": 2.967089041005238,
+      "p95": 13.380364332988393,
+      "min": 0.515516999992542,
+      "max": 13.77731925000262,
+      "mean": 4.418845191633833,
+      "method": "nearest_rank"
+    },
+    "successful_server": {
+      "n": 30,
+      "p50": 4.4008694179974555,
+      "p95": 16.6516523829996,
+      "min": 0.7191079999975045,
+      "max": 17.255162174998986,
+      "mean": 5.955135405533413,
+      "method": "nearest_rank"
+    },
+    "successful_server_ttft": {
+      "n": 30,
+      "p50": 2.964587835002021,
+      "p95": 13.378575506001653,
+      "min": 0.5138272919975861,
+      "max": 13.77558046500053,
+      "mean": 4.417141270033608,
+      "method": "nearest_rank"
+    },
+    "ttft_missing_successes": 0
+  },
+  "llm": {
+    "reported_attempts_total": 85,
+    "attempt_measurements_present": 30,
+    "attempts_per_user_request": 2.8333333333333335,
+    "reported_input_tokens_total": 148295,
+    "reported_output_tokens_total": 9855,
+    "reported_tokens_per_user_request": 5271.666666666667,
+    "complete_usage_requests": 30,
+    "usage_unknown_or_incomplete_requests": 0
+  },
+  "cost": {
+    "api_billing": {
+      "amount": 0,
+      "currency": "USD",
+      "basis": "local_runtime_no_provider_billing"
+    },
+    "api_billing_per_success": 0,
+    "hardware_and_electricity": {
+      "amount": null,
+      "reason": "not_estimated"
+    }
+  },
+  "measurement_notes": [
+    "Three warmup requests are excluded from these statistics and retained in warmup.jsonl.",
+    "Client TTFT starts at the first nonempty delta.text, never accepted/status/proposal events.",
+    "Successful latency distributions exclude failed/cancelled requests; their counts remain visible.",
+    "Nearest-rank p95 from only 30 outcomes is sensitive to a few observations.",
+    "Closed-loop workers submit the next item after an outcome; fast 429s may drain queued work quickly.",
+    "No load-level retry of 429 or transport failures is performed; agent provider retries are recorded.",
+    "Reported token totals are incomplete whenever provider usage is unavailable; missing is not a measured zero."
+  ],
+  "config_mismatches": [],
+  "missing_request_config": 0,
+  "run_id": "baseline-20261212T190509950025Z-70b23bb7",
+  "warmup_completed": true
+}

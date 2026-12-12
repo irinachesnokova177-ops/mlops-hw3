@@ -1,0 +1,21 @@
+{
+  "format": "nimbus-ticket-client-v1",
+  "user": "alice",
+  "action": "prepare",
+  "result": {
+    "proposal_id": "ba10f49b-fdfb-4858-8bc5-47af5fdf0e23",
+    "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+    "version": 2,
+    "content_hash": "c67a08b608d7d2e1e646c0e26cc457c487891d014a9cc0d37af5f0269f67400f",
+    "state": "pending",
+    "service_id": "upload",
+    "subject": "Проблема только с файлом report.csv. Другие файлы загружаются нормально.",
+    "description": "Проблема только с файлом report.csv. Другие файлы загружаются нормально.",
+    "priority": "P2",
+    "ticket_id": null,
+    "origin_request_id": null,
+    "created_at": "2026-12-12T16:54:47.448070+00:00",
+    "confirmed_at": null,
+    "last_error": null
+  }
+}

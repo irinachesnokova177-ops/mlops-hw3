@@ -1,0 +1,113 @@
+{
+  "data": [
+    {
+      "traceID": "744b1809e5551ef7b0def05f764e3081",
+      "spans": [
+        {
+          "traceID": "744b1809e5551ef7b0def05f764e3081",
+          "spanID": "9b0ceb66c6080a25",
+          "operationName": "proposal.context",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "744b1809e5551ef7b0def05f764e3081",
+              "spanID": "78e5c32c572bc0a0"
+            }
+          ],
+          "startTime": 1797100576751525,
+          "duration": 4283,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.snapshot",
+              "type": "string",
+              "value": "{\"content_hash\":\"c1f0b38374abddc50eb7014ed4ba8a143be90ab01e7750963f92b8429428263d\",\"description\":\"Только image.png загружается медленно; другие файлы загружаются нормально.\",\"dialog_id\":\"60c44717-0fce-469a-82cc-b69080295349\",\"priority\":\"P2\",\"proposal_id\":\"fffa17a7-6d22-478d-aca5-302e29963395\",\"service_id\":\"upload\",\"state\":\"pending\",\"subject\":\"Загрузка image.png\",\"ticket_id\":null,\"version\":2}"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=78e5c32c572bc0a0; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "744b1809e5551ef7b0def05f764e3081",
+          "spanID": "254080678831ae3c",
+          "operationName": "memory",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "744b1809e5551ef7b0def05f764e3081",
+              "spanID": "78e5c32c572bc0a0"
+            }
+          ],
+          "startTime": 1797100576742679,
+          "duration": 8803,
+          "tags": [
+            {
+              "key": "memory.context",
+              "type": "string",
+              "value": "{\"active_count\":0,\"changed_at\":null,\"epoch\":0,\"memories\":[],\"query_truncated\":false}"
+            },
+            {
+              "key": "memory.epoch",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=78e5c32c572bc0a0; skipping clock skew adjustment"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

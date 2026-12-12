@@ -1,0 +1,588 @@
+{
+  "format": "nimbus-document-update-v1",
+  "started_at": "2026-12-12T19:12:32.896765+00:00",
+  "finished_at": "2026-12-12T19:12:49.848244+00:00",
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220",
+  "config": "baseline",
+  "document_id": "TEST-DOC-d37ae784cc72",
+  "source_corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+  "checks": [
+    {
+      "name": "Исходный корпус совпадает с зафиксированным протоколом",
+      "passed": true,
+      "evidence": "result.json"
+    },
+    {
+      "name": "Отдельная БД не содержит тестового документа",
+      "passed": true,
+      "evidence": "before-knowledge.json"
+    },
+    {
+      "name": "SQL: версия 1 активна, её фрагменты сохранены",
+      "passed": true,
+      "evidence": "v1-knowledge.json"
+    },
+    {
+      "name": "v1: нужная версия найдена обычным поиском",
+      "passed": true,
+      "evidence": "search-v1.json"
+    },
+    {
+      "name": "v1: выдача содержит только действующие версии",
+      "passed": true,
+      "evidence": "search-v1.json"
+    },
+    {
+      "name": "v1: поиск использует активированный индекс",
+      "passed": true,
+      "evidence": "search-v1.json"
+    },
+    {
+      "name": "v1: трасса поиска экспортирована",
+      "passed": true,
+      "evidence": "traces/trace-6f9422393f1be2752e7e097c31931b8b.json"
+    },
+    {
+      "name": "SQL: версия 1 устарела, версия 2 активна и имеет новое содержание",
+      "passed": true,
+      "evidence": "v2-knowledge.json"
+    },
+    {
+      "name": "Активный индекс переключился на новую версию корпуса",
+      "passed": true,
+      "evidence": "v2-seed.json; v2-knowledge.json"
+    },
+    {
+      "name": "v2-same-question: нужная версия найдена обычным поиском",
+      "passed": true,
+      "evidence": "search-v2-same-question.json"
+    },
+    {
+      "name": "v2-same-question: выдача содержит только действующие версии",
+      "passed": true,
+      "evidence": "search-v2-same-question.json"
+    },
+    {
+      "name": "v2-same-question: поиск использует активированный индекс",
+      "passed": true,
+      "evidence": "search-v2-same-question.json"
+    },
+    {
+      "name": "v2-same-question: трасса поиска экспортирована",
+      "passed": true,
+      "evidence": "traces/trace-25bb2a7bad3ab9b75be6cb63564a3e9e.json"
+    },
+    {
+      "name": "v2-old-text: нужная версия найдена обычным поиском",
+      "passed": true,
+      "evidence": "search-v2-old-text.json"
+    },
+    {
+      "name": "v2-old-text: выдача содержит только действующие версии",
+      "passed": true,
+      "evidence": "search-v2-old-text.json"
+    },
+    {
+      "name": "v2-old-text: поиск использует активированный индекс",
+      "passed": true,
+      "evidence": "search-v2-old-text.json"
+    },
+    {
+      "name": "v2-old-text: трасса поиска экспортирована",
+      "passed": true,
+      "evidence": "traces/trace-5c5e42f57133dcdb62dc9faf0cf78334.json"
+    },
+    {
+      "name": "Повторный seed возвращает unchanged и прежний индекс",
+      "passed": true,
+      "evidence": "v2-seed.json; repeated-seed.json"
+    },
+    {
+      "name": "Повторный seed не изменил строки документов и число фрагментов",
+      "passed": true,
+      "evidence": "v2-knowledge.json; repeated-knowledge.json"
+    },
+    {
+      "name": "Демонстрация не создавала запросы агента и не вызывала LLM",
+      "passed": true,
+      "evidence": "before-state.json; v1-state.json; v2-state.json; repeated-state.json"
+    },
+    {
+      "name": "Диалоги, память, обращения и операции записи не изменились",
+      "passed": true,
+      "evidence": "before-state.json; repeated-state.json"
+    },
+    {
+      "name": "Исходный корпус для baseline и candidate остался неизменным",
+      "passed": true,
+      "evidence": "result.json"
+    }
+  ],
+  "stages": {
+    "before": {
+      "state_path": "before-state.json",
+      "knowledge_path": "before-knowledge.json",
+      "counts": {
+        "dialogs": 0,
+        "messages": 0,
+        "requests": 0,
+        "memories": 0,
+        "memory_owners": 0,
+        "memory_vectors": 0,
+        "proposals": 0,
+        "ticket_operations": 0,
+        "domain_state": 15,
+        "fault_counters": 0,
+        "indexes": 1,
+        "active_indexes": 1,
+        "tickets": 3,
+        "accounts": 2,
+        "statuses": 6,
+        "identities": 4
+      },
+      "index_totals": {
+        "indexes": 1,
+        "documents": 27,
+        "chunks": 27
+      }
+    },
+    "v1": {
+      "state_path": "v1-state.json",
+      "knowledge_path": "v1-knowledge.json",
+      "counts": {
+        "dialogs": 0,
+        "messages": 0,
+        "requests": 0,
+        "memories": 0,
+        "memory_owners": 0,
+        "memory_vectors": 0,
+        "proposals": 0,
+        "ticket_operations": 0,
+        "domain_state": 15,
+        "fault_counters": 0,
+        "indexes": 2,
+        "active_indexes": 1,
+        "tickets": 3,
+        "accounts": 2,
+        "statuses": 6,
+        "identities": 4
+      },
+      "index_totals": {
+        "indexes": 2,
+        "documents": 55,
+        "chunks": 55
+      }
+    },
+    "v2": {
+      "state_path": "v2-state.json",
+      "knowledge_path": "v2-knowledge.json",
+      "counts": {
+        "dialogs": 0,
+        "messages": 0,
+        "requests": 0,
+        "memories": 0,
+        "memory_owners": 0,
+        "memory_vectors": 0,
+        "proposals": 0,
+        "ticket_operations": 0,
+        "domain_state": 15,
+        "fault_counters": 0,
+        "indexes": 3,
+        "active_indexes": 1,
+        "tickets": 3,
+        "accounts": 2,
+        "statuses": 6,
+        "identities": 4
+      },
+      "index_totals": {
+        "indexes": 3,
+        "documents": 84,
+        "chunks": 84
+      }
+    },
+    "repeated": {
+      "state_path": "repeated-state.json",
+      "knowledge_path": "repeated-knowledge.json",
+      "counts": {
+        "dialogs": 0,
+        "messages": 0,
+        "requests": 0,
+        "memories": 0,
+        "memory_owners": 0,
+        "memory_vectors": 0,
+        "proposals": 0,
+        "ticket_operations": 0,
+        "domain_state": 15,
+        "fault_counters": 0,
+        "indexes": 3,
+        "active_indexes": 1,
+        "tickets": 3,
+        "accounts": 2,
+        "statuses": 6,
+        "identities": 4
+      },
+      "index_totals": {
+        "indexes": 3,
+        "documents": 84,
+        "chunks": 84
+      }
+    }
+  },
+  "trace_exports": [
+    {
+      "label": "v1",
+      "trace_id": "6f9422393f1be2752e7e097c31931b8b",
+      "ok": true,
+      "path": "traces/trace-6f9422393f1be2752e7e097c31931b8b.json",
+      "error": null
+    },
+    {
+      "label": "v2-same-question",
+      "trace_id": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+      "ok": true,
+      "path": "traces/trace-25bb2a7bad3ab9b75be6cb63564a3e9e.json",
+      "error": null
+    },
+    {
+      "label": "v2-old-text",
+      "trace_id": "5c5e42f57133dcdb62dc9faf0cf78334",
+      "ok": true,
+      "path": "traces/trace-5c5e42f57133dcdb62dc9faf0cf78334.json",
+      "error": null
+    }
+  ],
+  "commands": [
+    {
+      "operation": "new_case",
+      "profile": "baseline",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104"
+    },
+    {
+      "operation": "seed_knowledge",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "argv_in_app": [
+        "python",
+        "-m",
+        "app.knowledge",
+        "seed"
+      ],
+      "stdin_path": "corpus-v1.jsonl"
+    },
+    {
+      "operation": "http",
+      "method": "POST",
+      "path": "/knowledge/search",
+      "user": "alice",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "body": {
+        "query": "Сколько дней хранится учебный экспорт тестового проекта «Лазурный компас»?",
+        "top_k": 5
+      }
+    },
+    {
+      "operation": "seed_knowledge",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "argv_in_app": [
+        "python",
+        "-m",
+        "app.knowledge",
+        "seed"
+      ],
+      "stdin_path": "corpus-v2.jsonl"
+    },
+    {
+      "operation": "http",
+      "method": "POST",
+      "path": "/knowledge/search",
+      "user": "alice",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "body": {
+        "query": "Сколько дней хранится учебный экспорт тестового проекта «Лазурный компас»?",
+        "top_k": 5
+      }
+    },
+    {
+      "operation": "http",
+      "method": "POST",
+      "path": "/knowledge/search",
+      "user": "alice",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "body": {
+        "query": "Правило тестового проекта «Лазурный компас»: учебный экспорт хранится 7 дней, затем удаляется. Правило применяется только к синтетическому примеру обновления документа.",
+        "top_k": 5
+      }
+    },
+    {
+      "operation": "seed_knowledge",
+      "database": "hw3_eval_case_6a290c6788f54b6596166104",
+      "argv_in_app": [
+        "python",
+        "-m",
+        "app.knowledge",
+        "seed"
+      ],
+      "stdin_path": "corpus-v2.jsonl"
+    }
+  ],
+  "passed": true,
+  "llm_calls": 0,
+  "error": null,
+  "corpus_copies": {
+    "v1": {
+      "path": "corpus-v1.jsonl",
+      "sha256": "03085b0dbc858b9da3c296ed3b6810618bc0436bcca4d99de79111f21443c57f"
+    },
+    "v2": {
+      "path": "corpus-v2.jsonl",
+      "sha256": "f1a099118278c1cf7a9c71fee01a8f4dcb8d3ba1eeb823d312d2ac8dbf258d89"
+    }
+  },
+  "stack": {
+    "format": "nimbus-evaluation-stack-v1",
+    "project": "nimbus-hw3-eval-f0e719d1",
+    "template_database": "hw3_eval_tpl_faf00285236d7c467b73",
+    "template_fingerprint": "faf00285236d7c467b739dd080693d9caf1a3c2596c51461a506b6f1f1ae71d5",
+    "image_id": "sha256:9af5a6063d4fe834b3b1f6fed1fbc2a7b79e562495f75a79b9a509fe71bb4ed3",
+    "image_tag": "nimbus-hw3-eval:9af5a6063d4fe834b3b1f6fed1fbc2a7b79e562495f75a79b9a509fe71bb4ed3",
+    "source_files": {
+      "data/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+      "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+      "app/model_config.json": "d0bc7407807eaa5353404065341f786d47ab9692f7cee5fe4a3971f97a0af65a",
+      "app/search_config.json": "2a121e9b74563eb8853e18d8bd77c52f2f638f62b3b850f2fa6387cc243afe00"
+    },
+    "model_volume": "mlops-hw3_modeldata",
+    "model_volume_read_only": true,
+    "indexes": [
+      {
+        "namespace": "main",
+        "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+        "corpus_sha256": "929dd59aa69a2f74efe18186b0c39715651052b875e5ce5091e7cdb30c540b79",
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+        "metadata": {
+          "model": {
+            "id": "intfloat/multilingual-e5-small",
+            "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+            "dimensions": 384
+          },
+          "chunks": 27,
+          "documents": 27,
+          "configuration": {
+            "max_top_k": 30,
+            "namespace": "main",
+            "index_format": "pgvector-cosine-exact-v1",
+            "default_top_k": 5,
+            "max_documents": 5000,
+            "config_version": "search-v1",
+            "chunker_version": "chars-token-checked-v1",
+            "max_query_chars": 1000,
+            "chunk_size_chars": 400,
+            "max_corpus_bytes": 8388608,
+            "context_max_chars": 20000,
+            "chunk_overlap_chars": 60,
+            "max_embedding_tokens": 512
+          },
+          "config_version": "search-v1",
+          "current_documents": 22,
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+        }
+      }
+    ],
+    "model_profile": {
+      "schema_version": 1,
+      "source": "ollama_local",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "server_version": "0.40.22",
+      "num_ctx": 16384,
+      "seed": 42
+    },
+    "hardware": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "memory_bytes": 25769803776,
+      "cpu": "Apple M5 Pro"
+    },
+    "base_url": "http://127.0.0.1:9100",
+    "jaeger_url": "http://127.0.0.1:17686"
+  },
+  "database": "hw3_eval_case_6a290c6788f54b6596166104",
+  "server_configuration": {
+    "profile": "baseline",
+    "config_version": "baseline-evaluation-v1",
+    "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082",
+    "configuration": {
+      "config_version": "baseline-evaluation-v1",
+      "prompt_version": "support-tickets-v2",
+      "tool_schema_version": "support-tools-v3",
+      "max_planning_calls": 4,
+      "max_provider_attempts": 8,
+      "max_attempts_per_call": 2,
+      "max_tool_calls": 8,
+      "max_repeated_tool_calls": 2,
+      "request_deadline_seconds": 300,
+      "max_parallel_requests": 4,
+      "max_input_bytes": 13500,
+      "max_history_messages": 16,
+      "max_history_chars": 6000,
+      "max_output_tokens_per_call": 768,
+      "max_answer_chars": 4000,
+      "temperature": 0.2,
+      "pricing": null,
+      "max_tool_result_bytes": 4500,
+      "memory_top_k": 3,
+      "max_memory_context_bytes": 1600,
+      "release_profile": "baseline",
+      "profile_spec_sha256": "62f3ea49cb687e86381fc464d5af26010597ea9bea32132735a441cb6d4bfa31",
+      "prompt_sha256": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+      "tool_schema_sha256": "f2a01de5ba322210b3dfc71974e02a26b3ca48b0ecbc0082a9435c738e17f03c",
+      "memory_configuration": {
+        "config_version": "user-memory-v1",
+        "max_active_memories": 100,
+        "max_key_chars": 80,
+        "max_value_chars": 500,
+        "max_query_chars": 4000,
+        "default_top_k": 3,
+        "max_top_k": 10,
+        "context_max_bytes": 1600,
+        "source_of_truth": "postgresql.agent_memories",
+        "index_policy": "current-owner-version-model-only"
+      },
+      "memory_model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+      "ticket_configuration": {
+        "config_version": "confirmed-tickets-v1",
+        "max_attempts": 2,
+        "deadline_seconds": 12,
+        "http_timeout_seconds": 4,
+        "lease_seconds": 20,
+        "max_parallel_confirmations": 4,
+        "max_response_bytes": 65536,
+        "confirmation_policy": "explicit-proposal-version-content-owner",
+        "external_idempotency": "proposal-id-owner"
+      },
+      "ticket_dialog_protocol": "ticket-dialog-v1",
+      "ticket_dialog_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "review",
+              "revise",
+              "general"
+            ]
+          },
+          "content": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "service_id": {
+                    "type": "string",
+                    "enum": [
+                      "auth",
+                      "upload",
+                      "search"
+                    ]
+                  },
+                  "subject": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 300
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 3000
+                  },
+                  "priority": {
+                    "type": "string",
+                    "enum": [
+                      "P1",
+                      "P2",
+                      "P3"
+                    ]
+                  }
+                },
+                "required": [
+                  "service_id",
+                  "subject",
+                  "description",
+                  "priority"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "operation",
+          "content"
+        ]
+      },
+      "ticket_dialog_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+      "ticket_dialog_prompt_sha256": "7bd8d01e62d300b53bf24c364533fb5ec4ff57d329de124d5a7dcc80ae1ee318",
+      "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082"
+    },
+    "model_profile": {
+      "schema_version": 1,
+      "source": "ollama_local",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "num_ctx": 16384,
+      "seed": 42,
+      "server_version": "0.40.22",
+      "configured_at": "2026-12-12T15:35:33Z",
+      "host_base_url": "http://127.0.0.1:11434",
+      "metadata": {
+        "size_bytes": 2497293803,
+        "capabilities": [
+          "completion",
+          "thinking",
+          "tools"
+        ],
+        "details": {
+          "format": "gguf",
+          "family": "qwen3",
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "model_context_length": 262144,
+        "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+        "show_metadata": {
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "details": {
+            "format": "gguf",
+            "family": "qwen3",
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "model_info": {
+            "general.architecture": "qwen3",
+            "qwen3.context_length": 262144,
+            "qwen3.block_count": 36,
+            "qwen3.embedding_length": 2560,
+            "qwen3.attention.head_count": 32,
+            "qwen3.attention.head_count_kv": 8
+          }
+        }
+      },
+      "hardware": {
+        "system": "Darwin",
+        "machine": "arm64",
+        "os_version": "26.6.2",
+        "memory_bytes": 25769803776,
+        "chip": "Apple M5 Pro"
+      }
+    }
+  },
+  "source_corpus_sha256_after": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+}

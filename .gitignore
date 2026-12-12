@@ -1,0 +1,50 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.local
+scratch/
+
+# >>> NimbusDesk HW3 step14 local state >>>
+.env
+config/eval.env
+config/eval.lock
+config/active.json
+config/experiment.lock.json
+backups/
+__pycache__/
+*.py[cod]
+.venv/
+# <<< NimbusDesk HW3 step14 local state <<<
+
+# Local secrets
+.env
+.env.*
+!.env.example
+/config/eval.env
+*.key
+
+# Local backups and installers
+/backups/
+/nimbus_update.py
+/nimbus_step*_*.py
+
+# Python and macOS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Downloaded models
+/models/
+*.onnx
+*.gguf
+*.safetensors
+
+# Local database files
+*.sqlite
+*.sqlite3

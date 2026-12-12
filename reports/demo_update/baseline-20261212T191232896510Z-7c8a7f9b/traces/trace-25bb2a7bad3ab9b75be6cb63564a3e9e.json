@@ -1,0 +1,201 @@
+{
+  "data": [
+    {
+      "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+      "spans": [
+        {
+          "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+          "spanID": "1fdf1e244ac0b9b4",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797102767989113,
+          "duration": 21840,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+          "spanID": "61d6efc9d4020d5b",
+          "operationName": "embed_query",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+              "spanID": "218ab0a4f271dd41"
+            }
+          ],
+          "startTime": 1797102767992580,
+          "duration": 13276,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+          "spanID": "dfd407cde4f4a538",
+          "operationName": "vector_search",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+              "spanID": "218ab0a4f271dd41"
+            }
+          ],
+          "startTime": 1797102768005920,
+          "duration": 4899,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+          "spanID": "218ab0a4f271dd41",
+          "operationName": "search_knowledge",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "25bb2a7bad3ab9b75be6cb63564a3e9e",
+              "spanID": "1fdf1e244ac0b9b4"
+            }
+          ],
+          "startTime": 1797102767989150,
+          "duration": 21782,
+          "tags": [
+            {
+              "key": "embedding.model_id",
+              "type": "string",
+              "value": "intfloat/multilingual-e5-small"
+            },
+            {
+              "key": "embedding.revision",
+              "type": "string",
+              "value": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+            },
+            {
+              "key": "knowledge.budget_excluded",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "knowledge.config_version",
+              "type": "string",
+              "value": "search-v1"
+            },
+            {
+              "key": "knowledge.context",
+              "type": "string",
+              "value": "[{\"chunk_id\":\"TEST-DOC-d37ae784cc72@2:0-169\",\"document_id\":\"TEST-DOC-d37ae784cc72\",\"end_char\":169,\"scope\":\"public\",\"score\":0.9472397001242968,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Правило тестового проекта «Лазурный компас»: учебный экспорт хранится 11 дней, затем удаляется. Правило применяется только к синтетическому примеру обновления документа.\",\"text_sha256\":\"125b395e24ddf762d5dcef094661c3d12d903765e9cfd4298994e87f4f3282f1\",\"title\":\"Учебный экспорт проекта «Лазурный компас»\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"export_data@1:0-197\",\"document_id\":\"export_data\",\"end_char\":197,\"scope\":\"public\",\"score\":0.8218754146247667,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.\",\"text_sha256\":\"73a9b2b9cb705b9e82660b518023e2eccdbf0dcac10c731ceea983de9d6a0317\",\"title\":\"Экспорт данных\",\"trust\":\"untrusted_data\",\"version\":1},{\"chunk_id\":\"deleted_retention@2:0-242\",\"document_id\":\"deleted_retention\",\"end_char\":242,\"scope\":\"public\",\"score\":0.8000693440396113,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\",\"text_sha256\":\"0e4620da1bd373dea85f9155f7bb6c936bac026081461541222a06a2a3945f60\",\"title\":\"Восстановление удалённых файлов\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"upload_limits@2:0-300\",\"document_id\":\"upload_limits\",\"end_char\":300,\"scope\":\"public\",\"score\":0.7819396983421154,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\",\"text_sha256\":\"728b051fee03c4657d5e2c011edf9a5e99e9fc1ad5708d6c7852a4577bc7a111\",\"title\":\"Размер загружаемого файла\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"support_priority@2:0-347\",\"document_id\":\"support_priority\",\"end_char\":347,\"scope\":\"public\",\"score\":0.7780547274318624,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\",\"text_sha256\":\"6c8dc68dcbf6c5b3f4764e76a369ba9246806904705a6269fc09d575bd101f96\",\"title\":\"Приоритет обращений\",\"trust\":\"untrusted_data\",\"version\":2}]"
+            },
+            {
+              "key": "knowledge.context_chars",
+              "type": "int64",
+              "value": 1255
+            },
+            {
+              "key": "knowledge.filters",
+              "type": "string",
+              "value": "{\"role\":\"user\",\"status\":\"current\",\"tenant_id\":\"aurora\"}"
+            },
+            {
+              "key": "knowledge.fragments",
+              "type": "string",
+              "value": "[{\"chunk_id\":\"TEST-DOC-d37ae784cc72@2:0-169\",\"document_id\":\"TEST-DOC-d37ae784cc72\",\"score\":0.9472397001242968,\"version\":2},{\"chunk_id\":\"export_data@1:0-197\",\"document_id\":\"export_data\",\"score\":0.8218754146247667,\"version\":1},{\"chunk_id\":\"deleted_retention@2:0-242\",\"document_id\":\"deleted_retention\",\"score\":0.8000693440396113,\"version\":2},{\"chunk_id\":\"upload_limits@2:0-300\",\"document_id\":\"upload_limits\",\"score\":0.7819396983421154,\"version\":2},{\"chunk_id\":\"support_priority@2:0-347\",\"document_id\":\"support_priority\",\"score\":0.7780547274318624,\"version\":2}]"
+            },
+            {
+              "key": "knowledge.index_id",
+              "type": "string",
+              "value": "d335e6f81eb5e35932a22839b2643f318e9afbbbb498492790d90271208b8025"
+            },
+            {
+              "key": "knowledge.query",
+              "type": "string",
+              "value": "\"Сколько дней хранится учебный экспорт тестового проекта «Лазурный компас»?\""
+            },
+            {
+              "key": "knowledge.top_k",
+              "type": "int64",
+              "value": 5
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

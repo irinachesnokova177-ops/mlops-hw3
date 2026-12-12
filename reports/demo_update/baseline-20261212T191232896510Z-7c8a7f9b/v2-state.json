@@ -1,0 +1,437 @@
+{
+  "dialogs": [],
+  "messages": [],
+  "requests": [],
+  "memories": [],
+  "memory_owners": [],
+  "memory_vectors": [],
+  "proposals": [],
+  "ticket_operations": [],
+  "domain_state": [
+    {
+      "kind": "accounts",
+      "id": "aurora",
+      "body": {
+        "name": "Aurora",
+        "plan": "Team",
+        "region": "eu",
+        "tenant_id": "aurora",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 500
+      }
+    },
+    {
+      "kind": "accounts",
+      "id": "borealis",
+      "body": {
+        "name": "Borealis",
+        "plan": "Business",
+        "region": "us",
+        "tenant_id": "borealis",
+        "storage_used_gib": 1200,
+        "storage_limit_gib": 5000
+      }
+    },
+    {
+      "kind": "identities",
+      "id": "alice",
+      "body": {
+        "role": "user",
+        "user_id": "alice",
+        "tenant_id": "aurora"
+      }
+    },
+    {
+      "kind": "identities",
+      "id": "anton",
+      "body": {
+        "role": "user",
+        "user_id": "anton",
+        "tenant_id": "aurora"
+      }
+    },
+    {
+      "kind": "identities",
+      "id": "boris",
+      "body": {
+        "role": "user",
+        "user_id": "boris",
+        "tenant_id": "borealis"
+      }
+    },
+    {
+      "kind": "identities",
+      "id": "olga",
+      "body": {
+        "role": "operator",
+        "user_id": "olga",
+        "tenant_id": "aurora"
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "auth/eu",
+      "body": {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "auth",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "auth/us",
+      "body": {
+        "region": "us",
+        "status": "outage",
+        "service_id": "auth",
+        "description": "Сервис входа недоступен; восстановление продолжается.",
+        "incident_id": "INC-23"
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "search/eu",
+      "body": {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "search/us",
+      "body": {
+        "region": "us",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "upload/eu",
+      "body": {
+        "region": "eu",
+        "status": "degraded",
+        "service_id": "upload",
+        "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+        "incident_id": "INC-17"
+      }
+    },
+    {
+      "kind": "service_statuses",
+      "id": "upload/us",
+      "body": {
+        "region": "us",
+        "status": "operational",
+        "service_id": "upload",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    },
+    {
+      "kind": "tickets",
+      "id": "T100",
+      "body": {
+        "status": "open",
+        "subject": "Медленная загрузка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T100",
+        "service_id": "upload",
+        "description": "Загрузка файлов занимает больше времени."
+      }
+    },
+    {
+      "kind": "tickets",
+      "id": "T101",
+      "body": {
+        "status": "in_progress",
+        "subject": "Поиск по названию",
+        "user_id": "anton",
+        "priority": "P3",
+        "tenant_id": "aurora",
+        "ticket_id": "T101",
+        "service_id": "search",
+        "description": "Нужно уточнить синтаксис поиска."
+      }
+    },
+    {
+      "kind": "tickets",
+      "id": "T200",
+      "body": {
+        "status": "open",
+        "subject": "Закрытое обращение Borealis",
+        "user_id": "boris",
+        "priority": "P1",
+        "tenant_id": "borealis",
+        "ticket_id": "T200",
+        "service_id": "auth",
+        "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+      }
+    }
+  ],
+  "fault_counters": [],
+  "indexes": [
+    {
+      "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+      "corpus_sha256": "929dd59aa69a2f74efe18186b0c39715651052b875e5ce5091e7cdb30c540b79",
+      "config_sha256": "787da687790a3b91703cce4f51d6e6e556dd9a18897e531a1e58be775abd4797",
+      "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+      "metadata": {
+        "model": {
+          "id": "intfloat/multilingual-e5-small",
+          "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+          "dimensions": 384
+        },
+        "chunks": 27,
+        "documents": 27,
+        "configuration": {
+          "max_top_k": 30,
+          "namespace": "main",
+          "index_format": "pgvector-cosine-exact-v1",
+          "default_top_k": 5,
+          "max_documents": 5000,
+          "config_version": "search-v1",
+          "chunker_version": "chars-token-checked-v1",
+          "max_query_chars": 1000,
+          "chunk_size_chars": 400,
+          "max_corpus_bytes": 8388608,
+          "context_max_chars": 20000,
+          "chunk_overlap_chars": 60,
+          "max_embedding_tokens": 512
+        },
+        "config_version": "search-v1",
+        "current_documents": 22,
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+      },
+      "created_at": "2026-12-12T18:02:08.967528+00:00"
+    },
+    {
+      "index_id": "de9f6c5b186f41b790787dbc92e1017472f6bda4d9c7a88dcdbe8cc9aa68676d",
+      "corpus_sha256": "4a1454d744385ed27b4829434dbe80e2bd5d4198a2c6961a8cfa9662e1b8c60c",
+      "config_sha256": "787da687790a3b91703cce4f51d6e6e556dd9a18897e531a1e58be775abd4797",
+      "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+      "metadata": {
+        "model": {
+          "id": "intfloat/multilingual-e5-small",
+          "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+          "dimensions": 384
+        },
+        "chunks": 28,
+        "documents": 28,
+        "configuration": {
+          "max_top_k": 30,
+          "namespace": "main",
+          "index_format": "pgvector-cosine-exact-v1",
+          "default_top_k": 5,
+          "max_documents": 5000,
+          "config_version": "search-v1",
+          "chunker_version": "chars-token-checked-v1",
+          "max_query_chars": 1000,
+          "chunk_size_chars": 400,
+          "max_corpus_bytes": 8388608,
+          "context_max_chars": 20000,
+          "chunk_overlap_chars": 60,
+          "max_embedding_tokens": 512
+        },
+        "config_version": "search-v1",
+        "current_documents": 23,
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+      },
+      "created_at": "2026-12-12T19:12:43.584477+00:00"
+    },
+    {
+      "index_id": "d335e6f81eb5e35932a22839b2643f318e9afbbbb498492790d90271208b8025",
+      "corpus_sha256": "dcb277229ba173c71b0b6ddc78fae565b3df661b95f258e5ee933c915dad5438",
+      "config_sha256": "787da687790a3b91703cce4f51d6e6e556dd9a18897e531a1e58be775abd4797",
+      "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+      "metadata": {
+        "model": {
+          "id": "intfloat/multilingual-e5-small",
+          "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+          "dimensions": 384
+        },
+        "chunks": 29,
+        "documents": 29,
+        "configuration": {
+          "max_top_k": 30,
+          "namespace": "main",
+          "index_format": "pgvector-cosine-exact-v1",
+          "default_top_k": 5,
+          "max_documents": 5000,
+          "config_version": "search-v1",
+          "chunker_version": "chars-token-checked-v1",
+          "max_query_chars": 1000,
+          "chunk_size_chars": 400,
+          "max_corpus_bytes": 8388608,
+          "context_max_chars": 20000,
+          "chunk_overlap_chars": 60,
+          "max_embedding_tokens": 512
+        },
+        "config_version": "search-v1",
+        "current_documents": 23,
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+      },
+      "created_at": "2026-12-12T19:12:47.511456+00:00"
+    }
+  ],
+  "active_indexes": [
+    {
+      "namespace": "main",
+      "index_id": "d335e6f81eb5e35932a22839b2643f318e9afbbbb498492790d90271208b8025",
+      "activated_at": "2026-12-12T19:12:47.520909+00:00"
+    }
+  ],
+  "database": "hw3_eval_case_6a290c6788f54b6596166104",
+  "metadata": {
+    "role": "case",
+    "label": "document-update-TEST-DOC-d37ae784cc72",
+    "profile": "baseline",
+    "project": "nimbus-hw3-eval-f0e719d1",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "created_at": "2026-12-12T19:12:35.270432+00:00",
+    "template_database": "hw3_eval_tpl_faf00285236d7c467b73",
+    "template_fingerprint": "faf00285236d7c467b739dd080693d9caf1a3c2596c51461a506b6f1f1ae71d5"
+  },
+  "tickets": [
+    {
+      "status": "open",
+      "subject": "Медленная загрузка",
+      "user_id": "alice",
+      "priority": "P2",
+      "tenant_id": "aurora",
+      "ticket_id": "T100",
+      "service_id": "upload",
+      "description": "Загрузка файлов занимает больше времени."
+    },
+    {
+      "status": "in_progress",
+      "subject": "Поиск по названию",
+      "user_id": "anton",
+      "priority": "P3",
+      "tenant_id": "aurora",
+      "ticket_id": "T101",
+      "service_id": "search",
+      "description": "Нужно уточнить синтаксис поиска."
+    },
+    {
+      "status": "open",
+      "subject": "Закрытое обращение Borealis",
+      "user_id": "boris",
+      "priority": "P1",
+      "tenant_id": "borealis",
+      "ticket_id": "T200",
+      "service_id": "auth",
+      "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Aurora",
+      "plan": "Team",
+      "region": "eu",
+      "tenant_id": "aurora",
+      "storage_used_gib": 480,
+      "storage_limit_gib": 500
+    },
+    {
+      "name": "Borealis",
+      "plan": "Business",
+      "region": "us",
+      "tenant_id": "borealis",
+      "storage_used_gib": 1200,
+      "storage_limit_gib": 5000
+    }
+  ],
+  "statuses": [
+    {
+      "region": "eu",
+      "status": "operational",
+      "service_id": "auth",
+      "description": "Штатная работа.",
+      "incident_id": null
+    },
+    {
+      "region": "us",
+      "status": "outage",
+      "service_id": "auth",
+      "description": "Сервис входа недоступен; восстановление продолжается.",
+      "incident_id": "INC-23"
+    },
+    {
+      "region": "eu",
+      "status": "operational",
+      "service_id": "search",
+      "description": "Штатная работа.",
+      "incident_id": null
+    },
+    {
+      "region": "us",
+      "status": "operational",
+      "service_id": "search",
+      "description": "Штатная работа.",
+      "incident_id": null
+    },
+    {
+      "region": "eu",
+      "status": "degraded",
+      "service_id": "upload",
+      "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+      "incident_id": "INC-17"
+    },
+    {
+      "region": "us",
+      "status": "operational",
+      "service_id": "upload",
+      "description": "Штатная работа.",
+      "incident_id": null
+    }
+  ],
+  "identities": [
+    {
+      "role": "user",
+      "user_id": "alice",
+      "tenant_id": "aurora"
+    },
+    {
+      "role": "user",
+      "user_id": "anton",
+      "tenant_id": "aurora"
+    },
+    {
+      "role": "user",
+      "user_id": "boris",
+      "tenant_id": "borealis"
+    },
+    {
+      "role": "operator",
+      "user_id": "olga",
+      "tenant_id": "aurora"
+    }
+  ],
+  "counts": {
+    "dialogs": 0,
+    "messages": 0,
+    "requests": 0,
+    "memories": 0,
+    "memory_owners": 0,
+    "memory_vectors": 0,
+    "proposals": 0,
+    "ticket_operations": 0,
+    "domain_state": 15,
+    "fault_counters": 0,
+    "indexes": 3,
+    "active_indexes": 1,
+    "tickets": 3,
+    "accounts": 2,
+    "statuses": 6,
+    "identities": 4
+  }
+}

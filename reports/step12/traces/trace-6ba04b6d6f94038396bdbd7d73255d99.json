@@ -1,0 +1,157 @@
+{
+  "data": [
+    {
+      "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+      "spans": [
+        {
+          "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+          "spanID": "9be3bc89eb82a57c",
+          "operationName": "memory.embed_query",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+              "spanID": "ee3bb32e1748e2f5"
+            }
+          ],
+          "startTime": 1797092579737793,
+          "duration": 9441,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+          "spanID": "ee3bb32e1748e2f5",
+          "operationName": "memory.search",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+              "spanID": "2d0b815ceea02ea3"
+            }
+          ],
+          "startTime": 1797092579733932,
+          "duration": 18562,
+          "tags": [
+            {
+              "key": "memory.candidates",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "memory.config_version",
+              "type": "string",
+              "value": "user-memory-v1"
+            },
+            {
+              "key": "memory.context",
+              "type": "string",
+              "value": "[{\"memory_id\":\"9e630111-f2b5-4102-b062-2b5633116ae8\",\"memory_key\":\"check12_02f94d6fe7434b06_client_os\",\"score\":0.9096834713409279,\"value\":\"В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux.\",\"version\":1}]"
+            },
+            {
+              "key": "memory.epoch",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "memory.filters",
+              "type": "string",
+              "value": "{\"deleted\":false,\"model_fingerprint\":\"a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c\",\"tenant_id\":\"aurora\",\"user_id\":\"alice\",\"version\":\"source_equals_vector\"}"
+            },
+            {
+              "key": "memory.model_fingerprint",
+              "type": "string",
+              "value": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+            },
+            {
+              "key": "memory.query",
+              "type": "string",
+              "value": "\"Какую операционную систему предпочитают для инструкций в проверке 02f94d6fe7434b06?\""
+            },
+            {
+              "key": "memory.rejected",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "6ba04b6d6f94038396bdbd7d73255d99",
+          "spanID": "2d0b815ceea02ea3",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797092579733773,
+          "duration": 18745,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

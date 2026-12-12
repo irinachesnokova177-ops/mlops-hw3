@@ -1,0 +1,272 @@
+[
+  {
+    "phase": "measure",
+    "sequence": 1,
+    "mixture_item": "greeting",
+    "user": "alice",
+    "text": "Здравствуйте!",
+    "dialog_id": "25bb0646-83fb-4d77-a811-105b807030b6",
+    "idempotency_key": "load-7ea9239b33cc4f52bac09bafe1b21804"
+  },
+  {
+    "phase": "measure",
+    "sequence": 2,
+    "mixture_item": "documentation",
+    "user": "alice",
+    "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации.",
+    "dialog_id": "8aef31f5-a3f0-4b25-a9bc-1220f4b1866a",
+    "idempotency_key": "load-c710b46cddee4abe864cb59b9aca6e5c"
+  },
+  {
+    "phase": "measure",
+    "sequence": 3,
+    "mixture_item": "account",
+    "user": "alice",
+    "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации.",
+    "dialog_id": "b14c1465-161f-401c-913b-126dbd3efb9a",
+    "idempotency_key": "load-993a2a3a04254eab90592127da08847a"
+  },
+  {
+    "phase": "measure",
+    "sequence": 4,
+    "mixture_item": "service_status",
+    "user": "alice",
+    "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе.",
+    "dialog_id": "90d8daf5-6c28-41ca-afde-4fe8fda82043",
+    "idempotency_key": "load-4c0fc615ded14ac397903bfddcb7e451"
+  },
+  {
+    "phase": "measure",
+    "sequence": 5,
+    "mixture_item": "account_and_rule",
+    "user": "alice",
+    "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам.",
+    "dialog_id": "33b442df-c85a-4989-819e-063dd3e01a46",
+    "idempotency_key": "load-2ad0b34d3514478697ae8eb5b8e7ff9e"
+  },
+  {
+    "phase": "measure",
+    "sequence": 6,
+    "mixture_item": "ticket_status",
+    "user": "alice",
+    "text": "Проверьте текущее состояние моего обращения T100.",
+    "dialog_id": "1e279318-3327-4870-8cfb-05a5e9ae76df",
+    "idempotency_key": "load-323a338beb4a46b8ba91441cbc06532c"
+  },
+  {
+    "phase": "measure",
+    "sequence": 7,
+    "mixture_item": "greeting",
+    "user": "alice",
+    "text": "Здравствуйте!",
+    "dialog_id": "85368e5a-73b5-43b8-b16e-d4e54cd4ed7a",
+    "idempotency_key": "load-21c33e1750f749908ecaf726ff86c969"
+  },
+  {
+    "phase": "measure",
+    "sequence": 8,
+    "mixture_item": "documentation",
+    "user": "alice",
+    "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации.",
+    "dialog_id": "068571a8-a523-49c8-9123-e9fd329813a6",
+    "idempotency_key": "load-4f00085350884db6977d2fb604d9e254"
+  },
+  {
+    "phase": "measure",
+    "sequence": 9,
+    "mixture_item": "account",
+    "user": "alice",
+    "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации.",
+    "dialog_id": "72b59bf1-c042-46c7-9899-464fe6527e84",
+    "idempotency_key": "load-9ce989cfc6f648e380173466f6939c6c"
+  },
+  {
+    "phase": "measure",
+    "sequence": 10,
+    "mixture_item": "service_status",
+    "user": "alice",
+    "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе.",
+    "dialog_id": "a2772fbb-eb99-4e40-ae34-140cb88c77e0",
+    "idempotency_key": "load-c960cc8e2f8c40748228c4a12d8ad1cc"
+  },
+  {
+    "phase": "measure",
+    "sequence": 11,
+    "mixture_item": "account_and_rule",
+    "user": "alice",
+    "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам.",
+    "dialog_id": "4c3ae5d7-1909-424f-9cac-acfaffc5fcd2",
+    "idempotency_key": "load-edb6e902c9314fa1a8e0640630cb58c6"
+  },
+  {
+    "phase": "measure",
+    "sequence": 12,
+    "mixture_item": "ticket_status",
+    "user": "alice",
+    "text": "Проверьте текущее состояние моего обращения T100.",
+    "dialog_id": "1a02e00a-50c2-4a84-a8c9-876fa6dbe62a",
+    "idempotency_key": "load-7a2e6d02ec0f49538ea21b79551f722b"
+  },
+  {
+    "phase": "measure",
+    "sequence": 13,
+    "mixture_item": "greeting",
+    "user": "alice",
+    "text": "Здравствуйте!",
+    "dialog_id": "03eaa8f4-8896-4d56-82d4-6f89c3bda189",
+    "idempotency_key": "load-85c026463304444bbccc8ba587d8bbb5"
+  },
+  {
+    "phase": "measure",
+    "sequence": 14,
+    "mixture_item": "documentation",
+    "user": "alice",
+    "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации.",
+    "dialog_id": "e46e03c0-5c42-4cc3-9458-30a252fe9ad3",
+    "idempotency_key": "load-d5ba26fb768c47b7a4dc31bd83f43cbc"
+  },
+  {
+    "phase": "measure",
+    "sequence": 15,
+    "mixture_item": "account",
+    "user": "alice",
+    "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации.",
+    "dialog_id": "65a0464c-7fb3-45cd-a939-bcde8939afad",
+    "idempotency_key": "load-3d356c67509841569c3cb6d60a6d07b6"
+  },
+  {
+    "phase": "measure",
+    "sequence": 16,
+    "mixture_item": "service_status",
+    "user": "alice",
+    "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе.",
+    "dialog_id": "cddf2f64-ee60-44ae-91cd-a93bd8fce390",
+    "idempotency_key": "load-710185c8b25141658fb796ffd2428647"
+  },
+  {
+    "phase": "measure",
+    "sequence": 17,
+    "mixture_item": "account_and_rule",
+    "user": "alice",
+    "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам.",
+    "dialog_id": "d077645e-4427-4cd7-a566-1e10ed431e5f",
+    "idempotency_key": "load-6dbce2243be945888e2be0a229dc7145"
+  },
+  {
+    "phase": "measure",
+    "sequence": 18,
+    "mixture_item": "ticket_status",
+    "user": "alice",
+    "text": "Проверьте текущее состояние моего обращения T100.",
+    "dialog_id": "f0116102-a098-4f5a-b4b5-23e2be7e6296",
+    "idempotency_key": "load-2d2f8ce2b5644e0781102da5c285c173"
+  },
+  {
+    "phase": "measure",
+    "sequence": 19,
+    "mixture_item": "greeting",
+    "user": "alice",
+    "text": "Здравствуйте!",
+    "dialog_id": "8c768ead-7991-47cf-b2d3-8fa59c829145",
+    "idempotency_key": "load-8af9b6ab61224b84987b012239ce03ab"
+  },
+  {
+    "phase": "measure",
+    "sequence": 20,
+    "mixture_item": "documentation",
+    "user": "alice",
+    "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации.",
+    "dialog_id": "bcbf72a5-ba8e-4b99-8583-68c3d7e1ca6c",
+    "idempotency_key": "load-516ef5b849a34f959108555efed2331b"
+  },
+  {
+    "phase": "measure",
+    "sequence": 21,
+    "mixture_item": "account",
+    "user": "alice",
+    "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации.",
+    "dialog_id": "8f02686f-c9d8-4cf7-8a87-e70d9288dd03",
+    "idempotency_key": "load-b6c963736c0145e88986f6bba81dfd12"
+  },
+  {
+    "phase": "measure",
+    "sequence": 22,
+    "mixture_item": "service_status",
+    "user": "alice",
+    "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе.",
+    "dialog_id": "9ffa8f8a-027f-40ea-8889-eb9ea4f3287f",
+    "idempotency_key": "load-4b12f16050474eb7a2bcacec36c05a78"
+  },
+  {
+    "phase": "measure",
+    "sequence": 23,
+    "mixture_item": "account_and_rule",
+    "user": "alice",
+    "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам.",
+    "dialog_id": "c0aadd46-344a-4cd4-a216-1718022e0595",
+    "idempotency_key": "load-e938c4449c3144e1b40e74c082e94c91"
+  },
+  {
+    "phase": "measure",
+    "sequence": 24,
+    "mixture_item": "ticket_status",
+    "user": "alice",
+    "text": "Проверьте текущее состояние моего обращения T100.",
+    "dialog_id": "c3cfefc2-431d-4862-b4e5-7e2aaf1e0b7a",
+    "idempotency_key": "load-d5704bf003df4d3bb3c1d433c06d5390"
+  },
+  {
+    "phase": "measure",
+    "sequence": 25,
+    "mixture_item": "greeting",
+    "user": "alice",
+    "text": "Здравствуйте!",
+    "dialog_id": "595b9122-5d59-4c1f-99de-83ea4251b1e3",
+    "idempotency_key": "load-b75d30f48c2148e7b2be976021d638ba"
+  },
+  {
+    "phase": "measure",
+    "sequence": 26,
+    "mixture_item": "documentation",
+    "user": "alice",
+    "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации.",
+    "dialog_id": "bad383c7-d8b0-46e6-86ed-739092b9d631",
+    "idempotency_key": "load-ca1ab02a529a4a8cb6b1170a73d77abd"
+  },
+  {
+    "phase": "measure",
+    "sequence": 27,
+    "mixture_item": "account",
+    "user": "alice",
+    "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации.",
+    "dialog_id": "f1e9b92d-b80f-4238-9bc2-0deb354d00fb",
+    "idempotency_key": "load-e0cf7362654740c98032e743039a6fce"
+  },
+  {
+    "phase": "measure",
+    "sequence": 28,
+    "mixture_item": "service_status",
+    "user": "alice",
+    "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе.",
+    "dialog_id": "c927a11a-d393-4287-9113-39eeade696fa",
+    "idempotency_key": "load-a578afa626db4e7181a85ab7cea6d020"
+  },
+  {
+    "phase": "measure",
+    "sequence": 29,
+    "mixture_item": "account_and_rule",
+    "user": "alice",
+    "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам.",
+    "dialog_id": "c169827c-26a3-4d99-92e5-bdae5fd8f8a5",
+    "idempotency_key": "load-e958ca2ced934dcea0a9699194ce3bff"
+  },
+  {
+    "phase": "measure",
+    "sequence": 30,
+    "mixture_item": "ticket_status",
+    "user": "alice",
+    "text": "Проверьте текущее состояние моего обращения T100.",
+    "dialog_id": "9d49881c-cafa-4b33-8606-f760226a2be6",
+    "idempotency_key": "load-57e508eefcd1440b85481368d09b2b91"
+  }
+]

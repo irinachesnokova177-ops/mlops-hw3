@@ -1,0 +1,90 @@
+{
+  "version": "step10-search-v1",
+  "backup_directory": "backups/step10-20261212T133420Z-932c23",
+  "files": {
+    "app/main.py": {
+      "existed": true,
+      "original_sha256": "c84b4f283eed0c2d162f0e506ace68190d668ef1dd780a723080578c1497c6e3",
+      "installed_sha256": "5277e7cfe2e9c33d2b0a98a89ffd30781e03b3db187dfd6b095d98327fcded82",
+      "mode": 420
+    },
+    "Dockerfile": {
+      "existed": true,
+      "original_sha256": "34b60267c3734043d817e982d06691735b8009eb3b172abf86381ad37b12a9f8",
+      "installed_sha256": "38910487428ac48882c64538711ff19b18e0db8e6664d79bf3072d4785f8a2b6",
+      "mode": 420
+    },
+    "compose.yaml": {
+      "existed": true,
+      "original_sha256": "6353ae10563ab5720e1b12e6eb7edcaffe8b35681ce821ebd97687268979ba66",
+      "installed_sha256": "08c3a1e2a79843ddd0e6dbb5ab7c256ec3daa6c8fa4e2d0e48199ddc69e0bfdc",
+      "mode": 420
+    },
+    "Makefile": {
+      "existed": true,
+      "original_sha256": "56be9eb9ae3948be3bff0ca44990912bc62ce623439bb876bd6152bf6d3fd480",
+      "installed_sha256": "55eee964ffe1032bbaa6a9b16b3115523ec6e66ed90a06853a0595bf27d6540d",
+      "mode": 420
+    },
+    "app/embeddings.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "91142c33120838acd60d18e115f69f8438fc7a535cf1151b3304473c7a915280",
+      "mode": 420
+    },
+    "app/model_config.json": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "d0bc7407807eaa5353404065341f786d47ab9692f7cee5fe4a3971f97a0af65a",
+      "mode": 420
+    },
+    "app/knowledge_core.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "ee04ab4b4eeb3feee9a451d94a5a1546e2446ccff821a122ed106f39d1b2fce3",
+      "mode": 420
+    },
+    "app/knowledge.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "b8a84c65807dcb0f6e98b6d1b5dc39b2a173682a7799ca905f7bb8ceecb39a02",
+      "mode": 420
+    },
+    "app/search_config.json": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "2a121e9b74563eb8853e18d8bd77c52f2f638f62b3b850f2fa6387cc243afe00",
+      "mode": 420
+    },
+    "requirements.search.txt": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "b2ad2d3581cd03887e3c1f2f895733f5bc3b4c1f51340f48d0a164610ba1c205",
+      "mode": 420
+    },
+    "tools/check_step10.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "63110becbd34b70a91cff374ef98095990b58a271a89ec19751c21b07a0ac1d3",
+      "mode": 420
+    },
+    "tools/search_knowledge.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "f6c8bb34d7996dc27e063c7f56e0ec0dc76b24c568e530f68dac623364e89ca6",
+      "mode": 420
+    },
+    "tests/test_knowledge_contracts.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "6869da403f1efa6ee5808ae5255e9a81dd2ee1c227653b921ea1c80fce16f936",
+      "mode": 420
+    },
+    "STEP10_README.md": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "3bab4ec1f553f700cb03a6c9f1c8edb740b23d49d4a6bb5644a90dd034850141",
+      "mode": 420
+    }
+  }
+}

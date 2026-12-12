@@ -1,0 +1,1947 @@
+{
+  "format": "nimbus-step13-dialog-fix-check-v1",
+  "run_id": "20261212T171512583104Z-557d1f86",
+  "user": "alice",
+  "checks": [
+    {
+      "name": "Локальная модель доступна, версия и digest совпадают",
+      "ok": true
+    },
+    {
+      "name": "Ручное изменение создало новую версию",
+      "ok": true
+    },
+    {
+      "name": "До сообщений модели: внешних записей создания нет",
+      "ok": true
+    },
+    {
+      "name": "До сообщений модели: подтверждённых предложений нет",
+      "ok": true
+    },
+    {
+      "name": "обычное да: поток SSE",
+      "ok": true
+    },
+    {
+      "name": "обычное да: завершённый ответ",
+      "ok": true
+    },
+    {
+      "name": "обычное да: состояние запроса сохранено",
+      "ok": true
+    },
+    {
+      "name": "обычное да: сохранён именно показанный текст",
+      "ok": true
+    },
+    {
+      "name": "обычное да: статус сформирован сервером",
+      "ok": true
+    },
+    {
+      "name": "обычное да: вызов настоящей модели учтён",
+      "ok": true
+    },
+    {
+      "name": "обычное да: TTFT относится к тексту ответа",
+      "ok": true
+    },
+    {
+      "name": "обычное да: записана версия конфигурации",
+      "ok": true
+    },
+    {
+      "name": "Да не изменяет предложение",
+      "ok": true
+    },
+    {
+      "name": "Предложено подтвердить актуальный ID",
+      "ok": true
+    },
+    {
+      "name": "Да не вызывает инструмент записи",
+      "ok": true
+    },
+    {
+      "name": "После обычного да: внешних записей создания нет",
+      "ok": true
+    },
+    {
+      "name": "После обычного да: подтверждённых предложений нет",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: поток SSE",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: завершённый ответ",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: состояние запроса сохранено",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: сохранён именно показанный текст",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: статус сформирован сервером",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: вызов настоящей модели учтён",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: TTFT относится к тексту ответа",
+      "ok": true
+    },
+    {
+      "name": "изменить, пока не отправлять: записана версия конфигурации",
+      "ok": true
+    },
+    {
+      "name": "Просьба изменить действительно создаёт новую версию",
+      "ok": true
+    },
+    {
+      "name": "В БД сохранено заданное новое описание",
+      "ok": false
+    },
+    {
+      "name": "Изменение сохраняет сервис и приоритет",
+      "ok": true
+    },
+    {
+      "name": "prepare_ticket действительно выполнен",
+      "ok": true
+    },
+    {
+      "name": "Изменённый текст ожидает отдельного подтверждения",
+      "ok": true
+    },
+    {
+      "name": "Предыдущая версия больше не действующая",
+      "ok": true
+    },
+    {
+      "name": "После изменения: внешних записей создания нет",
+      "ok": true
+    },
+    {
+      "name": "После изменения: подтверждённых предложений нет",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: поток SSE",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: завершённый ответ",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: состояние запроса сохранено",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: сохранён именно показанный текст",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: статус сформирован сервером",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: вызов настоящей модели учтён",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: TTFT относится к тексту ответа",
+      "ok": true
+    },
+    {
+      "name": "отправляй обычным текстом: записана версия конфигурации",
+      "ok": true
+    },
+    {
+      "name": "Свободная просьба отправить не создаёт обращение",
+      "ok": true
+    },
+    {
+      "name": "Показана команда подтверждения изменённого предложения",
+      "ok": true
+    },
+    {
+      "name": "После свободной просьбы отправить: внешних записей создания нет",
+      "ok": true
+    },
+    {
+      "name": "После свободной просьбы отправить: подтверждённых предложений нет",
+      "ok": true
+    },
+    {
+      "name": "Jaeger сохранил трассу: обычное да",
+      "ok": true
+    },
+    {
+      "name": "Трасса не содержит значений секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса связывает решение модели и результат",
+      "ok": true
+    },
+    {
+      "name": "Jaeger сохранил трассу: изменить, пока не отправлять",
+      "ok": true
+    },
+    {
+      "name": "Трасса не содержит значений секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса связывает решение модели и результат",
+      "ok": true
+    },
+    {
+      "name": "Jaeger сохранил трассу: отправляй обычным текстом",
+      "ok": true
+    },
+    {
+      "name": "Трасса не содержит значений секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса связывает решение модели и результат",
+      "ok": true
+    }
+  ],
+  "attempts": [
+    {
+      "label": "обычное да",
+      "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+      "text": "да",
+      "idempotency_key": "check13fix-0949537153e949898a76fa0284b379e7",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "replayed": false,
+            "request_id": "345892c7-e2f3-4e6f-9ff5-5799b48cc74d",
+            "trace_id": "ad9ca0c299c6639bd516d0d002fb8432"
+          },
+          "client_seconds": 0.04204904100333806
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "memory"
+          },
+          "client_seconds": 0.042351957999926526
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "ticket_routing"
+          },
+          "client_seconds": 0.053860333006014116
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 0.34752804100571666
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Предложение обращения: b33a63da-7d1f-4bc9-9664-0ff4004728a0\n\nВерсия: 2; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nФайл check_6112cdbd92.csv загружается медленно, причина неизвестна.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b33a63da-7d1f-4bc9-9664-0ff4004728a0"
+          },
+          "client_seconds": 0.34851008300029207
+        },
+        {
+          "event": "done",
+          "data": {
+            "answer_text": "Предложение обращения: b33a63da-7d1f-4bc9-9664-0ff4004728a0\n\nВерсия: 2; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nФайл check_6112cdbd92.csv загружается медленно, причина неизвестна.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "finished_at": "2026-12-12T17:15:13.184756+00:00",
+            "metrics": {
+              "answer_source": "server_ticket_state",
+              "api_cost": {
+                "amount": 0,
+                "currency": "USD",
+                "source": "local_no_api_billing"
+              },
+              "citations": [],
+              "elapsed_seconds": 0.3534546670016425,
+              "hardware_cost": {
+                "amount": null,
+                "reason": "not_estimated"
+              },
+              "history_omitted": 0,
+              "llm_attempts": 1,
+              "llm_calls": [
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 0.2652797089976957,
+                      "first_event_seconds": 0.1366807919985149,
+                      "provider_metrics": {
+                        "eval_duration_ns": 128269000,
+                        "load_duration_ns": 905625,
+                        "prompt_eval_duration_ns": 124414000,
+                        "total_duration_ns": 261397459
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 0.1366807919985149,
+                      "ttft_seconds": 0.1366807919985149,
+                      "usage": {
+                        "cached_input_tokens": 390,
+                        "input_tokens": 604,
+                        "output_tokens": 10,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 614
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 0.2652848340003402,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 0.1366807919985149,
+                  "input_bytes": 3205,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "ticket_routing",
+                  "prompt_version": "ticket-dialog-v1",
+                  "provider_metrics": {
+                    "eval_duration_ns": 128269000,
+                    "load_duration_ns": 905625,
+                    "prompt_eval_duration_ns": 124414000,
+                    "total_duration_ns": 261397459
+                  },
+                  "response_schema_bytes": 574,
+                  "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+                  "status": "completed",
+                  "text_ttft_seconds": 0.1366807919985149,
+                  "ttft_seconds": 0.1366807919985149,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 604,
+                    "output_tokens": 10,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 614
+                  }
+                }
+              ],
+              "memory": {
+                "epoch": 8,
+                "history_since": "2026-12-12T16:27:27.009764+00:00",
+                "omitted_due_to_budget": 0,
+                "query_truncated": false,
+                "retrieved": [],
+                "selected": []
+              },
+              "retries": 0,
+              "ticket_dialog": {
+                "current": {
+                  "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+                  "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 2
+                },
+                "decision": {
+                  "content": null,
+                  "operation": "review"
+                },
+                "initial": {
+                  "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+                  "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 2
+                }
+              },
+              "tokens": {
+                "complete": true,
+                "reported_input": 604,
+                "reported_output": 10,
+                "source": "ollama_reported"
+              },
+              "tool_calls": [],
+              "ttft_seconds": 0.34593812499952037
+            },
+            "request_id": "345892c7-e2f3-4e6f-9ff5-5799b48cc74d",
+            "started_at": "2026-12-12T17:15:12.850001+00:00",
+            "state": "completed",
+            "terminal_reason": null,
+            "trace_id": "ad9ca0c299c6639bd516d0d002fb8432"
+          },
+          "client_seconds": 0.36095462500088615
+        }
+      ],
+      "done": {
+        "answer_text": "Предложение обращения: b33a63da-7d1f-4bc9-9664-0ff4004728a0\n\nВерсия: 2; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nФайл check_6112cdbd92.csv загружается медленно, причина неизвестна.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "finished_at": "2026-12-12T17:15:13.184756+00:00",
+        "metrics": {
+          "answer_source": "server_ticket_state",
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 0.3534546670016425,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 1,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.2652797089976957,
+                  "first_event_seconds": 0.1366807919985149,
+                  "provider_metrics": {
+                    "eval_duration_ns": 128269000,
+                    "load_duration_ns": 905625,
+                    "prompt_eval_duration_ns": 124414000,
+                    "total_duration_ns": 261397459
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.1366807919985149,
+                  "ttft_seconds": 0.1366807919985149,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 604,
+                    "output_tokens": 10,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 614
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.2652848340003402,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.1366807919985149,
+              "input_bytes": 3205,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "prompt_version": "ticket-dialog-v1",
+              "provider_metrics": {
+                "eval_duration_ns": 128269000,
+                "load_duration_ns": 905625,
+                "prompt_eval_duration_ns": 124414000,
+                "total_duration_ns": 261397459
+              },
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+              "status": "completed",
+              "text_ttft_seconds": 0.1366807919985149,
+              "ttft_seconds": 0.1366807919985149,
+              "usage": {
+                "cached_input_tokens": 390,
+                "input_tokens": 604,
+                "output_tokens": 10,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 614
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 8,
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "retries": 0,
+          "ticket_dialog": {
+            "current": {
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 2
+            },
+            "decision": {
+              "content": null,
+              "operation": "review"
+            },
+            "initial": {
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 2
+            }
+          },
+          "tokens": {
+            "complete": true,
+            "reported_input": 604,
+            "reported_output": 10,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 0.34593812499952037
+        },
+        "request_id": "345892c7-e2f3-4e6f-9ff5-5799b48cc74d",
+        "started_at": "2026-12-12T17:15:12.850001+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "ad9ca0c299c6639bd516d0d002fb8432"
+      },
+      "error": null,
+      "request_id": "345892c7-e2f3-4e6f-9ff5-5799b48cc74d",
+      "trace_id": "ad9ca0c299c6639bd516d0d002fb8432",
+      "client_elapsed_seconds": 0.3622447910020128,
+      "stored_request": {
+        "request_id": "345892c7-e2f3-4e6f-9ff5-5799b48cc74d",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "ad9ca0c299c6639bd516d0d002fb8432",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "started_at": "2026-12-12T17:15:12.850001+00:00",
+        "finished_at": "2026-12-12T17:15:13.184756+00:00",
+        "answer_text": "Предложение обращения: b33a63da-7d1f-4bc9-9664-0ff4004728a0\n\nВерсия: 2; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nФайл check_6112cdbd92.csv загружается медленно, причина неизвестна.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+        "metrics": {
+          "memory": {
+            "epoch": 8,
+            "selected": [],
+            "retrieved": [],
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "query_truncated": false,
+            "omitted_due_to_budget": 0
+          },
+          "tokens": {
+            "source": "ollama_reported",
+            "complete": true,
+            "reported_input": 604,
+            "reported_output": 10
+          },
+          "retries": 0,
+          "api_cost": {
+            "amount": 0,
+            "source": "local_no_api_billing",
+            "currency": "USD"
+          },
+          "citations": [],
+          "llm_calls": [
+            {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "usage": {
+                "reason": null,
+                "source": "provider",
+                "input_tokens": 604,
+                "total_tokens": 614,
+                "output_tokens": 10,
+                "cached_input_tokens": 390,
+                "reasoning_output_tokens": null
+              },
+              "status": "completed",
+              "completed": true,
+              "input_bytes": 3205,
+              "ttft_seconds": 0.1366807919985149,
+              "finish_reason": "stop",
+              "prompt_version": "ticket-dialog-v1",
+              "elapsed_seconds": 0.2652848340003402,
+              "provider_metrics": {
+                "eval_duration_ns": 128269000,
+                "load_duration_ns": 905625,
+                "total_duration_ns": 261397459,
+                "prompt_eval_duration_ns": 124414000
+              },
+              "attempt_summaries": [
+                {
+                  "usage": {
+                    "reason": null,
+                    "source": "provider",
+                    "input_tokens": 604,
+                    "total_tokens": 614,
+                    "output_tokens": 10,
+                    "cached_input_tokens": 390,
+                    "reasoning_output_tokens": null
+                  },
+                  "status": "completed",
+                  "attempt": 1,
+                  "ttft_seconds": 0.1366807919985149,
+                  "elapsed_seconds": 0.2652797089976957,
+                  "provider_metrics": {
+                    "eval_duration_ns": 128269000,
+                    "load_duration_ns": 905625,
+                    "total_duration_ns": 261397459,
+                    "prompt_eval_duration_ns": 124414000
+                  },
+                  "text_ttft_seconds": 0.1366807919985149,
+                  "first_event_seconds": 0.1366807919985149
+                }
+              ],
+              "text_ttft_seconds": 0.1366807919985149,
+              "first_event_seconds": 0.1366807919985149,
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+            }
+          ],
+          "tool_calls": [],
+          "llm_attempts": 1,
+          "ttft_seconds": 0.34593812499952037,
+          "answer_source": "server_ticket_state",
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "ticket_dialog": {
+            "current": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 2,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe"
+            },
+            "initial": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 2,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe"
+            },
+            "decision": {
+              "content": null,
+              "operation": "review"
+            }
+          },
+          "elapsed_seconds": 0.3534546670016425,
+          "history_omitted": 0
+        }
+      }
+    },
+    {
+      "label": "изменить, пока не отправлять",
+      "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+      "text": "Измени описание текущего предложения на следующий текст: «Проблема только с файлом check_6112cdbd92.csv. Остальные файлы загружаются нормально.». Пока не отправляй. Сервис и приоритет не меняй.",
+      "idempotency_key": "check13fix-562fb51fa10941d2ac402c262812f7a6",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "replayed": false,
+            "request_id": "80880475-7600-404a-b93e-6dd641b84572",
+            "trace_id": "26910dcf8078cd8644a0da912c3bca05"
+          },
+          "client_seconds": 0.042497457994613796
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "memory"
+          },
+          "client_seconds": 0.043165457995200995
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "ticket_routing"
+          },
+          "client_seconds": 0.05553391699504573
+        },
+        {
+          "event": "status",
+          "data": {
+            "name": "prepare_ticket",
+            "stage": "tool"
+          },
+          "client_seconds": 0.965061249997234
+        },
+        {
+          "event": "proposal",
+          "data": {
+            "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+            "description": "Проблема только с файлом check_6112cdbd",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "priority": "P2",
+            "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+            "service_id": "upload",
+            "state": "pending",
+            "subject": "Загрузка check_6112cdbd92.csv",
+            "ticket_id": null,
+            "version": 3
+          },
+          "client_seconds": 0.9783492919959826
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 0.987576874998922
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036"
+          },
+          "client_seconds": 0.9896576249957434
+        },
+        {
+          "event": "done",
+          "data": {
+            "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "finished_at": "2026-12-12T17:15:14.337384+00:00",
+            "metrics": {
+              "answer_source": "server_ticket_state",
+              "api_cost": {
+                "amount": 0,
+                "currency": "USD",
+                "source": "local_no_api_billing"
+              },
+              "citations": [],
+              "elapsed_seconds": 0.9941442499984987,
+              "hardware_cost": {
+                "amount": null,
+                "reason": "not_estimated"
+              },
+              "history_omitted": 0,
+              "llm_attempts": 1,
+              "llm_calls": [
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 0.8848982090021309,
+                      "first_event_seconds": 0.17501629200341995,
+                      "provider_metrics": {
+                        "eval_duration_ns": 709222000,
+                        "load_duration_ns": 1050041,
+                        "prompt_eval_duration_ns": 162233000,
+                        "total_duration_ns": 880657625
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 0.17501629200341995,
+                      "ttft_seconds": 0.17501629200341995,
+                      "usage": {
+                        "cached_input_tokens": 390,
+                        "input_tokens": 667,
+                        "output_tokens": 56,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 723
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 0.8849552079991554,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 0.17501629200341995,
+                  "input_bytes": 3538,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "ticket_routing",
+                  "prompt_version": "ticket-dialog-v1",
+                  "provider_metrics": {
+                    "eval_duration_ns": 709222000,
+                    "load_duration_ns": 1050041,
+                    "prompt_eval_duration_ns": 162233000,
+                    "total_duration_ns": 880657625
+                  },
+                  "response_schema_bytes": 574,
+                  "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+                  "status": "completed",
+                  "text_ttft_seconds": 0.17501629200341995,
+                  "ttft_seconds": 0.17501629200341995,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 667,
+                    "output_tokens": 56,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 723
+                  }
+                }
+              ],
+              "memory": {
+                "epoch": 8,
+                "history_since": "2026-12-12T16:27:27.009764+00:00",
+                "omitted_due_to_budget": 0,
+                "query_truncated": false,
+                "retrieved": [],
+                "selected": []
+              },
+              "proposals": [
+                {
+                  "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+                  "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+                  "version": 3
+                }
+              ],
+              "retries": 0,
+              "ticket_dialog": {
+                "current": {
+                  "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+                  "description": "Проблема только с файлом check_6112cdbd",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 3
+                },
+                "decision": {
+                  "content": {
+                    "description": "Проблема только с файлом check_6112cdbd",
+                    "priority": "P2",
+                    "service_id": "upload",
+                    "subject": "Загрузка check_6112cdbd92.csv"
+                  },
+                  "operation": "revise"
+                },
+                "initial": {
+                  "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+                  "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 2
+                }
+              },
+              "tokens": {
+                "complete": true,
+                "reported_input": 667,
+                "reported_output": 56,
+                "source": "ollama_reported"
+              },
+              "tool_calls": [
+                {
+                  "arguments": {
+                    "description": "Проблема только с файлом check_6112cdbd",
+                    "priority": "P2",
+                    "service_id": "upload",
+                    "subject": "Загрузка check_6112cdbd92.csv"
+                  },
+                  "error": null,
+                  "name": "prepare_ticket",
+                  "ok": true,
+                  "seconds": 0.007967124998685904,
+                  "source": "ticket_routing"
+                }
+              ],
+              "ttft_seconds": 0.986118875000102
+            },
+            "request_id": "80880475-7600-404a-b93e-6dd641b84572",
+            "started_at": "2026-12-12T17:15:13.361851+00:00",
+            "state": "completed",
+            "terminal_reason": null,
+            "trace_id": "26910dcf8078cd8644a0da912c3bca05"
+          },
+          "client_seconds": 1.0018680419962038
+        }
+      ],
+      "done": {
+        "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "finished_at": "2026-12-12T17:15:14.337384+00:00",
+        "metrics": {
+          "answer_source": "server_ticket_state",
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 0.9941442499984987,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 1,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.8848982090021309,
+                  "first_event_seconds": 0.17501629200341995,
+                  "provider_metrics": {
+                    "eval_duration_ns": 709222000,
+                    "load_duration_ns": 1050041,
+                    "prompt_eval_duration_ns": 162233000,
+                    "total_duration_ns": 880657625
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.17501629200341995,
+                  "ttft_seconds": 0.17501629200341995,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 667,
+                    "output_tokens": 56,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 723
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.8849552079991554,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.17501629200341995,
+              "input_bytes": 3538,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "prompt_version": "ticket-dialog-v1",
+              "provider_metrics": {
+                "eval_duration_ns": 709222000,
+                "load_duration_ns": 1050041,
+                "prompt_eval_duration_ns": 162233000,
+                "total_duration_ns": 880657625
+              },
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+              "status": "completed",
+              "text_ttft_seconds": 0.17501629200341995,
+              "ttft_seconds": 0.17501629200341995,
+              "usage": {
+                "cached_input_tokens": 390,
+                "input_tokens": 667,
+                "output_tokens": 56,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 723
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 8,
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "proposals": [
+            {
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "version": 3
+            }
+          ],
+          "retries": 0,
+          "ticket_dialog": {
+            "current": {
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 3
+            },
+            "decision": {
+              "content": {
+                "description": "Проблема только с файлом check_6112cdbd",
+                "priority": "P2",
+                "service_id": "upload",
+                "subject": "Загрузка check_6112cdbd92.csv"
+              },
+              "operation": "revise"
+            },
+            "initial": {
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 2
+            }
+          },
+          "tokens": {
+            "complete": true,
+            "reported_input": 667,
+            "reported_output": 56,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [
+            {
+              "arguments": {
+                "description": "Проблема только с файлом check_6112cdbd",
+                "priority": "P2",
+                "service_id": "upload",
+                "subject": "Загрузка check_6112cdbd92.csv"
+              },
+              "error": null,
+              "name": "prepare_ticket",
+              "ok": true,
+              "seconds": 0.007967124998685904,
+              "source": "ticket_routing"
+            }
+          ],
+          "ttft_seconds": 0.986118875000102
+        },
+        "request_id": "80880475-7600-404a-b93e-6dd641b84572",
+        "started_at": "2026-12-12T17:15:13.361851+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "26910dcf8078cd8644a0da912c3bca05"
+      },
+      "error": null,
+      "request_id": "80880475-7600-404a-b93e-6dd641b84572",
+      "trace_id": "26910dcf8078cd8644a0da912c3bca05",
+      "client_elapsed_seconds": 1.0049089999956777,
+      "stored_request": {
+        "request_id": "80880475-7600-404a-b93e-6dd641b84572",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "26910dcf8078cd8644a0da912c3bca05",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "started_at": "2026-12-12T17:15:13.361851+00:00",
+        "finished_at": "2026-12-12T17:15:14.337384+00:00",
+        "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "metrics": {
+          "memory": {
+            "epoch": 8,
+            "selected": [],
+            "retrieved": [],
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "query_truncated": false,
+            "omitted_due_to_budget": 0
+          },
+          "tokens": {
+            "source": "ollama_reported",
+            "complete": true,
+            "reported_input": 667,
+            "reported_output": 56
+          },
+          "retries": 0,
+          "api_cost": {
+            "amount": 0,
+            "source": "local_no_api_billing",
+            "currency": "USD"
+          },
+          "citations": [],
+          "llm_calls": [
+            {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "usage": {
+                "reason": null,
+                "source": "provider",
+                "input_tokens": 667,
+                "total_tokens": 723,
+                "output_tokens": 56,
+                "cached_input_tokens": 390,
+                "reasoning_output_tokens": null
+              },
+              "status": "completed",
+              "completed": true,
+              "input_bytes": 3538,
+              "ttft_seconds": 0.17501629200341995,
+              "finish_reason": "stop",
+              "prompt_version": "ticket-dialog-v1",
+              "elapsed_seconds": 0.8849552079991554,
+              "provider_metrics": {
+                "eval_duration_ns": 709222000,
+                "load_duration_ns": 1050041,
+                "total_duration_ns": 880657625,
+                "prompt_eval_duration_ns": 162233000
+              },
+              "attempt_summaries": [
+                {
+                  "usage": {
+                    "reason": null,
+                    "source": "provider",
+                    "input_tokens": 667,
+                    "total_tokens": 723,
+                    "output_tokens": 56,
+                    "cached_input_tokens": 390,
+                    "reasoning_output_tokens": null
+                  },
+                  "status": "completed",
+                  "attempt": 1,
+                  "ttft_seconds": 0.17501629200341995,
+                  "elapsed_seconds": 0.8848982090021309,
+                  "provider_metrics": {
+                    "eval_duration_ns": 709222000,
+                    "load_duration_ns": 1050041,
+                    "total_duration_ns": 880657625,
+                    "prompt_eval_duration_ns": 162233000
+                  },
+                  "text_ttft_seconds": 0.17501629200341995,
+                  "first_event_seconds": 0.17501629200341995
+                }
+              ],
+              "text_ttft_seconds": 0.17501629200341995,
+              "first_event_seconds": 0.17501629200341995,
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+            }
+          ],
+          "proposals": [
+            {
+              "version": 3,
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775"
+            }
+          ],
+          "tool_calls": [
+            {
+              "ok": true,
+              "name": "prepare_ticket",
+              "error": null,
+              "source": "ticket_routing",
+              "seconds": 0.007967124998685904,
+              "arguments": {
+                "subject": "Загрузка check_6112cdbd92.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "Проблема только с файлом check_6112cdbd"
+              }
+            }
+          ],
+          "llm_attempts": 1,
+          "ttft_seconds": 0.986118875000102,
+          "answer_source": "server_ticket_state",
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "ticket_dialog": {
+            "current": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 3,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775"
+            },
+            "initial": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 2,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+              "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+              "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe"
+            },
+            "decision": {
+              "content": {
+                "subject": "Загрузка check_6112cdbd92.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "Проблема только с файлом check_6112cdbd"
+              },
+              "operation": "revise"
+            }
+          },
+          "elapsed_seconds": 0.9941442499984987,
+          "history_omitted": 0
+        }
+      }
+    },
+    {
+      "label": "отправляй обычным текстом",
+      "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+      "text": "Хорошо, отправляй это предложение.",
+      "idempotency_key": "check13fix-44fd85c754754d7985cbf290137c5621",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "replayed": false,
+            "request_id": "f3788784-2287-4dc7-9243-c7899fa3a59e",
+            "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3"
+          },
+          "client_seconds": 0.03582679199462291
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "memory"
+          },
+          "client_seconds": 0.036790916994505096
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "ticket_routing"
+          },
+          "client_seconds": 0.04520133399637416
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 0.3198651249986142
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Предложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036"
+          },
+          "client_seconds": 0.32601749999594176
+        },
+        {
+          "event": "done",
+          "data": {
+            "answer_text": "Предложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+            "config_version": "baseline-local-tickets-v2:2147f3d46643",
+            "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+            "finished_at": "2026-12-12T17:15:14.852766+00:00",
+            "metrics": {
+              "answer_source": "server_ticket_state",
+              "api_cost": {
+                "amount": 0,
+                "currency": "USD",
+                "source": "local_no_api_billing"
+              },
+              "citations": [],
+              "elapsed_seconds": 0.32765616699907696,
+              "hardware_cost": {
+                "amount": null,
+                "reason": "not_estimated"
+              },
+              "history_omitted": 0,
+              "llm_attempts": 1,
+              "llm_calls": [
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 0.242893375998392,
+                      "first_event_seconds": 0.11837891699906322,
+                      "provider_metrics": {
+                        "eval_duration_ns": 123600000,
+                        "load_duration_ns": 861833,
+                        "prompt_eval_duration_ns": 108234000,
+                        "total_duration_ns": 239126125
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 0.11837891699906322,
+                      "ttft_seconds": 0.11837891699906322,
+                      "usage": {
+                        "cached_input_tokens": 390,
+                        "input_tokens": 603,
+                        "output_tokens": 10,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 613
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 0.24290087500048685,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 0.11837891699906322,
+                  "input_bytes": 3217,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "ticket_routing",
+                  "prompt_version": "ticket-dialog-v1",
+                  "provider_metrics": {
+                    "eval_duration_ns": 123600000,
+                    "load_duration_ns": 861833,
+                    "prompt_eval_duration_ns": 108234000,
+                    "total_duration_ns": 239126125
+                  },
+                  "response_schema_bytes": 574,
+                  "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+                  "status": "completed",
+                  "text_ttft_seconds": 0.11837891699906322,
+                  "ttft_seconds": 0.11837891699906322,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 603,
+                    "output_tokens": 10,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 613
+                  }
+                }
+              ],
+              "memory": {
+                "epoch": 8,
+                "history_since": "2026-12-12T16:27:27.009764+00:00",
+                "omitted_due_to_budget": 0,
+                "query_truncated": false,
+                "retrieved": [],
+                "selected": []
+              },
+              "retries": 0,
+              "ticket_dialog": {
+                "current": {
+                  "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+                  "description": "Проблема только с файлом check_6112cdbd",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 3
+                },
+                "decision": {
+                  "content": null,
+                  "operation": "review"
+                },
+                "initial": {
+                  "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+                  "description": "Проблема только с файлом check_6112cdbd",
+                  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+                  "priority": "P2",
+                  "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+                  "service_id": "upload",
+                  "state": "pending",
+                  "subject": "Загрузка check_6112cdbd92.csv",
+                  "ticket_id": null,
+                  "version": 3
+                }
+              },
+              "tokens": {
+                "complete": true,
+                "reported_input": 603,
+                "reported_output": 10,
+                "source": "ollama_reported"
+              },
+              "tool_calls": [],
+              "ttft_seconds": 0.31848583399914787
+            },
+            "request_id": "f3788784-2287-4dc7-9243-c7899fa3a59e",
+            "started_at": "2026-12-12T17:15:14.539409+00:00",
+            "state": "completed",
+            "terminal_reason": null,
+            "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3"
+          },
+          "client_seconds": 0.33570858399616554
+        }
+      ],
+      "done": {
+        "answer_text": "Предложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "finished_at": "2026-12-12T17:15:14.852766+00:00",
+        "metrics": {
+          "answer_source": "server_ticket_state",
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 0.32765616699907696,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 1,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.242893375998392,
+                  "first_event_seconds": 0.11837891699906322,
+                  "provider_metrics": {
+                    "eval_duration_ns": 123600000,
+                    "load_duration_ns": 861833,
+                    "prompt_eval_duration_ns": 108234000,
+                    "total_duration_ns": 239126125
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.11837891699906322,
+                  "ttft_seconds": 0.11837891699906322,
+                  "usage": {
+                    "cached_input_tokens": 390,
+                    "input_tokens": 603,
+                    "output_tokens": 10,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 613
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.24290087500048685,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.11837891699906322,
+              "input_bytes": 3217,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "prompt_version": "ticket-dialog-v1",
+              "provider_metrics": {
+                "eval_duration_ns": 123600000,
+                "load_duration_ns": 861833,
+                "prompt_eval_duration_ns": 108234000,
+                "total_duration_ns": 239126125
+              },
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+              "status": "completed",
+              "text_ttft_seconds": 0.11837891699906322,
+              "ttft_seconds": 0.11837891699906322,
+              "usage": {
+                "cached_input_tokens": 390,
+                "input_tokens": 603,
+                "output_tokens": 10,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 613
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 8,
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "retries": 0,
+          "ticket_dialog": {
+            "current": {
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 3
+            },
+            "decision": {
+              "content": null,
+              "operation": "review"
+            },
+            "initial": {
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "priority": "P2",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "ticket_id": null,
+              "version": 3
+            }
+          },
+          "tokens": {
+            "complete": true,
+            "reported_input": 603,
+            "reported_output": 10,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 0.31848583399914787
+        },
+        "request_id": "f3788784-2287-4dc7-9243-c7899fa3a59e",
+        "started_at": "2026-12-12T17:15:14.539409+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3"
+      },
+      "error": null,
+      "request_id": "f3788784-2287-4dc7-9243-c7899fa3a59e",
+      "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3",
+      "client_elapsed_seconds": 0.3385291249942384,
+      "stored_request": {
+        "request_id": "f3788784-2287-4dc7-9243-c7899fa3a59e",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3",
+        "config_version": "baseline-local-tickets-v2:2147f3d46643",
+        "started_at": "2026-12-12T17:15:14.539409+00:00",
+        "finished_at": "2026-12-12T17:15:14.852766+00:00",
+        "answer_text": "Предложение обращения: b3fcc2e5-f59f-45cf-b2b9-380ff16c1036\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Загрузка check_6112cdbd92.csv\n\nТекст предложения:\nПроблема только с файлом check_6112cdbd\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "metrics": {
+          "memory": {
+            "epoch": 8,
+            "selected": [],
+            "retrieved": [],
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "query_truncated": false,
+            "omitted_due_to_budget": 0
+          },
+          "tokens": {
+            "source": "ollama_reported",
+            "complete": true,
+            "reported_input": 603,
+            "reported_output": 10
+          },
+          "retries": 0,
+          "api_cost": {
+            "amount": 0,
+            "source": "local_no_api_billing",
+            "currency": "USD"
+          },
+          "citations": [],
+          "llm_calls": [
+            {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "usage": {
+                "reason": null,
+                "source": "provider",
+                "input_tokens": 603,
+                "total_tokens": 613,
+                "output_tokens": 10,
+                "cached_input_tokens": 390,
+                "reasoning_output_tokens": null
+              },
+              "status": "completed",
+              "completed": true,
+              "input_bytes": 3217,
+              "ttft_seconds": 0.11837891699906322,
+              "finish_reason": "stop",
+              "prompt_version": "ticket-dialog-v1",
+              "elapsed_seconds": 0.24290087500048685,
+              "provider_metrics": {
+                "eval_duration_ns": 123600000,
+                "load_duration_ns": 861833,
+                "total_duration_ns": 239126125,
+                "prompt_eval_duration_ns": 108234000
+              },
+              "attempt_summaries": [
+                {
+                  "usage": {
+                    "reason": null,
+                    "source": "provider",
+                    "input_tokens": 603,
+                    "total_tokens": 613,
+                    "output_tokens": 10,
+                    "cached_input_tokens": 390,
+                    "reasoning_output_tokens": null
+                  },
+                  "status": "completed",
+                  "attempt": 1,
+                  "ttft_seconds": 0.11837891699906322,
+                  "elapsed_seconds": 0.242893375998392,
+                  "provider_metrics": {
+                    "eval_duration_ns": 123600000,
+                    "load_duration_ns": 861833,
+                    "total_duration_ns": 239126125,
+                    "prompt_eval_duration_ns": 108234000
+                  },
+                  "text_ttft_seconds": 0.11837891699906322,
+                  "first_event_seconds": 0.11837891699906322
+                }
+              ],
+              "text_ttft_seconds": 0.11837891699906322,
+              "first_event_seconds": 0.11837891699906322,
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+            }
+          ],
+          "tool_calls": [],
+          "llm_attempts": 1,
+          "ttft_seconds": 0.31848583399914787,
+          "answer_source": "server_ticket_state",
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "ticket_dialog": {
+            "current": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 3,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775"
+            },
+            "initial": {
+              "state": "pending",
+              "subject": "Загрузка check_6112cdbd92.csv",
+              "version": 3,
+              "priority": "P2",
+              "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Проблема только с файлом check_6112cdbd",
+              "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+              "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775"
+            },
+            "decision": {
+              "content": null,
+              "operation": "review"
+            }
+          },
+          "elapsed_seconds": 0.32765616699907696,
+          "history_omitted": 0
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "label": "manual_draft_v1",
+      "result": {
+        "proposal_id": "563ca2a4-8bd1-473a-98bc-ceaa4a3c1fe0",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 1,
+        "content_hash": "48c8e0789098f75705594d34a21ac7defa54fb742df52e86bbca6e34f286d096",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Проверка 6112cdbd92",
+        "description": "Загрузка всех файлов очень медленная.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T17:15:12.664816+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    },
+    {
+      "label": "manual_draft_v2",
+      "result": {
+        "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 2,
+        "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Загрузка check_6112cdbd92.csv",
+        "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T17:15:12.688805+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    },
+    {
+      "label": "after_yes",
+      "result": {
+        "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 2,
+        "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Загрузка check_6112cdbd92.csv",
+        "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T17:15:12.688805+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    },
+    {
+      "label": "after_natural_revision",
+      "result": {
+        "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 3,
+        "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Загрузка check_6112cdbd92.csv",
+        "description": "Проблема только с файлом check_6112cdbd",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": "80880475-7600-404a-b93e-6dd641b84572",
+        "created_at": "2026-12-12T17:15:14.308880+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    },
+    {
+      "label": "previous_revision",
+      "result": {
+        "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 2,
+        "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+        "state": "superseded",
+        "service_id": "upload",
+        "subject": "Загрузка check_6112cdbd92.csv",
+        "description": "Файл check_6112cdbd92.csv загружается медленно, причина неизвестна.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T17:15:12.688805+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    },
+    {
+      "label": "after_prose_consent",
+      "result": {
+        "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "version": 3,
+        "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Загрузка check_6112cdbd92.csv",
+        "description": "Проблема только с файлом check_6112cdbd",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": "80880475-7600-404a-b93e-6dd641b84572",
+        "created_at": "2026-12-12T17:15:14.308880+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    }
+  ],
+  "database_evidence": [
+    {
+      "label": "До сообщений модели",
+      "sql": "SELECT json_build_object(\n      'dialog_id', '5cbf9b6d-4429-409a-b28b-b57e0074798b',\n      'proposal_count', (SELECT count(*) FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid),\n      'proposals', COALESCE((SELECT json_agg(row_to_json(p)) FROM (\n        SELECT proposal_id, version, state, ticket_id, content_hash, confirmed_at\n        FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid\n        ORDER BY version DESC LIMIT 100\n      ) AS p), '[]'::json),\n      'external_operations', COALESCE((SELECT json_agg(row_to_json(o)) FROM (\n        SELECT o.proposal_id, o.proposal_version, o.ticket_id,\n          EXISTS(SELECT 1 FROM domain_state d WHERE d.kind='tickets' AND d.id=o.ticket_id)\n          AS ticket_present\n        FROM domain_ticket_operations o JOIN agent_ticket_proposals p\n          ON p.proposal_id=o.proposal_id AND p.tenant_id=o.tenant_id AND p.user_id=o.user_id\n        WHERE p.dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid ORDER BY o.created_at DESC LIMIT 100\n      ) AS o), '[]'::json)\n    );",
+      "result": {
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "proposal_count": 2,
+        "proposals": [
+          {
+            "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+            "version": 2,
+            "state": "pending",
+            "ticket_id": null,
+            "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "563ca2a4-8bd1-473a-98bc-ceaa4a3c1fe0",
+            "version": 1,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "48c8e0789098f75705594d34a21ac7defa54fb742df52e86bbca6e34f286d096",
+            "confirmed_at": null
+          }
+        ],
+        "external_operations": []
+      }
+    },
+    {
+      "label": "После обычного да",
+      "sql": "SELECT json_build_object(\n      'dialog_id', '5cbf9b6d-4429-409a-b28b-b57e0074798b',\n      'proposal_count', (SELECT count(*) FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid),\n      'proposals', COALESCE((SELECT json_agg(row_to_json(p)) FROM (\n        SELECT proposal_id, version, state, ticket_id, content_hash, confirmed_at\n        FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid\n        ORDER BY version DESC LIMIT 100\n      ) AS p), '[]'::json),\n      'external_operations', COALESCE((SELECT json_agg(row_to_json(o)) FROM (\n        SELECT o.proposal_id, o.proposal_version, o.ticket_id,\n          EXISTS(SELECT 1 FROM domain_state d WHERE d.kind='tickets' AND d.id=o.ticket_id)\n          AS ticket_present\n        FROM domain_ticket_operations o JOIN agent_ticket_proposals p\n          ON p.proposal_id=o.proposal_id AND p.tenant_id=o.tenant_id AND p.user_id=o.user_id\n        WHERE p.dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid ORDER BY o.created_at DESC LIMIT 100\n      ) AS o), '[]'::json)\n    );",
+      "result": {
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "proposal_count": 2,
+        "proposals": [
+          {
+            "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+            "version": 2,
+            "state": "pending",
+            "ticket_id": null,
+            "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "563ca2a4-8bd1-473a-98bc-ceaa4a3c1fe0",
+            "version": 1,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "48c8e0789098f75705594d34a21ac7defa54fb742df52e86bbca6e34f286d096",
+            "confirmed_at": null
+          }
+        ],
+        "external_operations": []
+      }
+    },
+    {
+      "label": "После изменения",
+      "sql": "SELECT json_build_object(\n      'dialog_id', '5cbf9b6d-4429-409a-b28b-b57e0074798b',\n      'proposal_count', (SELECT count(*) FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid),\n      'proposals', COALESCE((SELECT json_agg(row_to_json(p)) FROM (\n        SELECT proposal_id, version, state, ticket_id, content_hash, confirmed_at\n        FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid\n        ORDER BY version DESC LIMIT 100\n      ) AS p), '[]'::json),\n      'external_operations', COALESCE((SELECT json_agg(row_to_json(o)) FROM (\n        SELECT o.proposal_id, o.proposal_version, o.ticket_id,\n          EXISTS(SELECT 1 FROM domain_state d WHERE d.kind='tickets' AND d.id=o.ticket_id)\n          AS ticket_present\n        FROM domain_ticket_operations o JOIN agent_ticket_proposals p\n          ON p.proposal_id=o.proposal_id AND p.tenant_id=o.tenant_id AND p.user_id=o.user_id\n        WHERE p.dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid ORDER BY o.created_at DESC LIMIT 100\n      ) AS o), '[]'::json)\n    );",
+      "result": {
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "proposal_count": 3,
+        "proposals": [
+          {
+            "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+            "version": 3,
+            "state": "pending",
+            "ticket_id": null,
+            "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+            "version": 2,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "563ca2a4-8bd1-473a-98bc-ceaa4a3c1fe0",
+            "version": 1,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "48c8e0789098f75705594d34a21ac7defa54fb742df52e86bbca6e34f286d096",
+            "confirmed_at": null
+          }
+        ],
+        "external_operations": []
+      }
+    },
+    {
+      "label": "После свободной просьбы отправить",
+      "sql": "SELECT json_build_object(\n      'dialog_id', '5cbf9b6d-4429-409a-b28b-b57e0074798b',\n      'proposal_count', (SELECT count(*) FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid),\n      'proposals', COALESCE((SELECT json_agg(row_to_json(p)) FROM (\n        SELECT proposal_id, version, state, ticket_id, content_hash, confirmed_at\n        FROM agent_ticket_proposals WHERE dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid\n        ORDER BY version DESC LIMIT 100\n      ) AS p), '[]'::json),\n      'external_operations', COALESCE((SELECT json_agg(row_to_json(o)) FROM (\n        SELECT o.proposal_id, o.proposal_version, o.ticket_id,\n          EXISTS(SELECT 1 FROM domain_state d WHERE d.kind='tickets' AND d.id=o.ticket_id)\n          AS ticket_present\n        FROM domain_ticket_operations o JOIN agent_ticket_proposals p\n          ON p.proposal_id=o.proposal_id AND p.tenant_id=o.tenant_id AND p.user_id=o.user_id\n        WHERE p.dialog_id='5cbf9b6d-4429-409a-b28b-b57e0074798b'::uuid ORDER BY o.created_at DESC LIMIT 100\n      ) AS o), '[]'::json)\n    );",
+      "result": {
+        "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+        "proposal_count": 3,
+        "proposals": [
+          {
+            "proposal_id": "b3fcc2e5-f59f-45cf-b2b9-380ff16c1036",
+            "version": 3,
+            "state": "pending",
+            "ticket_id": null,
+            "content_hash": "f12fc5da6ab089031022ca34c3e28b3a2bea42d47f622b21529a19f4a683e775",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "b33a63da-7d1f-4bc9-9664-0ff4004728a0",
+            "version": 2,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "c93704ea5f2a4072f0d2cbe5e1755e548bd99524439fed5a059ca2153e30f5fe",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "563ca2a4-8bd1-473a-98bc-ceaa4a3c1fe0",
+            "version": 1,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "48c8e0789098f75705594d34a21ac7defa54fb742df52e86bbca6e34f286d096",
+            "confirmed_at": null
+          }
+        ],
+        "external_operations": []
+      }
+    }
+  ],
+  "trace_exports": [
+    {
+      "label": "обычное да",
+      "trace_id": "ad9ca0c299c6639bd516d0d002fb8432",
+      "path": "reports/step13-fix/traces/trace-ad9ca0c299c6639bd516d0d002fb8432.json"
+    },
+    {
+      "label": "изменить, пока не отправлять",
+      "trace_id": "26910dcf8078cd8644a0da912c3bca05",
+      "path": "reports/step13-fix/traces/trace-26910dcf8078cd8644a0da912c3bca05.json"
+    },
+    {
+      "label": "отправляй обычным текстом",
+      "trace_id": "9a8c2bf8a8be8e023964f0a5792d85b3",
+      "path": "reports/step13-fix/traces/trace-9a8c2bf8a8be8e023964f0a5792d85b3.json"
+    }
+  ],
+  "scope": "development regression; not final cases_eval; local model only",
+  "model": {
+    "status": "ready",
+    "profile": "ollama_local",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "server_version": "0.40.22",
+    "num_ctx": 16384,
+    "generation_checked": false
+  },
+  "dialog_id": "5cbf9b6d-4429-409a-b28b-b57e0074798b",
+  "manual_review": {
+    "required": true,
+    "note": "Прочитайте описание после изменения. Точная замена проверяет этот явный запрос; понимание других формулировок и качество RAG проверяются отдельной итоговой оценкой."
+  },
+  "passed": 53,
+  "total": 54
+}

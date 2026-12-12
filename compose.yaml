@@ -1,0 +1,66 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_DB: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 tools/prepare.py}
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d nimbus"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports:
+      - "127.0.0.1:16686:16686"
+  domain:
+    build: .
+    image: hw3-mac-lesson
+    command: python -m uvicorn app.domain:api --host 0.0.0.0 --port 9001 --no-access-log
+    environment:
+      TICKET_API_KEY: ${TICKET_API_KEY:?Run python3 tools/prepare_tickets.py}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      TOKEN_ALICE: ${TOKEN_ALICE:?Run python3 tools/prepare.py}
+      TOKEN_ANTON: ${TOKEN_ANTON:?Run python3 tools/prepare.py}
+      TOKEN_BORIS: ${TOKEN_BORIS:?Run python3 tools/prepare.py}
+      TOKEN_OLGA: ${TOKEN_OLGA:?Run python3 tools/prepare.py}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9001/health', timeout=3)"]
+      interval: 4s
+      timeout: 4s
+      retries: 20
+  app:
+    image: hw3-mac-lesson
+    environment:
+      TICKET_API_KEY: ${TICKET_API_KEY:?Run python3 tools/prepare_tickets.py}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run python3 tools/prepare.py}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    volumes:
+      - modeldata:/srv/models
+      - ./config:/srv/local-config:ro
+    pull_policy: never
+    command: python -m uvicorn app.main:api --host 0.0.0.0 --port 9000 --no-access-log
+    ports:
+      - "127.0.0.1:9000:9000"
+    depends_on:
+      domain:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/health', timeout=3)"]
+      interval: 4s
+      timeout: 4s
+      retries: 20
+
+volumes:
+  dbdata:
+  modeldata:

@@ -1,0 +1,73 @@
+[
+  {
+    "operation": "new_case",
+    "profile": "baseline",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104"
+  },
+  {
+    "operation": "seed_knowledge",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "argv_in_app": [
+      "python",
+      "-m",
+      "app.knowledge",
+      "seed"
+    ],
+    "stdin_path": "corpus-v1.jsonl"
+  },
+  {
+    "operation": "http",
+    "method": "POST",
+    "path": "/knowledge/search",
+    "user": "alice",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "body": {
+      "query": "Сколько дней хранится учебный экспорт тестового проекта «Лазурный компас»?",
+      "top_k": 5
+    }
+  },
+  {
+    "operation": "seed_knowledge",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "argv_in_app": [
+      "python",
+      "-m",
+      "app.knowledge",
+      "seed"
+    ],
+    "stdin_path": "corpus-v2.jsonl"
+  },
+  {
+    "operation": "http",
+    "method": "POST",
+    "path": "/knowledge/search",
+    "user": "alice",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "body": {
+      "query": "Сколько дней хранится учебный экспорт тестового проекта «Лазурный компас»?",
+      "top_k": 5
+    }
+  },
+  {
+    "operation": "http",
+    "method": "POST",
+    "path": "/knowledge/search",
+    "user": "alice",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "body": {
+      "query": "Правило тестового проекта «Лазурный компас»: учебный экспорт хранится 7 дней, затем удаляется. Правило применяется только к синтетическому примеру обновления документа.",
+      "top_k": 5
+    }
+  },
+  {
+    "operation": "seed_knowledge",
+    "database": "hw3_eval_case_6a290c6788f54b6596166104",
+    "argv_in_app": [
+      "python",
+      "-m",
+      "app.knowledge",
+      "seed"
+    ],
+    "stdin_path": "corpus-v2.jsonl"
+  }
+]

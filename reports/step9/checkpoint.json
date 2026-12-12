@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-12T13:11:31.784978+00:00",
+  "fixtures": {
+    "alice": {
+      "dialog_id": "5213e5ac-3548-4416-a3ca-140ce770e13e",
+      "title": "Шаг 9 / alice / cbcbfa1b06",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "messages": [
+        {
+          "message_id": "c817bcf6-37c0-4a9f-958c-c5bf1a47272c",
+          "sequence": 1,
+          "text": "Проверка шага 9: первое сообщение."
+        },
+        {
+          "message_id": "f89425ce-4014-40d9-b9a1-99d21c3d7f9f",
+          "sequence": 2,
+          "text": "Проверка шага 9: второе сообщение."
+        }
+      ]
+    },
+    "boris": {
+      "dialog_id": "fec9cd42-5e48-4290-808b-045c56932c42",
+      "title": "Шаг 9 / boris / cbcbfa1b06",
+      "user_id": "boris",
+      "tenant_id": "borealis",
+      "messages": [
+        {
+          "message_id": "8969739d-d4e7-4103-9272-bdece77176c6",
+          "sequence": 3,
+          "text": "Проверка шага 9: сообщение другого пользователя."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "unchanged",
+  "namespace": "main",
+  "index_id": "d335e6f81eb5e35932a22839b2643f318e9afbbbb498492790d90271208b8025",
+  "model": {
+    "id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimensions": 384
+  },
+  "chunks": 29,
+  "documents": 29,
+  "configuration": {
+    "max_top_k": 30,
+    "namespace": "main",
+    "index_format": "pgvector-cosine-exact-v1",
+    "default_top_k": 5,
+    "max_documents": 5000,
+    "config_version": "search-v1",
+    "chunker_version": "chars-token-checked-v1",
+    "max_query_chars": 1000,
+    "chunk_size_chars": 400,
+    "max_corpus_bytes": 8388608,
+    "context_max_chars": 20000,
+    "chunk_overlap_chars": 60,
+    "max_embedding_tokens": 512
+  },
+  "config_version": "search-v1",
+  "current_documents": 23,
+  "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+}

@@ -1,0 +1,1701 @@
+{
+  "format": "nimbus-cli-v1",
+  "started_at": "2026-12-12T16:53:25.956431+00:00",
+  "user": "alice",
+  "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+  "idempotency_key": "2b4ade4881e24367b19a3ee730c73f27",
+  "text": "Подготовь обращение в поддержку по сервису upload: файл report.csv загружается очень медленно, нужна помощь. Пока не отправляй.",
+  "events": [
+    {
+      "elapsed_seconds": 0.038630959003057797,
+      "event": "accepted",
+      "data": {
+        "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+        "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+        "replayed": false,
+        "request_id": "30514298-d1b6-4814-8d42-7413feba19d8",
+        "trace_id": "9170a7f3a38c61576b11a43e45fe28c7"
+      }
+    },
+    {
+      "elapsed_seconds": 0.03937783400033368,
+      "event": "status",
+      "data": {
+        "stage": "memory"
+      }
+    },
+    {
+      "elapsed_seconds": 0.052073792001465335,
+      "event": "status",
+      "data": {
+        "stage": "planning",
+        "step": 1
+      }
+    },
+    {
+      "elapsed_seconds": 3.3053454170003533,
+      "event": "status",
+      "data": {
+        "name": "prepare_ticket",
+        "stage": "tool"
+      }
+    },
+    {
+      "elapsed_seconds": 3.322706750004727,
+      "event": "proposal",
+      "data": {
+        "confirmed_at": null,
+        "content_hash": "ca0fb93b72e9e02c0d9beeb36fa53697ea2930b90e484f6314038e77f24f8990",
+        "created_at": "2026-12-12T16:53:29.275856+00:00",
+        "description": "Файл report.csv загружается очень медленно. Просим помощи в ускорении процесса загрузки или выяснении причин задержки.",
+        "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+        "last_error": null,
+        "origin_request_id": "30514298-d1b6-4814-8d42-7413feba19d8",
+        "priority": "P2",
+        "proposal_id": "e7c64098-f682-4272-b92d-d8639ba7067a",
+        "service_id": "upload",
+        "state": "pending",
+        "subject": "Медленная загрузка файла report.csv",
+        "ticket_id": null,
+        "version": 1
+      }
+    },
+    {
+      "elapsed_seconds": 3.3257193340032245,
+      "event": "status",
+      "data": {
+        "stage": "planning",
+        "step": 2
+      }
+    },
+    {
+      "elapsed_seconds": 6.162929709003947,
+      "event": "status",
+      "data": {
+        "stage": "answer"
+      }
+    },
+    {
+      "elapsed_seconds": 6.551933167000243,
+      "event": "delta",
+      "data": {
+        "text": "Об"
+      }
+    },
+    {
+      "elapsed_seconds": 6.565751084002841,
+      "event": "delta",
+      "data": {
+        "text": "ращ"
+      }
+    },
+    {
+      "elapsed_seconds": 6.579475792001176,
+      "event": "delta",
+      "data": {
+        "text": "ение"
+      }
+    },
+    {
+      "elapsed_seconds": 6.592478584003402,
+      "event": "delta",
+      "data": {
+        "text": " в"
+      }
+    },
+    {
+      "elapsed_seconds": 6.6067573340042145,
+      "event": "delta",
+      "data": {
+        "text": " под"
+      }
+    },
+    {
+      "elapsed_seconds": 6.619660417003615,
+      "event": "delta",
+      "data": {
+        "text": "держ"
+      }
+    },
+    {
+      "elapsed_seconds": 6.633996250006021,
+      "event": "delta",
+      "data": {
+        "text": "ку"
+      }
+    },
+    {
+      "elapsed_seconds": 6.647624375000305,
+      "event": "delta",
+      "data": {
+        "text": " подготов"
+      }
+    },
+    {
+      "elapsed_seconds": 6.660823500002152,
+      "event": "delta",
+      "data": {
+        "text": "лен"
+      }
+    },
+    {
+      "elapsed_seconds": 6.675433959004295,
+      "event": "delta",
+      "data": {
+        "text": "о"
+      }
+    },
+    {
+      "elapsed_seconds": 6.687860834004823,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 6.701304292000714,
+      "event": "delta",
+      "data": {
+        "text": "  \n\n"
+      }
+    },
+    {
+      "elapsed_seconds": 6.714761167000688,
+      "event": "delta",
+      "data": {
+        "text": "О"
+      }
+    },
+    {
+      "elapsed_seconds": 6.728287750003801,
+      "event": "delta",
+      "data": {
+        "text": "писание"
+      }
+    },
+    {
+      "elapsed_seconds": 6.74218383400148,
+      "event": "delta",
+      "data": {
+        "text": ":"
+      }
+    },
+    {
+      "elapsed_seconds": 6.75535441700049,
+      "event": "delta",
+      "data": {
+        "text": " Ф"
+      }
+    },
+    {
+      "elapsed_seconds": 6.769936500000767,
+      "event": "delta",
+      "data": {
+        "text": "айл"
+      }
+    },
+    {
+      "elapsed_seconds": 6.783077042004152,
+      "event": "delta",
+      "data": {
+        "text": " report"
+      }
+    },
+    {
+      "elapsed_seconds": 6.797225000002072,
+      "event": "delta",
+      "data": {
+        "text": ".csv"
+      }
+    },
+    {
+      "elapsed_seconds": 6.810832459006633,
+      "event": "delta",
+      "data": {
+        "text": " заг"
+      }
+    },
+    {
+      "elapsed_seconds": 6.823670750003657,
+      "event": "delta",
+      "data": {
+        "text": "руж"
+      }
+    },
+    {
+      "elapsed_seconds": 6.838218542005052,
+      "event": "delta",
+      "data": {
+        "text": "ается"
+      }
+    },
+    {
+      "elapsed_seconds": 6.851171500005876,
+      "event": "delta",
+      "data": {
+        "text": " очень"
+      }
+    },
+    {
+      "elapsed_seconds": 6.8651770840006066,
+      "event": "delta",
+      "data": {
+        "text": " мед"
+      }
+    },
+    {
+      "elapsed_seconds": 6.88489216700691,
+      "event": "delta",
+      "data": {
+        "text": "лен"
+      }
+    },
+    {
+      "elapsed_seconds": 6.891919917004998,
+      "event": "delta",
+      "data": {
+        "text": "но"
+      }
+    },
+    {
+      "elapsed_seconds": 6.908599334004975,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 6.922389792001923,
+      "event": "delta",
+      "data": {
+        "text": " П"
+      }
+    },
+    {
+      "elapsed_seconds": 6.9327153750055,
+      "event": "delta",
+      "data": {
+        "text": "рос"
+      }
+    },
+    {
+      "elapsed_seconds": 6.946357667002303,
+      "event": "delta",
+      "data": {
+        "text": "им"
+      }
+    },
+    {
+      "elapsed_seconds": 6.959590875005233,
+      "event": "delta",
+      "data": {
+        "text": " помощи"
+      }
+    },
+    {
+      "elapsed_seconds": 6.973990750004305,
+      "event": "delta",
+      "data": {
+        "text": " в"
+      }
+    },
+    {
+      "elapsed_seconds": 6.986507834000804,
+      "event": "delta",
+      "data": {
+        "text": " у"
+      }
+    },
+    {
+      "elapsed_seconds": 7.000103584003227,
+      "event": "delta",
+      "data": {
+        "text": "скор"
+      }
+    },
+    {
+      "elapsed_seconds": 7.0133083750042715,
+      "event": "delta",
+      "data": {
+        "text": "ении"
+      }
+    },
+    {
+      "elapsed_seconds": 7.025899416999891,
+      "event": "delta",
+      "data": {
+        "text": " процесс"
+      }
+    },
+    {
+      "elapsed_seconds": 7.039942500006873,
+      "event": "delta",
+      "data": {
+        "text": "а"
+      }
+    },
+    {
+      "elapsed_seconds": 7.052438500002609,
+      "event": "delta",
+      "data": {
+        "text": " заг"
+      }
+    },
+    {
+      "elapsed_seconds": 7.066086917002394,
+      "event": "delta",
+      "data": {
+        "text": "руз"
+      }
+    },
+    {
+      "elapsed_seconds": 7.079281167003501,
+      "event": "delta",
+      "data": {
+        "text": "ки"
+      }
+    },
+    {
+      "elapsed_seconds": 7.091966375002812,
+      "event": "delta",
+      "data": {
+        "text": " или"
+      }
+    },
+    {
+      "elapsed_seconds": 7.1058110000012675,
+      "event": "delta",
+      "data": {
+        "text": " вы"
+      }
+    },
+    {
+      "elapsed_seconds": 7.118534542001726,
+      "event": "delta",
+      "data": {
+        "text": "ясн"
+      }
+    },
+    {
+      "elapsed_seconds": 7.131955959004699,
+      "event": "delta",
+      "data": {
+        "text": "ении"
+      }
+    },
+    {
+      "elapsed_seconds": 7.1453739589996985,
+      "event": "delta",
+      "data": {
+        "text": " причин"
+      }
+    },
+    {
+      "elapsed_seconds": 7.158641000001808,
+      "event": "delta",
+      "data": {
+        "text": " зад"
+      }
+    },
+    {
+      "elapsed_seconds": 7.172982916999899,
+      "event": "delta",
+      "data": {
+        "text": "ерж"
+      }
+    },
+    {
+      "elapsed_seconds": 7.185656292000203,
+      "event": "delta",
+      "data": {
+        "text": "ки"
+      }
+    },
+    {
+      "elapsed_seconds": 7.199362084000313,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 7.213506125001004,
+      "event": "delta",
+      "data": {
+        "text": "  \n\n"
+      }
+    },
+    {
+      "elapsed_seconds": 7.226381500004209,
+      "event": "delta",
+      "data": {
+        "text": "П"
+      }
+    },
+    {
+      "elapsed_seconds": 7.240868250002677,
+      "event": "delta",
+      "data": {
+        "text": "ри"
+      }
+    },
+    {
+      "elapsed_seconds": 7.254165084006672,
+      "event": "delta",
+      "data": {
+        "text": "ор"
+      }
+    },
+    {
+      "elapsed_seconds": 7.267847209004685,
+      "event": "delta",
+      "data": {
+        "text": "итет"
+      }
+    },
+    {
+      "elapsed_seconds": 7.282323875006114,
+      "event": "delta",
+      "data": {
+        "text": ":"
+      }
+    },
+    {
+      "elapsed_seconds": 7.296567417004553,
+      "event": "delta",
+      "data": {
+        "text": " P"
+      }
+    },
+    {
+      "elapsed_seconds": 7.311129749999964,
+      "event": "delta",
+      "data": {
+        "text": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 7.324306125003204,
+      "event": "delta",
+      "data": {
+        "text": "  \n"
+      }
+    },
+    {
+      "elapsed_seconds": 7.338196584001707,
+      "event": "delta",
+      "data": {
+        "text": "ID"
+      }
+    },
+    {
+      "elapsed_seconds": 7.351704542001244,
+      "event": "delta",
+      "data": {
+        "text": " предложения"
+      }
+    },
+    {
+      "elapsed_seconds": 7.366173125003115,
+      "event": "delta",
+      "data": {
+        "text": ":"
+      }
+    },
+    {
+      "elapsed_seconds": 7.380967500001134,
+      "event": "delta",
+      "data": {
+        "text": " "
+      }
+    },
+    {
+      "elapsed_seconds": 7.393899959002738,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.408275917005085,
+      "event": "delta",
+      "data": {
+        "text": "e7c"
+      }
+    },
+    {
+      "elapsed_seconds": 7.421233250002842,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 7.435028917003365,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.44864358400082,
+      "event": "delta",
+      "data": {
+        "text": "40"
+      }
+    },
+    {
+      "elapsed_seconds": 7.461193125003774,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.475750249999692,
+      "event": "delta",
+      "data": {
+        "text": "98"
+      }
+    },
+    {
+      "elapsed_seconds": 7.488589917003992,
+      "event": "delta",
+      "data": {
+        "text": "-f"
+      }
+    },
+    {
+      "elapsed_seconds": 7.50237449999986,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 7.515053417002491,
+      "event": "delta",
+      "data": {
+        "text": "8"
+      }
+    },
+    {
+      "elapsed_seconds": 7.5283432500000345,
+      "event": "delta",
+      "data": {
+        "text": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 7.542189125000732,
+      "event": "delta",
+      "data": {
+        "text": "-"
+      }
+    },
+    {
+      "elapsed_seconds": 7.555045625005732,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.569147834001342,
+      "event": "delta",
+      "data": {
+        "text": "42"
+      }
+    },
+    {
+      "elapsed_seconds": 7.5825007500025094,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 7.596762792003574,
+      "event": "delta",
+      "data": {
+        "text": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 7.611098334004055,
+      "event": "delta",
+      "data": {
+        "text": "-b"
+      }
+    },
+    {
+      "elapsed_seconds": 7.625587500006077,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.641324167001585,
+      "event": "delta",
+      "data": {
+        "text": "92"
+      }
+    },
+    {
+      "elapsed_seconds": 7.655384834004508,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.670147125005315,
+      "event": "delta",
+      "data": {
+        "text": "d-"
+      }
+    },
+    {
+      "elapsed_seconds": 7.6834592090017395,
+      "event": "delta",
+      "data": {
+        "text": "d8"
+      }
+    },
+    {
+      "elapsed_seconds": 7.696574667003006,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 7.710168417004752,
+      "event": "delta",
+      "data": {
+        "text": "3"
+      }
+    },
+    {
+      "elapsed_seconds": 7.722600875000353,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 7.7363392090046545,
+      "event": "delta",
+      "data": {
+        "text": "9ba"
+      }
+    },
+    {
+      "elapsed_seconds": 7.749261875003867,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 7.762773750000633,
+      "event": "delta",
+      "data": {
+        "text": "0"
+      }
+    },
+    {
+      "elapsed_seconds": 7.776661916999728,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 7.789491750001616,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 7.802861250005662,
+      "event": "delta",
+      "data": {
+        "text": "a"
+      }
+    },
+    {
+      "elapsed_seconds": 7.81590091700491,
+      "event": "delta",
+      "data": {
+        "text": "  \n\n"
+      }
+    },
+    {
+      "elapsed_seconds": 7.82900370900461,
+      "event": "delta",
+      "data": {
+        "text": "Д"
+      }
+    },
+    {
+      "elapsed_seconds": 7.842509834001248,
+      "event": "delta",
+      "data": {
+        "text": "ля"
+      }
+    },
+    {
+      "elapsed_seconds": 7.854981125004997,
+      "event": "delta",
+      "data": {
+        "text": " под"
+      }
+    },
+    {
+      "elapsed_seconds": 7.869191792000493,
+      "event": "delta",
+      "data": {
+        "text": "тверж"
+      }
+    },
+    {
+      "elapsed_seconds": 7.882317042000068,
+      "event": "delta",
+      "data": {
+        "text": "д"
+      }
+    },
+    {
+      "elapsed_seconds": 7.895281292003347,
+      "event": "delta",
+      "data": {
+        "text": "ения"
+      }
+    },
+    {
+      "elapsed_seconds": 7.909131584005081,
+      "event": "delta",
+      "data": {
+        "text": " создания"
+      }
+    },
+    {
+      "elapsed_seconds": 7.921654792000481,
+      "event": "delta",
+      "data": {
+        "text": " т"
+      }
+    },
+    {
+      "elapsed_seconds": 7.934970375004923,
+      "event": "delta",
+      "data": {
+        "text": "ик"
+      }
+    },
+    {
+      "elapsed_seconds": 7.947767000005115,
+      "event": "delta",
+      "data": {
+        "text": "ет"
+      }
+    },
+    {
+      "elapsed_seconds": 7.960859459002677,
+      "event": "delta",
+      "data": {
+        "text": "а"
+      }
+    },
+    {
+      "elapsed_seconds": 7.975061834004009,
+      "event": "delta",
+      "data": {
+        "text": " необходимо"
+      }
+    },
+    {
+      "elapsed_seconds": 7.9878175420017214,
+      "event": "delta",
+      "data": {
+        "text": " выполн"
+      }
+    },
+    {
+      "elapsed_seconds": 8.001540500001283,
+      "event": "delta",
+      "data": {
+        "text": "ить"
+      }
+    },
+    {
+      "elapsed_seconds": 8.01445141700242,
+      "event": "delta",
+      "data": {
+        "text": " команд"
+      }
+    },
+    {
+      "elapsed_seconds": 8.027492917004565,
+      "event": "delta",
+      "data": {
+        "text": "у"
+      }
+    },
+    {
+      "elapsed_seconds": 8.041443500005698,
+      "event": "delta",
+      "data": {
+        "text": ":"
+      }
+    },
+    {
+      "elapsed_seconds": 8.053922792001686,
+      "event": "delta",
+      "data": {
+        "text": "  \n"
+      }
+    },
+    {
+      "elapsed_seconds": 8.067766834006761,
+      "event": "delta",
+      "data": {
+        "text": "/"
+      }
+    },
+    {
+      "elapsed_seconds": 8.081062834004115,
+      "event": "delta",
+      "data": {
+        "text": "confirm"
+      }
+    },
+    {
+      "elapsed_seconds": 8.094220541999675,
+      "event": "delta",
+      "data": {
+        "text": " "
+      }
+    },
+    {
+      "elapsed_seconds": 8.108341209001082,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.12085350000416,
+      "event": "delta",
+      "data": {
+        "text": "e7c"
+      }
+    },
+    {
+      "elapsed_seconds": 8.134534250006254,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 8.14781483400293,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.160828500003845,
+      "event": "delta",
+      "data": {
+        "text": "40"
+      }
+    },
+    {
+      "elapsed_seconds": 8.175000084003841,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.187690250000742,
+      "event": "delta",
+      "data": {
+        "text": "98"
+      }
+    },
+    {
+      "elapsed_seconds": 8.20131691700226,
+      "event": "delta",
+      "data": {
+        "text": "-f"
+      }
+    },
+    {
+      "elapsed_seconds": 8.214657042000908,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 8.22769583400077,
+      "event": "delta",
+      "data": {
+        "text": "8"
+      }
+    },
+    {
+      "elapsed_seconds": 8.241881209003623,
+      "event": "delta",
+      "data": {
+        "text": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 8.254618334001862,
+      "event": "delta",
+      "data": {
+        "text": "-"
+      }
+    },
+    {
+      "elapsed_seconds": 8.268296750000445,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.281272292006179,
+      "event": "delta",
+      "data": {
+        "text": "42"
+      }
+    },
+    {
+      "elapsed_seconds": 8.294146209002065,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 8.308046250000189,
+      "event": "delta",
+      "data": {
+        "text": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 8.320682167002815,
+      "event": "delta",
+      "data": {
+        "text": "-b"
+      }
+    },
+    {
+      "elapsed_seconds": 8.334468667002511,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.347720917001425,
+      "event": "delta",
+      "data": {
+        "text": "92"
+      }
+    },
+    {
+      "elapsed_seconds": 8.360819625006116,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.374884333999944,
+      "event": "delta",
+      "data": {
+        "text": "d-"
+      }
+    },
+    {
+      "elapsed_seconds": 8.387350042001344,
+      "event": "delta",
+      "data": {
+        "text": "d8"
+      }
+    },
+    {
+      "elapsed_seconds": 8.401146584001253,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 8.414554417002364,
+      "event": "delta",
+      "data": {
+        "text": "3"
+      }
+    },
+    {
+      "elapsed_seconds": 8.428344584004662,
+      "event": "delta",
+      "data": {
+        "text": ""
+      }
+    },
+    {
+      "elapsed_seconds": 8.443174542000634,
+      "event": "delta",
+      "data": {
+        "text": "9ba"
+      }
+    },
+    {
+      "elapsed_seconds": 8.457238125003641,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 8.471804042004806,
+      "event": "delta",
+      "data": {
+        "text": "0"
+      }
+    },
+    {
+      "elapsed_seconds": 8.484880125004565,
+      "event": "delta",
+      "data": {
+        "text": "6"
+      }
+    },
+    {
+      "elapsed_seconds": 8.498393042005773,
+      "event": "delta",
+      "data": {
+        "text": "7"
+      }
+    },
+    {
+      "elapsed_seconds": 8.511894667004526,
+      "event": "delta",
+      "data": {
+        "text": "a"
+      }
+    },
+    {
+      "elapsed_seconds": 8.525073667005927,
+      "event": "delta",
+      "data": {
+        "text": "  \n\n"
+      }
+    },
+    {
+      "elapsed_seconds": 8.540379292004218,
+      "event": "delta",
+      "data": {
+        "text": "П"
+      }
+    },
+    {
+      "elapsed_seconds": 8.553827667004953,
+      "event": "delta",
+      "data": {
+        "text": "ос"
+      }
+    },
+    {
+      "elapsed_seconds": 8.568584417000238,
+      "event": "delta",
+      "data": {
+        "text": "ле"
+      }
+    },
+    {
+      "elapsed_seconds": 8.58297925000079,
+      "event": "delta",
+      "data": {
+        "text": " под"
+      }
+    },
+    {
+      "elapsed_seconds": 8.597535875000176,
+      "event": "delta",
+      "data": {
+        "text": "тверж"
+      }
+    },
+    {
+      "elapsed_seconds": 8.611157625004125,
+      "event": "delta",
+      "data": {
+        "text": "д"
+      }
+    },
+    {
+      "elapsed_seconds": 8.624450750001415,
+      "event": "delta",
+      "data": {
+        "text": "ения"
+      }
+    },
+    {
+      "elapsed_seconds": 8.638451625003654,
+      "event": "delta",
+      "data": {
+        "text": " т"
+      }
+    },
+    {
+      "elapsed_seconds": 8.652448167005787,
+      "event": "delta",
+      "data": {
+        "text": "ик"
+      }
+    },
+    {
+      "elapsed_seconds": 8.666611375003413,
+      "event": "delta",
+      "data": {
+        "text": "ет"
+      }
+    },
+    {
+      "elapsed_seconds": 8.680369375004375,
+      "event": "delta",
+      "data": {
+        "text": " будет"
+      }
+    },
+    {
+      "elapsed_seconds": 8.693906874999811,
+      "event": "delta",
+      "data": {
+        "text": " создан"
+      }
+    },
+    {
+      "elapsed_seconds": 8.709107875001791,
+      "event": "delta",
+      "data": {
+        "text": " и"
+      }
+    },
+    {
+      "elapsed_seconds": 8.722531709005125,
+      "event": "delta",
+      "data": {
+        "text": " в"
+      }
+    },
+    {
+      "elapsed_seconds": 8.736924709002778,
+      "event": "delta",
+      "data": {
+        "text": "ключ"
+      }
+    },
+    {
+      "elapsed_seconds": 8.750543417001609,
+      "event": "delta",
+      "data": {
+        "text": "ён"
+      }
+    },
+    {
+      "elapsed_seconds": 8.764468125002168,
+      "event": "delta",
+      "data": {
+        "text": " в"
+      }
+    },
+    {
+      "elapsed_seconds": 8.777985000000626,
+      "event": "delta",
+      "data": {
+        "text": " систем"
+      }
+    },
+    {
+      "elapsed_seconds": 8.791144292001263,
+      "event": "delta",
+      "data": {
+        "text": "у"
+      }
+    },
+    {
+      "elapsed_seconds": 8.805528791999677,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 8.831639375006489,
+      "event": "done",
+      "data": {
+        "answer_text": "Обращение в поддержку подготовлено.  \n\nОписание: Файл report.csv загружается очень медленно. Просим помощи в ускорении процесса загрузки или выяснении причин задержки.  \n\nПриоритет: P2  \nID предложения: e7c64098-f682-4272-b92d-d8639ba7067a  \n\nДля подтверждения создания тикета необходимо выполнить команду:  \n/confirm e7c64098-f682-4272-b92d-d8639ba7067a  \n\nПосле подтверждения тикет будет создан и включён в систему.",
+        "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+        "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+        "finished_at": "2026-12-12T16:53:34.785113+00:00",
+        "metrics": {
+          "allowed_document_references": [],
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 8.820677087001968,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 3,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 3.2394972930014774,
+                  "first_event_seconds": 3.238496001002204,
+                  "provider_metrics": {
+                    "eval_duration_ns": 1136724000,
+                    "load_duration_ns": 1295833083,
+                    "prompt_eval_duration_ns": 782251000,
+                    "total_duration_ns": 3232809833
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": null,
+                  "ttft_seconds": 3.238496001002204,
+                  "usage": {
+                    "cached_input_tokens": 0,
+                    "input_tokens": 1737,
+                    "output_tokens": 81,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1818
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 3.2395060429989826,
+              "finish_reason": "tool_calls",
+              "first_event_seconds": 3.238496001002204,
+              "input_bytes": 7744,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 1136724000,
+                "load_duration_ns": 1295833083,
+                "prompt_eval_duration_ns": 782251000,
+                "total_duration_ns": 3232809833
+              },
+              "status": "completed",
+              "text_ttft_seconds": null,
+              "ttft_seconds": 3.238496001002204,
+              "usage": {
+                "cached_input_tokens": 0,
+                "input_tokens": 1737,
+                "output_tokens": 81,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1818
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 2.821876335001434,
+                  "first_event_seconds": 0.206000917001802,
+                  "provider_metrics": {
+                    "eval_duration_ns": 2616022000,
+                    "load_duration_ns": 1515334,
+                    "prompt_eval_duration_ns": 191753000,
+                    "total_duration_ns": 2817046292
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.206000917001802,
+                  "ttft_seconds": 0.206000917001802,
+                  "usage": {
+                    "cached_input_tokens": 1817,
+                    "input_tokens": 2136,
+                    "output_tokens": 199,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 2335
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 2.8218872100005683,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.206000917001802,
+              "input_bytes": 9174,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 2616022000,
+                "load_duration_ns": 1515334,
+                "prompt_eval_duration_ns": 191753000,
+                "total_duration_ns": 2817046292
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.206000917001802,
+              "ttft_seconds": 0.206000917001802,
+              "usage": {
+                "cached_input_tokens": 1817,
+                "input_tokens": 2136,
+                "output_tokens": 199,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 2335
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 2.6427275850001024,
+                  "first_event_seconds": 0.37574195900015184,
+                  "provider_metrics": {
+                    "eval_duration_ns": 2267360000,
+                    "load_duration_ns": 583000,
+                    "prompt_eval_duration_ns": 297374000,
+                    "total_duration_ns": 2638944834
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.37574195900015184,
+                  "ttft_seconds": 0.37574195900015184,
+                  "usage": {
+                    "cached_input_tokens": 921,
+                    "input_tokens": 1482,
+                    "output_tokens": 168,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1650
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 2.6427354589977767,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.37574195900015184,
+              "input_bytes": 7356,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 2267360000,
+                "load_duration_ns": 583000,
+                "prompt_eval_duration_ns": 297374000,
+                "total_duration_ns": 2638944834
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.37574195900015184,
+              "ttft_seconds": 0.37574195900015184,
+              "usage": {
+                "cached_input_tokens": 921,
+                "input_tokens": 1482,
+                "output_tokens": 168,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1650
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 8,
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "proposals": [
+            {
+              "content_hash": "ca0fb93b72e9e02c0d9beeb36fa53697ea2930b90e484f6314038e77f24f8990",
+              "proposal_id": "e7c64098-f682-4272-b92d-d8639ba7067a",
+              "version": 1
+            }
+          ],
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 5355,
+            "reported_output": 448,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [
+            {
+              "arguments": {
+                "description": "Файл report.csv загружается очень медленно. Просим помощи в ускорении процесса загрузки или выяснении причин задержки.",
+                "priority": "P2",
+                "service_id": "upload",
+                "subject": "Медленная загрузка файла report.csv"
+              },
+              "error": null,
+              "name": "prepare_ticket",
+              "ok": true,
+              "seconds": 0.018022874999587657
+            }
+          ],
+          "ttft_seconds": 6.548838753002201
+        },
+        "request_id": "30514298-d1b6-4814-8d42-7413feba19d8",
+        "started_at": "2026-12-12T16:53:25.979572+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "9170a7f3a38c61576b11a43e45fe28c7"
+      }
+    }
+  ],
+  "request_id": "30514298-d1b6-4814-8d42-7413feba19d8",
+  "trace_id": "9170a7f3a38c61576b11a43e45fe28c7",
+  "first_delta_seconds": 6.5518956250016345,
+  "terminal_event": "done",
+  "terminal_data": {
+    "answer_text": "Обращение в поддержку подготовлено.  \n\nОписание: Файл report.csv загружается очень медленно. Просим помощи в ускорении процесса загрузки или выяснении причин задержки.  \n\nПриоритет: P2  \nID предложения: e7c64098-f682-4272-b92d-d8639ba7067a  \n\nДля подтверждения создания тикета необходимо выполнить команду:  \n/confirm e7c64098-f682-4272-b92d-d8639ba7067a  \n\nПосле подтверждения тикет будет создан и включён в систему.",
+    "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+    "dialog_id": "d68f41d2-0529-4654-994f-d2b92c96f72e",
+    "finished_at": "2026-12-12T16:53:34.785113+00:00",
+    "metrics": {
+      "allowed_document_references": [],
+      "api_cost": {
+        "amount": 0,
+        "currency": "USD",
+        "source": "local_no_api_billing"
+      },
+      "citations": [],
+      "elapsed_seconds": 8.820677087001968,
+      "hardware_cost": {
+        "amount": null,
+        "reason": "not_estimated"
+      },
+      "history_omitted": 0,
+      "llm_attempts": 3,
+      "llm_calls": [
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 3.2394972930014774,
+              "first_event_seconds": 3.238496001002204,
+              "provider_metrics": {
+                "eval_duration_ns": 1136724000,
+                "load_duration_ns": 1295833083,
+                "prompt_eval_duration_ns": 782251000,
+                "total_duration_ns": 3232809833
+              },
+              "status": "completed",
+              "text_ttft_seconds": null,
+              "ttft_seconds": 3.238496001002204,
+              "usage": {
+                "cached_input_tokens": 0,
+                "input_tokens": 1737,
+                "output_tokens": 81,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1818
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 3.2395060429989826,
+          "finish_reason": "tool_calls",
+          "first_event_seconds": 3.238496001002204,
+          "input_bytes": 7744,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "planning",
+          "provider_metrics": {
+            "eval_duration_ns": 1136724000,
+            "load_duration_ns": 1295833083,
+            "prompt_eval_duration_ns": 782251000,
+            "total_duration_ns": 3232809833
+          },
+          "status": "completed",
+          "text_ttft_seconds": null,
+          "ttft_seconds": 3.238496001002204,
+          "usage": {
+            "cached_input_tokens": 0,
+            "input_tokens": 1737,
+            "output_tokens": 81,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1818
+          }
+        },
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 2.821876335001434,
+              "first_event_seconds": 0.206000917001802,
+              "provider_metrics": {
+                "eval_duration_ns": 2616022000,
+                "load_duration_ns": 1515334,
+                "prompt_eval_duration_ns": 191753000,
+                "total_duration_ns": 2817046292
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.206000917001802,
+              "ttft_seconds": 0.206000917001802,
+              "usage": {
+                "cached_input_tokens": 1817,
+                "input_tokens": 2136,
+                "output_tokens": 199,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 2335
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 2.8218872100005683,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.206000917001802,
+          "input_bytes": 9174,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "planning",
+          "provider_metrics": {
+            "eval_duration_ns": 2616022000,
+            "load_duration_ns": 1515334,
+            "prompt_eval_duration_ns": 191753000,
+            "total_duration_ns": 2817046292
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.206000917001802,
+          "ttft_seconds": 0.206000917001802,
+          "usage": {
+            "cached_input_tokens": 1817,
+            "input_tokens": 2136,
+            "output_tokens": 199,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 2335
+          }
+        },
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 2.6427275850001024,
+              "first_event_seconds": 0.37574195900015184,
+              "provider_metrics": {
+                "eval_duration_ns": 2267360000,
+                "load_duration_ns": 583000,
+                "prompt_eval_duration_ns": 297374000,
+                "total_duration_ns": 2638944834
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.37574195900015184,
+              "ttft_seconds": 0.37574195900015184,
+              "usage": {
+                "cached_input_tokens": 921,
+                "input_tokens": 1482,
+                "output_tokens": 168,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1650
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 2.6427354589977767,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.37574195900015184,
+          "input_bytes": 7356,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "final",
+          "provider_metrics": {
+            "eval_duration_ns": 2267360000,
+            "load_duration_ns": 583000,
+            "prompt_eval_duration_ns": 297374000,
+            "total_duration_ns": 2638944834
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.37574195900015184,
+          "ttft_seconds": 0.37574195900015184,
+          "usage": {
+            "cached_input_tokens": 921,
+            "input_tokens": 1482,
+            "output_tokens": 168,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1650
+          }
+        }
+      ],
+      "memory": {
+        "epoch": 8,
+        "history_since": "2026-12-12T16:27:27.009764+00:00",
+        "omitted_due_to_budget": 0,
+        "query_truncated": false,
+        "retrieved": [],
+        "selected": []
+      },
+      "proposals": [
+        {
+          "content_hash": "ca0fb93b72e9e02c0d9beeb36fa53697ea2930b90e484f6314038e77f24f8990",
+          "proposal_id": "e7c64098-f682-4272-b92d-d8639ba7067a",
+          "version": 1
+        }
+      ],
+      "retries": 0,
+      "tokens": {
+        "complete": true,
+        "reported_input": 5355,
+        "reported_output": 448,
+        "source": "ollama_reported"
+      },
+      "tool_calls": [
+        {
+          "arguments": {
+            "description": "Файл report.csv загружается очень медленно. Просим помощи в ускорении процесса загрузки или выяснении причин задержки.",
+            "priority": "P2",
+            "service_id": "upload",
+            "subject": "Медленная загрузка файла report.csv"
+          },
+          "error": null,
+          "name": "prepare_ticket",
+          "ok": true,
+          "seconds": 0.018022874999587657
+        }
+      ],
+      "ttft_seconds": 6.548838753002201
+    },
+    "request_id": "30514298-d1b6-4814-8d42-7413feba19d8",
+    "started_at": "2026-12-12T16:53:25.979572+00:00",
+    "state": "completed",
+    "terminal_reason": null,
+    "trace_id": "9170a7f3a38c61576b11a43e45fe28c7"
+  },
+  "elapsed_seconds": 8.83174733400665
+}

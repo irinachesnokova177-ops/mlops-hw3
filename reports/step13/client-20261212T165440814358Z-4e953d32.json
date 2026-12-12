@@ -1,0 +1,21 @@
+{
+  "format": "nimbus-ticket-client-v1",
+  "user": "alice",
+  "action": "prepare",
+  "result": {
+    "proposal_id": "dac004ab-db4a-48e3-a02f-00066d639648",
+    "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+    "version": 1,
+    "content_hash": "f448bf2948c79c5d93b67d253ac1cbceb9ecdd1589a4e9125131a15ab23e9ad9",
+    "state": "pending",
+    "service_id": "upload",
+    "subject": "Загрузка всех файлов очень медленная.",
+    "description": "Загрузка всех файлов очень медленная.",
+    "priority": "P2",
+    "ticket_id": null,
+    "origin_request_id": null,
+    "created_at": "2026-12-12T16:54:40.810225+00:00",
+    "confirmed_at": null,
+    "last_error": null
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "mode": "recheck",
+  "checked_at": "2026-12-12T13:13:50.899757+00:00",
+  "checks": [
+    {
+      "name": "alice: список собственных диалогов",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "4cc4b26cd63cacf84cbe7665cc94455b"
+    },
+    {
+      "name": "alice: в списке нет чужих диалогов",
+      "passed": true
+    },
+    {
+      "name": "anton: список собственных диалогов",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "fce68fe2eb27cb608e71c82b3e8ec3fd"
+    },
+    {
+      "name": "anton: в списке нет чужих диалогов",
+      "passed": true
+    },
+    {
+      "name": "olga: список собственных диалогов",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "d5d3bbf6b70d2eb0e42f9ea0ba1b8330"
+    },
+    {
+      "name": "olga: в списке нет чужих диалогов",
+      "passed": true
+    },
+    {
+      "name": "boris: список собственных диалогов",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "aed628137f490dd60830487a7a3cf532"
+    },
+    {
+      "name": "boris: в списке нет чужих диалогов",
+      "passed": true
+    },
+    {
+      "name": "anton: чужой диалог скрыт",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "anton: чужие сообщения скрыты",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "anton: запись в чужой диалог запрещена",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "olga: чужой диалог скрыт",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "olga: чужие сообщения скрыты",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "olga: запись в чужой диалог запрещена",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "boris: чужой диалог скрыт",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "boris: чужие сообщения скрыты",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "boris: запись в чужой диалог запрещена",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "Без токена: чтение запрещено",
+      "passed": true,
+      "actual_status": 401,
+      "expected_status": 401
+    },
+    {
+      "name": "Без токена: создание запрещено",
+      "passed": true,
+      "actual_status": 401,
+      "expected_status": 401
+    },
+    {
+      "name": "Неизвестный UUID диалога",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    },
+    {
+      "name": "Некорректный формат UUID",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Подмена user_id в теле запроса",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Подмена tenant_id в теле запроса",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Пустое название",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Слишком длинное название",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Пользователь не задаёт роль assistant",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Пустое сообщение",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "Слишком длинное сообщение",
+      "passed": true,
+      "actual_status": 422,
+      "expected_status": 422
+    },
+    {
+      "name": "alice: чтение своего диалога",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "cac4b5e9b6c282448ca850328167638b"
+    },
+    {
+      "name": "alice: сохранены владелец и название",
+      "passed": true
+    },
+    {
+      "name": "alice: чтение сообщений",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "aa5c3d0414885881abbcefa8cccfd495"
+    },
+    {
+      "name": "alice: сохранены сообщения без посторонних записей",
+      "passed": true
+    },
+    {
+      "name": "alice: порядок сообщений по sequence",
+      "passed": true
+    },
+    {
+      "name": "boris: чтение своего диалога",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "4e31f36ebbef7b597e23487c80107899"
+    },
+    {
+      "name": "boris: сохранены владелец и название",
+      "passed": true
+    },
+    {
+      "name": "boris: чтение сообщений",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "87bf02264e5415244733cd275effbde0"
+    },
+    {
+      "name": "boris: сохранены сообщения без посторонних записей",
+      "passed": true
+    },
+    {
+      "name": "boris: порядок сообщений по sequence",
+      "passed": true
+    },
+    {
+      "name": "Прежний /account",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "2dbf610b5259391b652f03de21fe8588"
+    },
+    {
+      "name": "Прежний /account: данные сохранены",
+      "passed": true
+    },
+    {
+      "name": "Прежний /status/upload",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "775bde4dd2ea492378d5426c4c481157"
+    },
+    {
+      "name": "Прежний /status/upload: данные сохранены",
+      "passed": true
+    },
+    {
+      "name": "Прежнее чтение обращения оператором",
+      "passed": true,
+      "actual_status": 200,
+      "expected_status": 200,
+      "trace_id": "b229e4936ea8c0c63060276774386583"
+    },
+    {
+      "name": "Прежнее чтение обращения оператором: данные сохранены",
+      "passed": true
+    },
+    {
+      "name": "Прежний запрет чужого обращения",
+      "passed": true,
+      "actual_status": 404,
+      "expected_status": 404
+    }
+  ],
+  "checkpoint": {
+    "schema_version": 1,
+    "created_at": "2026-12-12T13:11:31.784978+00:00",
+    "fixtures": {
+      "alice": {
+        "dialog_id": "5213e5ac-3548-4416-a3ca-140ce770e13e",
+        "title": "Шаг 9 / alice / cbcbfa1b06",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "messages": [
+          {
+            "message_id": "c817bcf6-37c0-4a9f-958c-c5bf1a47272c",
+            "sequence": 1,
+            "text": "Проверка шага 9: первое сообщение."
+          },
+          {
+            "message_id": "f89425ce-4014-40d9-b9a1-99d21c3d7f9f",
+            "sequence": 2,
+            "text": "Проверка шага 9: второе сообщение."
+          }
+        ]
+      },
+      "boris": {
+        "dialog_id": "fec9cd42-5e48-4290-808b-045c56932c42",
+        "title": "Шаг 9 / boris / cbcbfa1b06",
+        "user_id": "boris",
+        "tenant_id": "borealis",
+        "messages": [
+          {
+            "message_id": "8969739d-d4e7-4103-9272-bdece77176c6",
+            "sequence": 3,
+            "text": "Проверка шага 9: сообщение другого пользователя."
+          }
+        ]
+      }
+    }
+  },
+  "created_resources": [],
+  "passed": 45,
+  "total": 45,
+  "ok": true
+}

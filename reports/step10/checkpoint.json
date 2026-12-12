@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+  "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+  "model": {
+    "id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimensions": 384
+  },
+  "documents": 27,
+  "current_documents": 22,
+  "chunks": 27
+}

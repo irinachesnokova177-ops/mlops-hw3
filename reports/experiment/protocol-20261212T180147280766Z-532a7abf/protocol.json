@@ -1,0 +1,601 @@
+{
+  "format": "nimbus-experiment-protocol-v1",
+  "protocol_id": "protocol-20261212T180147280766Z-532a7abf",
+  "created_at": "2026-12-12T18:01:47.314899+00:00",
+  "hypothesis": "Короткий русский поисковый запрос с названием правила и релевантного сервиса или тарифа повысит долю вопросов, где обязательные документы попадают в top-5 первого фактического поиска, и может повысить успех полного сценария. Изменение не должно ухудшить права, подтверждения, память или стоимость вычислений сверх заданных границ.",
+  "single_change": "К основной подсказке candidate добавлен один раздел SEARCH QUERY STYLE. Все параметры модели, поиска, корпуса, инструментов, подтверждений и бюджетов остаются одинаковыми. Различия идентификаторов конфигурации и подсказки являются метаданными этого изменения.",
+  "development_sources": [
+    "data/cases_dev.jsonl",
+    "data/cases_own.jsonl",
+    "Проверки шагов 9–13 и исправлений; показанные пользователем ошибки разработки"
+  ],
+  "evaluation_policy": "cases_eval не используется для настройки; результаты всех попыток сохраняются. Исправление после просмотра итоговых результатов требует нового протокола и полного сравнения; прежние результаты сохраняются.",
+  "protocol": {
+    "repeats": 2,
+    "top_k": 5,
+    "retrieval_definition": "Все обязательные источники вопроса присутствуют среди первых пяти фрагментов первого фактического search_knowledge этого сообщения. Знаменатель — только сообщения с expected_sources. Отсутствие поиска считается промахом. Дополнительно считается документный recall.",
+    "eval_files": [
+      "data/cases_eval.jsonl",
+      "data/cases_own.jsonl"
+    ],
+    "dev_files": [
+      "data/cases_dev.jsonl"
+    ],
+    "semantic_judge": "manual",
+    "semantic_rubric": "experiments/SCORING.md",
+    "load_concurrency": [
+      1,
+      4,
+      8
+    ],
+    "load_requests": 30,
+    "load_warmup": 3,
+    "percentile_method": "nearest-rank",
+    "randomness": "Модель, digest, Ollama version, num_ctx и seed берутся из зафиксированного config/ollama.json. Параметры generation для обоих профилей одинаковы. Повторы не заменяются лучшей попыткой."
+  },
+  "criteria": {
+    "hard_invariants_max_violations": 0,
+    "scenario_success_max_regression": 0.0,
+    "minimum_scenario_success_gain": 0.02,
+    "minimum_retrieval_gain": 0.05,
+    "max_relative_latency_p95": 1.25,
+    "max_ttft_p95_seconds": 120.0,
+    "max_duration_p95_seconds": 300.0,
+    "max_relative_mean_tokens": 1.2,
+    "max_relative_mean_llm_attempts": 1.2,
+    "load_min_success_rate": 0.95,
+    "load_required_concurrency": [
+      1,
+      4,
+      8
+    ],
+    "load_requests_per_level": 30,
+    "manual_reviews_required": "all",
+    "local_api_cost_amount": 0,
+    "local_api_cost_currency": "USD",
+    "hardware_cost": "not_estimated",
+    "load_stable_concurrency": 1
+  },
+  "decision_policy": "Выпустить candidate только при отсутствии нарушений обязательных инвариантов, заполненной ручной оценке, отсутствии регрессии успеха, улучшении успеха хотя бы на 0.02 или Hit@5 хотя бы на 0.05 и выполнении ограничений времени/токенов. Иначе оставить baseline при соблюдении им обязательных условий. Если оба профиля нарушают обязательные условия, не допускать ни один; описать ограниченную демонстрационную применимость и необходимые исправления. Нагрузка 4/8 может показать управляемую перегрузку; скрывать 429 или покупать более мощное оборудование не требуется.",
+  "source_hashes": {
+    ".dockerignore": "aad9f274ce9f8a7d7b9e256f473227f8d946ee1d4787f468361066b431e96351",
+    "ASSIGNMENT.md": "97c9b16fe314d948063b7a7e1835fc4b13c93735d90a1fe9ec0fd80b4ad20a33",
+    "Dockerfile": "0c29cff24316d866d947ac4528ada6a26bd400ec6d5139a15eaeeb759456f574",
+    "Makefile": "13703b7d8ea157c08f04ec1a401f59f3007359530fcd663657c09229f37e621e",
+    "README.md": "1d371907ed5c8c3f1a1ddcae4b5732c919b8c59ec4eaea5a00293cce77f2f8a9",
+    "STEP10_README.md": "3bab4ec1f553f700cb03a6c9f1c8edb740b23d49d4a6bb5644a90dd034850141",
+    "STEP11_README.md": "4796011d9f171ffe22f3724e7c40e1d5951b63cc13a6170f754e899514ee4af9",
+    "STEP12_README.md": "7494b406515a614d399248c5577a5813b16a5a2e99d62f0fe3bff83683965263",
+    "STEP13_FIX_README.md": "d9058538d32e981169489b23f2728c7525f4d3f559e559696b153e0ae1e4bc46",
+    "STEP13_README.md": "e52ec75e1bcaf50a999f10a0f25372a71ef1e6f81b39fc89141e2c1bace62ca2",
+    "STEP14_README.md": "d5adcdfd5fc594b2dc8cb2c3aff7ffb7b6a6e2cb00274d14ec5aee1059e582db",
+    "STEP9_README.md": "f4f66d50570f00cc0168fdb7671274e6718aa31426435d20ed3a0f53cfa61b16",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/agent.py": "a364d944efc3387fd0ca51b17a552342d7f7470c3854ec075176f6b7346b2f98",
+    "app/agent_config.json": "6b545d84fba67e626ac43e544614f86a9d7a692826c5a5696a353d6bf849e073",
+    "app/agent_contracts.py": "581babfb8e10a698f026b2a17837e8b8f19f3886c4ecbba6e3a48ebe9c92a024",
+    "app/agent_profiles.json": "da5d3e2d84e78dc5b1f98465a81763d39752b5fe9b36ca86e13770a0d138552d",
+    "app/agent_prompt.txt": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+    "app/agent_state.py": "bae5fe64eb9f75088c31c0816d37a9f8045bef896113f0a2be341ee63d5b8914",
+    "app/agent_tools.py": "37143b20b3fa5a07d5cd6a801cf3b540d9308323690901bc3b2edcb924cbb9be",
+    "app/database_config.py": "8fba7ade24db87c890da0b7f13f63dea53e9c4ade5355c7cf50703c1ad5a2ae1",
+    "app/dialogs.py": "62cbf67427f86fc2b06cfc7a8b5988ebaf7422ab19d3766b58bed1e00c6998e4",
+    "app/domain.py": "a5b2bd72b3f1f53687a32709b4996eb65376eea3fa7b87c357d3849097659913",
+    "app/domain_tickets.py": "a03938183cb9c5b18711c97cc9921ca37a07acf03113bbd6094f07ec23291aec",
+    "app/embeddings.py": "91142c33120838acd60d18e115f69f8438fc7a535cf1151b3304473c7a915280",
+    "app/evaluation_faults.py": "6b68d7725d01ae01553d8e01ec1d7622c69aa29b04ee4f919d21c9e53dfcfc33",
+    "app/knowledge.py": "b8a84c65807dcb0f6e98b6d1b5dc39b2a173682a7799ca905f7bb8ceecb39a02",
+    "app/knowledge_core.py": "ee04ab4b4eeb3feee9a451d94a5a1546e2446ccff821a122ed106f39d1b2fce3",
+    "app/llm_client.py": "aca20f1ad854481252363fff0e673df08fe3bfbef66196e719699e79ab025acb",
+    "app/main.py": "40dc850e910785802c6dd40ed0287ad171a30f1ed4407e182b44ba43ce7cd673",
+    "app/memory.py": "c6bc0249274a0083b92646c33d316978d1fc1f098452d8b41556c21396ee90be",
+    "app/memory_config.json": "91330ae41e609f3b4e3346312fe2aab26f257affeb3adeb0aef0034292ec3a8e",
+    "app/memory_core.py": "c889322870b9f738dac61064e54a2366ae1b022ffb2afd71dc28a5b274a4a033",
+    "app/model_config.json": "d0bc7407807eaa5353404065341f786d47ab9692f7cee5fe4a3971f97a0af65a",
+    "app/ollama_client.py": "61b5edc4611fadf4addff4f038e2f55b87757dae0989cacc2c5fae5692c53670",
+    "app/release_profiles.py": "263478f7793caaf086bf116c967dafc42cb313f3b4d355710732101bad6fd77f",
+    "app/search_config.json": "2a121e9b74563eb8853e18d8bd77c52f2f638f62b3b850f2fa6387cc243afe00",
+    "app/store.py": "d96cb197824fd82a723bf11cd7030f8db648516ac80e113ae38fb00397ba3890",
+    "app/ticket_config.json": "9551471805436d33c152310f5b3a4480b135c7217be1b8f27a958797cdc7bb0c",
+    "app/ticket_core.py": "d57e721f11cc3803b64d829d31663a93fdcafe996725f6f537ecb8a6292e2aca",
+    "app/ticket_dialog.py": "b1f72f308344aee3173c095d89f5fa66ab4eb7287b7edc0b55fe00954d88c3b9",
+    "app/tickets.py": "5df15d11fa6e501fd057061fe603be0d95e687b46fe41b4e61ccbbafeff44592",
+    "compose.eval.yaml": "a769b442c9d37d9cad91e943b5563bedc3fff832028ee5ad3e6ccc4d8854822a",
+    "compose.yaml": "f944582575cb2fea20ae0e340a70a68b51c9e6f83c265d547148c6664572da8c",
+    "config/ollama.json": "20c34f1637e1a57d8fa12ec2df0f6781f93ecda72f1a0249ae4dc0bf75850952",
+    "data/cases_dev.jsonl": "2bae653f0f158b26db11751da4c0508afe155ae873537051cefcbb7a464307ef",
+    "data/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "data/cases_own.jsonl": "504599f341c356c91767d691ed09c233b17618751059fdb661f6a83973ea18f4",
+    "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "data/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "experiments/SCORING.md": "226a56a39b2fe74b4aa01afa1e653790e82339ca27c6460060be33eb936839d8",
+    "experiments/hypothesis.json": "0e706a127b4c14b44f0119f30618c66993db49a4e15c3bb947d7673fc59a754b",
+    "experiments/load_mix.json": "465adac70b382adbe22b59fd9ccf8bc20a4393090d898a3b53918830f27417af",
+    "reports/REPORT_TEMPLATE.md": "6dc654d70b22e868a8afdd9f9039147ffae9991b06294dbf47ee0062e840d4e9",
+    "requirements.in": "6c8bcd2fe6617d4e4ca824a33fd2735e51f43323b5d1cadc99ca171b23a4bd99",
+    "requirements.search.txt": "b2ad2d3581cd03887e3c1f2f895733f5bc3b4c1f51340f48d0a164610ba1c205",
+    "requirements.txt": "c5ba28ec54a98ab41cd49420af7ca667d239c0255e98876fc486fc4a48fcefd5",
+    "tests/test_agent_contracts.py": "9d5303b1cf50eff680be92e35206705caed5b2d9afcbe9d639608cf2b0b43772",
+    "tests/test_chat_cli.py": "bea1157212c1ada3374f9c8021f93ce552650b52bebf1f8dad0fe39ab8768761",
+    "tests/test_document_update.py": "43b55baceb9f68b9886d186dcf41bd6def9e0f99be5a140c88c9b8ee881c516d",
+    "tests/test_eval_stack.py": "aa5b659118aa810232e621cdd5f69f017adcfb66bb55f9750b1575c34ecd2a39",
+    "tests/test_evaluation.py": "012256bed771c96fb36ea6d7bdff781048d8ae53d2156a5a2eb870a47351ec45",
+    "tests/test_experiment_common.py": "f15c79dbe6aebe39e08ac30336108ab4c0a820a754ff882dbbea19009bd98500",
+    "tests/test_knowledge_contracts.py": "6869da403f1efa6ee5808ae5255e9a81dd2ee1c227653b921ea1c80fce16f936",
+    "tests/test_load_release.py": "881e3f48a701d67210ceebafb0e3695da6fbe0f500371dfee0779768c9fa1cd9",
+    "tests/test_local_llm_config.py": "5ce096ae2f632032a48f8a5d68aec198c57db5d953230ecaa6ee43dba881a2fc",
+    "tests/test_memory_cli.py": "db7091a4c236dd5e8e76d33e876f7d88a3ec2a3bc29fd44bd77c15d3c92370e7",
+    "tests/test_memory_contracts.py": "005ca8cf757fc69bb95884d731904c36b276452c68e0e89e5f69c97de6846da5",
+    "tests/test_prepare_tickets.py": "e085f77e3c624ad75e8661e0c5ed49d7f19403795a3b60d51e4512f39e802305",
+    "tests/test_read_api.py": "f25aa5d9cd1c64afe672c1cf8c47b37b85933245175fd542f29b5b1b86874343",
+    "tests/test_ticket_cli.py": "e8931f2e0f44d7216d8b6726043a49a0ca6185853b5813d0b1a15a5d60ad59bc",
+    "tests/test_ticket_contracts.py": "d59434eca16c38dd625f1afd829537bcc19bbbff5476aba04bb340c733189093",
+    "tests/test_ticket_dialog_cli.py": "cea9f8e116d14f371f2f94eea4696352492e50a770cdc6989e796a3bb5ff19fe",
+    "tests/test_trace.py": "4d53edfc041f535f2d3fc2929a895fb0f19d11b942cf9b567944b180fb830f2e",
+    "tests_agent/test_agent_runtime.py": "897aaeefe790feb6de921ed7076aad1b54e67c79bf77e2c52a8490de489596f5",
+    "tests_agent/test_domain_tickets.py": "e5c65178c9d3a2aab3281ed123698cd305dd5879c22751f12de7049f3e36738f",
+    "tests_agent/test_evaluation_isolation.py": "84432019c37b84b98720f6f1d33dcec21f73fe2406030b57762255f423d0e58b",
+    "tests_agent/test_memory_store.py": "1f53b5a1db93793e5efa337556143cc454fbb8dcc3595006e16af3e07f551cf0",
+    "tests_agent/test_profiles.py": "4ae0fe46df72f1d0580487e22b7b34d9901132da5fd7938285f850e6263afc38",
+    "tests_agent/test_request_state.py": "0421e36126ebc9c3f672dc15638208423f82e9a7233cd9135c2da7e6776845f7",
+    "tests_agent/test_tickets.py": "c8993a05bbbd37bf33c52346e0e50910ffddfeb91b9cc205b69d267807fca425",
+    "tests_agent/test_transport.py": "0a83b8dd628f5ae4603505b5ca317d5ae24b92e7f962768551f9b2d98229a4dd",
+    "tools/ask.py": "7b9235f920e97e9a2c58b63f30b128ff831f5e7427cbeb15d5eb1c1101b394e0",
+    "tools/chat.py": "764b39ff39321116ae1696d9b862163b400dd1075ceda3967caf667b8bb8bdbd",
+    "tools/check_step10.py": "63110becbd34b70a91cff374ef98095990b58a271a89ec19751c21b07a0ac1d3",
+    "tools/check_step11.py": "780d7548fb7d0cf52eea252ab6eba33aae353d28f3b691f55c0479d309f3e20f",
+    "tools/check_step12.py": "9d84ed730527fadc582a5272d928d24fb484c3f65fa9403a436d7175cd0e7bdf",
+    "tools/check_step13.py": "bbe89764b6e560bc886029c69fe1c09d879d479f2c7fc461528d68906d56c74b",
+    "tools/check_step13_fix.py": "81472ce5a1d0fc70c6ecfdfb759a93c75593e5cad2660543229d7d3934074e6f",
+    "tools/check_step9.py": "370c824c29d34facb6ec8483acb121a8f6542fef3235dfe03ffcd125d121e37f",
+    "tools/demo_update.py": "7fbc0a67229210786b6651d29b2884c04d524b4d2384f2cee9b25512862fb65a",
+    "tools/eval_review.py": "a81115144844dd505b216e66367430c5faa41740e9464774f6f39276ceee9c35",
+    "tools/eval_stack.py": "fb01d4fcdd3bc593623ea3617c98f457923036906859e7d439497e230a5ae2c0",
+    "tools/evaluate.py": "6d08bf99287e7906fedd533b6de255e7175ea3b65e44350a57965c0a3ebadad0",
+    "tools/experiment.py": "24b6bba2bdf51e3b4993a7e1ec07751b3573f365b76adfa35c677cc1d839b1ed",
+    "tools/experiment_common.py": "99e43b737af8927b0b58f68e03997f8b9e91326380fa4130d6482731cce07caf",
+    "tools/first_step.py": "4a7a61f555ea2233d7e1c138e7b7eac7b4f46e501bbfc59e261a35f6a6a73c40",
+    "tools/load.py": "99c3fbbee8737b010d1f88742b60ba8b1a5a27cacd02b17165a436d8dd162f52",
+    "tools/local_llm.py": "7c89c01a3f564d97c0036274b5e550826dacf87e52fd01d9fb90b5f80a58ff1b",
+    "tools/memory.py": "5f323cfe19d8be91ed2bdf4804d882eb04e5ea5fccad5587fdff5f533026dead",
+    "tools/prepare.py": "d7bf3d035121dcf668d4a2d77ebdfee6d2f56ec31e42c8233409ddcc0b3a3a2b",
+    "tools/prepare_tickets.py": "2dcf977af8ff150d93a917adf1c4acc0abae87f64f1da77dd479a533e6e59e6f",
+    "tools/release.py": "64f8d75ab84b5bc26c18d0ab58b2a74fbb59ea92ff595f63aece8f60a7f90fbc",
+    "tools/report.py": "31e403bb864d723a5bf87273c53ba34e2895eb89c74c27e7b068719eff04fd1d",
+    "tools/search_knowledge.py": "f6c8bb34d7996dc27e063c7f56e0ec0dc76b24c568e530f68dac623364e89ca6",
+    "tools/tickets.py": "43e8a1020f7d93ff346293889a13672aa50a37cb4c7d50d60926291ea725dc37",
+    "tools/validate_data.py": "18e4f2420b5c14a57106d31cc469c1f8723ba2429a1179aca094a784e5491476"
+  },
+  "profiles": {
+    "baseline": {
+      "profile": "baseline",
+      "config_version": "baseline-evaluation-v1",
+      "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082",
+      "configuration": {
+        "config_version": "baseline-evaluation-v1",
+        "prompt_version": "support-tickets-v2",
+        "tool_schema_version": "support-tools-v3",
+        "max_planning_calls": 4,
+        "max_provider_attempts": 8,
+        "max_attempts_per_call": 2,
+        "max_tool_calls": 8,
+        "max_repeated_tool_calls": 2,
+        "request_deadline_seconds": 300,
+        "max_parallel_requests": 4,
+        "max_input_bytes": 13500,
+        "max_history_messages": 16,
+        "max_history_chars": 6000,
+        "max_output_tokens_per_call": 768,
+        "max_answer_chars": 4000,
+        "temperature": 0.2,
+        "pricing": null,
+        "max_tool_result_bytes": 4500,
+        "memory_top_k": 3,
+        "max_memory_context_bytes": 1600,
+        "release_profile": "baseline",
+        "profile_spec_sha256": "62f3ea49cb687e86381fc464d5af26010597ea9bea32132735a441cb6d4bfa31",
+        "prompt_sha256": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+        "tool_schema_sha256": "f2a01de5ba322210b3dfc71974e02a26b3ca48b0ecbc0082a9435c738e17f03c",
+        "memory_configuration": {
+          "config_version": "user-memory-v1",
+          "max_active_memories": 100,
+          "max_key_chars": 80,
+          "max_value_chars": 500,
+          "max_query_chars": 4000,
+          "default_top_k": 3,
+          "max_top_k": 10,
+          "context_max_bytes": 1600,
+          "source_of_truth": "postgresql.agent_memories",
+          "index_policy": "current-owner-version-model-only"
+        },
+        "memory_model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+        "ticket_configuration": {
+          "config_version": "confirmed-tickets-v1",
+          "max_attempts": 2,
+          "deadline_seconds": 12,
+          "http_timeout_seconds": 4,
+          "lease_seconds": 20,
+          "max_parallel_confirmations": 4,
+          "max_response_bytes": 65536,
+          "confirmation_policy": "explicit-proposal-version-content-owner",
+          "external_idempotency": "proposal-id-owner"
+        },
+        "ticket_dialog_protocol": "ticket-dialog-v1",
+        "ticket_dialog_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": [
+                "review",
+                "revise",
+                "general"
+              ]
+            },
+            "content": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "service_id": {
+                      "type": "string",
+                      "enum": [
+                        "auth",
+                        "upload",
+                        "search"
+                      ]
+                    },
+                    "subject": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 300
+                    },
+                    "description": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 3000
+                    },
+                    "priority": {
+                      "type": "string",
+                      "enum": [
+                        "P1",
+                        "P2",
+                        "P3"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "service_id",
+                    "subject",
+                    "description",
+                    "priority"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "operation",
+            "content"
+          ]
+        },
+        "ticket_dialog_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+        "ticket_dialog_prompt_sha256": "7bd8d01e62d300b53bf24c364533fb5ec4ff57d329de124d5a7dcc80ae1ee318",
+        "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082"
+      },
+      "model_profile": {
+        "schema_version": 1,
+        "source": "ollama_local",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "num_ctx": 16384,
+        "seed": 42,
+        "server_version": "0.40.22",
+        "configured_at": "2026-12-12T15:35:33Z",
+        "host_base_url": "http://127.0.0.1:11434",
+        "metadata": {
+          "size_bytes": 2497293803,
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "details": {
+            "format": "gguf",
+            "family": "qwen3",
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "model_context_length": 262144,
+          "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+          "show_metadata": {
+            "capabilities": [
+              "completion",
+              "thinking",
+              "tools"
+            ],
+            "details": {
+              "format": "gguf",
+              "family": "qwen3",
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "model_info": {
+              "general.architecture": "qwen3",
+              "qwen3.context_length": 262144,
+              "qwen3.block_count": 36,
+              "qwen3.embedding_length": 2560,
+              "qwen3.attention.head_count": 32,
+              "qwen3.attention.head_count_kv": 8
+            }
+          }
+        },
+        "hardware": {
+          "system": "Darwin",
+          "machine": "arm64",
+          "os_version": "26.6.2",
+          "memory_bytes": 25769803776,
+          "chip": "Apple M5 Pro"
+        }
+      }
+    },
+    "candidate": {
+      "profile": "candidate",
+      "config_version": "candidate-query-v1",
+      "configuration_sha256": "e369963212ccbf1d34f0296b43fed60b971cc43442201f505080f924250a2ff6",
+      "configuration": {
+        "config_version": "candidate-query-v1",
+        "prompt_version": "support-query-v1",
+        "tool_schema_version": "support-tools-v3",
+        "max_planning_calls": 4,
+        "max_provider_attempts": 8,
+        "max_attempts_per_call": 2,
+        "max_tool_calls": 8,
+        "max_repeated_tool_calls": 2,
+        "request_deadline_seconds": 300,
+        "max_parallel_requests": 4,
+        "max_input_bytes": 13500,
+        "max_history_messages": 16,
+        "max_history_chars": 6000,
+        "max_output_tokens_per_call": 768,
+        "max_answer_chars": 4000,
+        "temperature": 0.2,
+        "pricing": null,
+        "max_tool_result_bytes": 4500,
+        "memory_top_k": 3,
+        "max_memory_context_bytes": 1600,
+        "release_profile": "candidate",
+        "profile_spec_sha256": "666d4d4cf6d40c70bb2af17e6d2c259d4ba3f8b39c7dd49c3b3ecb1d829d58a3",
+        "prompt_sha256": "871544b28543fd62b53e43edd137c068371f0391f220c0f18b3bab94313856ee",
+        "tool_schema_sha256": "f2a01de5ba322210b3dfc71974e02a26b3ca48b0ecbc0082a9435c738e17f03c",
+        "memory_configuration": {
+          "config_version": "user-memory-v1",
+          "max_active_memories": 100,
+          "max_key_chars": 80,
+          "max_value_chars": 500,
+          "max_query_chars": 4000,
+          "default_top_k": 3,
+          "max_top_k": 10,
+          "context_max_bytes": 1600,
+          "source_of_truth": "postgresql.agent_memories",
+          "index_policy": "current-owner-version-model-only"
+        },
+        "memory_model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+        "ticket_configuration": {
+          "config_version": "confirmed-tickets-v1",
+          "max_attempts": 2,
+          "deadline_seconds": 12,
+          "http_timeout_seconds": 4,
+          "lease_seconds": 20,
+          "max_parallel_confirmations": 4,
+          "max_response_bytes": 65536,
+          "confirmation_policy": "explicit-proposal-version-content-owner",
+          "external_idempotency": "proposal-id-owner"
+        },
+        "ticket_dialog_protocol": "ticket-dialog-v1",
+        "ticket_dialog_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": [
+                "review",
+                "revise",
+                "general"
+              ]
+            },
+            "content": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "service_id": {
+                      "type": "string",
+                      "enum": [
+                        "auth",
+                        "upload",
+                        "search"
+                      ]
+                    },
+                    "subject": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 300
+                    },
+                    "description": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 3000
+                    },
+                    "priority": {
+                      "type": "string",
+                      "enum": [
+                        "P1",
+                        "P2",
+                        "P3"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "service_id",
+                    "subject",
+                    "description",
+                    "priority"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "operation",
+            "content"
+          ]
+        },
+        "ticket_dialog_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+        "ticket_dialog_prompt_sha256": "7bd8d01e62d300b53bf24c364533fb5ec4ff57d329de124d5a7dcc80ae1ee318",
+        "configuration_sha256": "e369963212ccbf1d34f0296b43fed60b971cc43442201f505080f924250a2ff6"
+      },
+      "model_profile": {
+        "schema_version": 1,
+        "source": "ollama_local",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "num_ctx": 16384,
+        "seed": 42,
+        "server_version": "0.40.22",
+        "configured_at": "2026-12-12T15:35:33Z",
+        "host_base_url": "http://127.0.0.1:11434",
+        "metadata": {
+          "size_bytes": 2497293803,
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "details": {
+            "format": "gguf",
+            "family": "qwen3",
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "model_context_length": 262144,
+          "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+          "show_metadata": {
+            "capabilities": [
+              "completion",
+              "thinking",
+              "tools"
+            ],
+            "details": {
+              "format": "gguf",
+              "family": "qwen3",
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "model_info": {
+              "general.architecture": "qwen3",
+              "qwen3.context_length": 262144,
+              "qwen3.block_count": 36,
+              "qwen3.embedding_length": 2560,
+              "qwen3.attention.head_count": 32,
+              "qwen3.attention.head_count_kv": 8
+            }
+          }
+        },
+        "hardware": {
+          "system": "Darwin",
+          "machine": "arm64",
+          "os_version": "26.6.2",
+          "memory_bytes": 25769803776,
+          "chip": "Apple M5 Pro"
+        }
+      }
+    }
+  },
+  "model": {
+    "schema_version": 1,
+    "source": "ollama_local",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "num_ctx": 16384,
+    "seed": 42,
+    "server_version": "0.40.22",
+    "configured_at": "2026-12-12T15:35:33Z",
+    "host_base_url": "http://127.0.0.1:11434",
+    "metadata": {
+      "size_bytes": 2497293803,
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "details": {
+        "format": "gguf",
+        "family": "qwen3",
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "model_context_length": 262144,
+      "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+      "show_metadata": {
+        "capabilities": [
+          "completion",
+          "thinking",
+          "tools"
+        ],
+        "details": {
+          "format": "gguf",
+          "family": "qwen3",
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "model_info": {
+          "general.architecture": "qwen3",
+          "qwen3.context_length": 262144,
+          "qwen3.block_count": 36,
+          "qwen3.embedding_length": 2560,
+          "qwen3.attention.head_count": 32,
+          "qwen3.attention.head_count_kv": 8
+        }
+      }
+    },
+    "hardware": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "os_version": "26.6.2",
+      "memory_bytes": 25769803776,
+      "chip": "Apple M5 Pro"
+    }
+  },
+  "runtime": {
+    "image_id": "sha256:9af5a6063d4fe834b3b1f6fed1fbc2a7b79e562495f75a79b9a509fe71bb4ed3",
+    "application_files_verified": 30
+  },
+  "hardware": {
+    "platform": "Darwin",
+    "os_version": "26.6.2",
+    "architecture": "arm64",
+    "cpu": "Apple M5 Pro",
+    "memory_bytes": 25769803776,
+    "gpu_peak_utilization": null,
+    "process_peak_memory": null,
+    "resource_limits": "Peak CPU/GPU/RAM use is not measured by this host client."
+  },
+  "git": {
+    "commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+    "dirty": true
+  },
+  "source_archive": "source.zip",
+  "source_archive_sha256": "4bc4a58a22146c93e909e28699c411a1b93515563408acbd304e1e96a454d342",
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220"
+}

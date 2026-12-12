@@ -1,0 +1,30 @@
+{
+  "status": "created",
+  "namespace": "main",
+  "index_id": "de9f6c5b186f41b790787dbc92e1017472f6bda4d9c7a88dcdbe8cc9aa68676d",
+  "documents": 28,
+  "current_documents": 23,
+  "chunks": 28,
+  "config_version": "search-v1",
+  "configuration": {
+    "config_version": "search-v1",
+    "namespace": "main",
+    "chunker_version": "chars-token-checked-v1",
+    "chunk_size_chars": 400,
+    "chunk_overlap_chars": 60,
+    "max_embedding_tokens": 512,
+    "default_top_k": 5,
+    "max_top_k": 30,
+    "max_query_chars": 1000,
+    "context_max_chars": 20000,
+    "max_corpus_bytes": 8388608,
+    "max_documents": 5000,
+    "index_format": "pgvector-cosine-exact-v1"
+  },
+  "model": {
+    "id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimensions": 384
+  },
+  "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+}

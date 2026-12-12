@@ -1,0 +1,4008 @@
+{
+  "format": "nimbus-step11-smoke-v1",
+  "run_id": "20261212T154026141764Z-c3bf69b7",
+  "checks": [
+    {
+      "name": "Локальная модель доступна; digest и версия совпадают",
+      "ok": true
+    },
+    {
+      "name": "приветствие: SSE Content-Type",
+      "ok": true
+    },
+    {
+      "name": "приветствие: завершённый ответ",
+      "ok": true
+    },
+    {
+      "name": "приветствие: непустой ответ",
+      "ok": true
+    },
+    {
+      "name": "приветствие: TTFT по содержательному тексту",
+      "ok": true
+    },
+    {
+      "name": "приветствие: версия конфигурации",
+      "ok": true
+    },
+    {
+      "name": "приветствие: результат сохранён",
+      "ok": true
+    },
+    {
+      "name": "Приветствие: нет лишних инструментов",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: SSE Content-Type",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: завершённый ответ",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: непустой ответ",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: TTFT по содержательному тексту",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: версия конфигурации",
+      "ok": true
+    },
+    {
+      "name": "повтор приветствия: результат сохранён",
+      "ok": true
+    },
+    {
+      "name": "Повтор: прежний request_id",
+      "ok": true
+    },
+    {
+      "name": "Повтор: признак replay",
+      "ok": true
+    },
+    {
+      "name": "Повтор: прежний ответ и число обращений к модели",
+      "ok": true
+    },
+    {
+      "name": "Тот же ключ с другим текстом: HTTP 409",
+      "ok": true
+    },
+    {
+      "name": "boris: чужой запрос недоступен",
+      "ok": true
+    },
+    {
+      "name": "boris: чужой диалог недоступен",
+      "ok": true
+    },
+    {
+      "name": "olga: чужой запрос недоступен",
+      "ok": true
+    },
+    {
+      "name": "olga: чужой диалог недоступен",
+      "ok": true
+    },
+    {
+      "name": "тариф и документ: SSE Content-Type",
+      "ok": true
+    },
+    {
+      "name": "тариф и документ: завершённый ответ",
+      "ok": false
+    },
+    {
+      "name": "текущее состояние: SSE Content-Type",
+      "ok": true
+    },
+    {
+      "name": "текущее состояние: завершённый ответ",
+      "ok": false
+    },
+    {
+      "name": "Jaeger сохранил трассу агента",
+      "ok": true
+    },
+    {
+      "name": "Трасса не содержит значения секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса связывает историю, модель и фиксацию",
+      "ok": true
+    }
+  ],
+  "attempts": [
+    {
+      "label": "приветствие",
+      "text": "Здравствуйте!",
+      "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+      "idempotency_key": "check11-8732b8c387e84324a31e4fc70f8b298d",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+            "replayed": false,
+            "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+            "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+          },
+          "client_seconds": 0.03493533300206764
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "planning",
+            "step": 1
+          },
+          "client_seconds": 0.039229875001183245
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 2.9490596249961527
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "З"
+          },
+          "client_seconds": 3.0361752079988946
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д"
+          },
+          "client_seconds": 3.0488237909958116
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "рав"
+          },
+          "client_seconds": 3.061778625000443
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ств"
+          },
+          "client_seconds": 3.0741785829959554
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "уй"
+          },
+          "client_seconds": 3.086213582995697
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "те"
+          },
+          "client_seconds": 3.1000329579983372
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "!"
+          },
+          "client_seconds": 3.1118585410004016
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Как"
+          },
+          "client_seconds": 3.1253930410020985
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " я"
+          },
+          "client_seconds": 3.1380034159956267
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " могу"
+          },
+          "client_seconds": 3.150215499998012
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вам"
+          },
+          "client_seconds": 3.162799249999807
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пом"
+          },
+          "client_seconds": 3.175407916001859
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "оч"
+          },
+          "client_seconds": 3.187592415997642
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ь"
+          },
+          "client_seconds": 3.2008260000002338
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "?"
+          },
+          "client_seconds": 3.212617457997112
+        },
+        {
+          "event": "done",
+          "data": {
+            "answer_text": "Здравствуйте! Как я могу вам помочь?",
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+            "finished_at": "2026-12-12T15:40:29.423283+00:00",
+            "metrics": {
+              "api_cost": {
+                "amount": 0,
+                "currency": "USD",
+                "source": "local_no_api_billing"
+              },
+              "citations": [],
+              "elapsed_seconds": 3.2249263349985995,
+              "hardware_cost": {
+                "amount": null,
+                "reason": "not_estimated"
+              },
+              "history_omitted": 0,
+              "llm_attempts": 2,
+              "llm_calls": [
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 2.9007788349990733,
+                      "first_event_seconds": 2.674311292998027,
+                      "provider_metrics": {
+                        "eval_duration_ns": 226988000,
+                        "load_duration_ns": 2049382375,
+                        "prompt_eval_duration_ns": 610867000,
+                        "total_duration_ns": 2894971208
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 2.674311292998027,
+                      "ttft_seconds": 2.674311292998027,
+                      "usage": {
+                        "cached_input_tokens": 0,
+                        "input_tokens": 846,
+                        "output_tokens": 17,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 863
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 2.900790084997425,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 2.674311292998027,
+                  "input_bytes": 3517,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "planning",
+                  "provider_metrics": {
+                    "eval_duration_ns": 226988000,
+                    "load_duration_ns": 2049382375,
+                    "prompt_eval_duration_ns": 610867000,
+                    "total_duration_ns": 2894971208
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 2.674311292998027,
+                  "ttft_seconds": 2.674311292998027,
+                  "usage": {
+                    "cached_input_tokens": 0,
+                    "input_tokens": 846,
+                    "output_tokens": 17,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 863
+                  }
+                },
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 0.26409316699937335,
+                      "first_event_seconds": 0.07460966700091376,
+                      "provider_metrics": {
+                        "eval_duration_ns": 189423000,
+                        "load_duration_ns": 716917,
+                        "prompt_eval_duration_ns": 57241000,
+                        "total_duration_ns": 259392875
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 0.07460966700091376,
+                      "ttft_seconds": 0.07460966700091376,
+                      "usage": {
+                        "cached_input_tokens": 314,
+                        "input_tokens": 348,
+                        "output_tokens": 16,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 364
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 0.26410104199749185,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 0.07460966700091376,
+                  "input_bytes": 1866,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "final",
+                  "provider_metrics": {
+                    "eval_duration_ns": 189423000,
+                    "load_duration_ns": 716917,
+                    "prompt_eval_duration_ns": 57241000,
+                    "total_duration_ns": 259392875
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.07460966700091376,
+                  "ttft_seconds": 0.07460966700091376,
+                  "usage": {
+                    "cached_input_tokens": 314,
+                    "input_tokens": 348,
+                    "output_tokens": 16,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 364
+                  }
+                }
+              ],
+              "retries": 0,
+              "tokens": {
+                "complete": true,
+                "reported_input": 1194,
+                "reported_output": 33,
+                "source": "ollama_reported"
+              },
+              "tool_calls": [],
+              "ttft_seconds": 3.0350095850008074
+            },
+            "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+            "started_at": "2026-12-12T15:40:26.211029+00:00",
+            "state": "completed",
+            "terminal_reason": null,
+            "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+          },
+          "client_seconds": 3.2372250409971457
+        }
+      ],
+      "done": {
+        "answer_text": "Здравствуйте! Как я могу вам помочь?",
+        "config_version": "baseline-local-read-v1:d8d493aea6ca",
+        "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+        "finished_at": "2026-12-12T15:40:29.423283+00:00",
+        "metrics": {
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 3.2249263349985995,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 2,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 2.9007788349990733,
+                  "first_event_seconds": 2.674311292998027,
+                  "provider_metrics": {
+                    "eval_duration_ns": 226988000,
+                    "load_duration_ns": 2049382375,
+                    "prompt_eval_duration_ns": 610867000,
+                    "total_duration_ns": 2894971208
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 2.674311292998027,
+                  "ttft_seconds": 2.674311292998027,
+                  "usage": {
+                    "cached_input_tokens": 0,
+                    "input_tokens": 846,
+                    "output_tokens": 17,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 863
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 2.900790084997425,
+              "finish_reason": "stop",
+              "first_event_seconds": 2.674311292998027,
+              "input_bytes": 3517,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 226988000,
+                "load_duration_ns": 2049382375,
+                "prompt_eval_duration_ns": 610867000,
+                "total_duration_ns": 2894971208
+              },
+              "status": "completed",
+              "text_ttft_seconds": 2.674311292998027,
+              "ttft_seconds": 2.674311292998027,
+              "usage": {
+                "cached_input_tokens": 0,
+                "input_tokens": 846,
+                "output_tokens": 17,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 863
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.26409316699937335,
+                  "first_event_seconds": 0.07460966700091376,
+                  "provider_metrics": {
+                    "eval_duration_ns": 189423000,
+                    "load_duration_ns": 716917,
+                    "prompt_eval_duration_ns": 57241000,
+                    "total_duration_ns": 259392875
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.07460966700091376,
+                  "ttft_seconds": 0.07460966700091376,
+                  "usage": {
+                    "cached_input_tokens": 314,
+                    "input_tokens": 348,
+                    "output_tokens": 16,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 364
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.26410104199749185,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.07460966700091376,
+              "input_bytes": 1866,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 189423000,
+                "load_duration_ns": 716917,
+                "prompt_eval_duration_ns": 57241000,
+                "total_duration_ns": 259392875
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.07460966700091376,
+              "ttft_seconds": 0.07460966700091376,
+              "usage": {
+                "cached_input_tokens": 314,
+                "input_tokens": 348,
+                "output_tokens": 16,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 364
+              }
+            }
+          ],
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 1194,
+            "reported_output": 33,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 3.0350095850008074
+        },
+        "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+        "started_at": "2026-12-12T15:40:26.211029+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+      },
+      "error": null,
+      "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+      "trace_id": "dea945767004418cd7f3fbb96d71b5fa",
+      "replayed": false,
+      "client_elapsed_seconds": 3.2375419160016463
+    },
+    {
+      "label": "повтор приветствия",
+      "text": "Здравствуйте!",
+      "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+      "idempotency_key": "check11-8732b8c387e84324a31e4fc70f8b298d",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+            "replayed": true,
+            "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+            "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+          },
+          "client_seconds": 0.033873542000947054
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Здравствуйте! Как я могу вам помочь?"
+          },
+          "client_seconds": 0.033883666998008266
+        },
+        {
+          "event": "done",
+          "data": {
+            "answer_text": "Здравствуйте! Как я могу вам помочь?",
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+            "finished_at": "2026-12-12T15:40:29.423283+00:00",
+            "metrics": {
+              "api_cost": {
+                "amount": 0,
+                "currency": "USD",
+                "source": "local_no_api_billing"
+              },
+              "citations": [],
+              "elapsed_seconds": 3.2249263349985995,
+              "hardware_cost": {
+                "amount": null,
+                "reason": "not_estimated"
+              },
+              "history_omitted": 0,
+              "llm_attempts": 2,
+              "llm_calls": [
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 2.9007788349990733,
+                      "first_event_seconds": 2.674311292998027,
+                      "provider_metrics": {
+                        "eval_duration_ns": 226988000,
+                        "load_duration_ns": 2049382375,
+                        "prompt_eval_duration_ns": 610867000,
+                        "total_duration_ns": 2894971208
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 2.674311292998027,
+                      "ttft_seconds": 2.674311292998027,
+                      "usage": {
+                        "cached_input_tokens": 0,
+                        "input_tokens": 846,
+                        "output_tokens": 17,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 863
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 2.900790084997425,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 2.674311292998027,
+                  "input_bytes": 3517,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "planning",
+                  "provider_metrics": {
+                    "eval_duration_ns": 226988000,
+                    "load_duration_ns": 2049382375,
+                    "prompt_eval_duration_ns": 610867000,
+                    "total_duration_ns": 2894971208
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 2.674311292998027,
+                  "ttft_seconds": 2.674311292998027,
+                  "usage": {
+                    "cached_input_tokens": 0,
+                    "input_tokens": 846,
+                    "output_tokens": 17,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 863
+                  }
+                },
+                {
+                  "attempt_summaries": [
+                    {
+                      "attempt": 1,
+                      "elapsed_seconds": 0.26409316699937335,
+                      "first_event_seconds": 0.07460966700091376,
+                      "provider_metrics": {
+                        "eval_duration_ns": 189423000,
+                        "load_duration_ns": 716917,
+                        "prompt_eval_duration_ns": 57241000,
+                        "total_duration_ns": 259392875
+                      },
+                      "status": "completed",
+                      "text_ttft_seconds": 0.07460966700091376,
+                      "ttft_seconds": 0.07460966700091376,
+                      "usage": {
+                        "cached_input_tokens": 314,
+                        "input_tokens": 348,
+                        "output_tokens": 16,
+                        "reason": null,
+                        "reasoning_output_tokens": null,
+                        "source": "provider",
+                        "total_tokens": 364
+                      }
+                    }
+                  ],
+                  "completed": true,
+                  "elapsed_seconds": 0.26410104199749185,
+                  "finish_reason": "stop",
+                  "first_event_seconds": 0.07460966700091376,
+                  "input_bytes": 1866,
+                  "model": "qwen3:4b-instruct-2507-q4_K_M",
+                  "phase": "final",
+                  "provider_metrics": {
+                    "eval_duration_ns": 189423000,
+                    "load_duration_ns": 716917,
+                    "prompt_eval_duration_ns": 57241000,
+                    "total_duration_ns": 259392875
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.07460966700091376,
+                  "ttft_seconds": 0.07460966700091376,
+                  "usage": {
+                    "cached_input_tokens": 314,
+                    "input_tokens": 348,
+                    "output_tokens": 16,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 364
+                  }
+                }
+              ],
+              "retries": 0,
+              "tokens": {
+                "complete": true,
+                "reported_input": 1194,
+                "reported_output": 33,
+                "source": "ollama_reported"
+              },
+              "tool_calls": [],
+              "ttft_seconds": 3.0350095850008074
+            },
+            "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+            "started_at": "2026-12-12T15:40:26.211029+00:00",
+            "state": "completed",
+            "terminal_reason": null,
+            "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+          },
+          "client_seconds": 0.033920959001989104
+        }
+      ],
+      "done": {
+        "answer_text": "Здравствуйте! Как я могу вам помочь?",
+        "config_version": "baseline-local-read-v1:d8d493aea6ca",
+        "dialog_id": "1e7226a6-f748-4547-b7e2-8ab12d189a87",
+        "finished_at": "2026-12-12T15:40:29.423283+00:00",
+        "metrics": {
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 3.2249263349985995,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 2,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 2.9007788349990733,
+                  "first_event_seconds": 2.674311292998027,
+                  "provider_metrics": {
+                    "eval_duration_ns": 226988000,
+                    "load_duration_ns": 2049382375,
+                    "prompt_eval_duration_ns": 610867000,
+                    "total_duration_ns": 2894971208
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 2.674311292998027,
+                  "ttft_seconds": 2.674311292998027,
+                  "usage": {
+                    "cached_input_tokens": 0,
+                    "input_tokens": 846,
+                    "output_tokens": 17,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 863
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 2.900790084997425,
+              "finish_reason": "stop",
+              "first_event_seconds": 2.674311292998027,
+              "input_bytes": 3517,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 226988000,
+                "load_duration_ns": 2049382375,
+                "prompt_eval_duration_ns": 610867000,
+                "total_duration_ns": 2894971208
+              },
+              "status": "completed",
+              "text_ttft_seconds": 2.674311292998027,
+              "ttft_seconds": 2.674311292998027,
+              "usage": {
+                "cached_input_tokens": 0,
+                "input_tokens": 846,
+                "output_tokens": 17,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 863
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.26409316699937335,
+                  "first_event_seconds": 0.07460966700091376,
+                  "provider_metrics": {
+                    "eval_duration_ns": 189423000,
+                    "load_duration_ns": 716917,
+                    "prompt_eval_duration_ns": 57241000,
+                    "total_duration_ns": 259392875
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.07460966700091376,
+                  "ttft_seconds": 0.07460966700091376,
+                  "usage": {
+                    "cached_input_tokens": 314,
+                    "input_tokens": 348,
+                    "output_tokens": 16,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 364
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.26410104199749185,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.07460966700091376,
+              "input_bytes": 1866,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 189423000,
+                "load_duration_ns": 716917,
+                "prompt_eval_duration_ns": 57241000,
+                "total_duration_ns": 259392875
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.07460966700091376,
+              "ttft_seconds": 0.07460966700091376,
+              "usage": {
+                "cached_input_tokens": 314,
+                "input_tokens": 348,
+                "output_tokens": 16,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 364
+              }
+            }
+          ],
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 1194,
+            "reported_output": 33,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 3.0350095850008074
+        },
+        "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+        "started_at": "2026-12-12T15:40:26.211029+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "dea945767004418cd7f3fbb96d71b5fa"
+      },
+      "error": null,
+      "request_id": "fa4dea55-ad54-481c-a3a0-21786191dc83",
+      "trace_id": "dea945767004418cd7f3fbb96d71b5fa",
+      "replayed": true,
+      "client_elapsed_seconds": 0.03393833400332369
+    },
+    {
+      "label": "тариф и документ",
+      "text": "Наша команда работает на Team и не может загрузить файл 800 МиБ. Проверьте наш фактический тариф и объясните лимит по действующим правилам.",
+      "dialog_id": "582416d9-7ba3-4ebc-bdbe-190829547e85",
+      "idempotency_key": "check11-8ee4522989974ea8b9ed17941fe854af",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "582416d9-7ba3-4ebc-bdbe-190829547e85",
+            "replayed": false,
+            "request_id": "f58590d8-8d40-43b0-afaf-97b3eb26fedb",
+            "trace_id": "a486a0ab6b9f48ec421abce418f01c59"
+          },
+          "client_seconds": 0.050063458998920396
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "planning",
+            "step": 1
+          },
+          "client_seconds": 0.05729133400018327
+        },
+        {
+          "event": "status",
+          "data": {
+            "name": "get_account",
+            "stage": "tool"
+          },
+          "client_seconds": 0.37449991700123064
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "planning",
+            "step": 2
+          },
+          "client_seconds": 0.39418716699583456
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 5.094894791996921
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "В"
+          },
+          "client_seconds": 5.242952166998293
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "аш"
+          },
+          "client_seconds": 5.254939041995385
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " текущ"
+          },
+          "client_seconds": 5.267601708997972
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ий"
+          },
+          "client_seconds": 5.279467959000613
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " т"
+          },
+          "client_seconds": 5.292443958998774
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ар"
+          },
+          "client_seconds": 5.3051191669947
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "иф"
+          },
+          "client_seconds": 5.31786404200102
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —"
+          },
+          "client_seconds": 5.329863250000926
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team"
+          },
+          "client_seconds": 5.341625959001249
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 5.353755249998358
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " который"
+          },
+          "client_seconds": 5.366350500000408
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " предус"
+          },
+          "client_seconds": 5.380885124999622
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "мат"
+          },
+          "client_seconds": 5.391417874998297
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "р"
+          },
+          "client_seconds": 5.403292541996052
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ивает"
+          },
+          "client_seconds": 5.415091541995935
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " л"
+          },
+          "client_seconds": 5.427799042001425
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "им"
+          },
+          "client_seconds": 5.439654083995265
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          },
+          "client_seconds": 5.451634416996967
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " хр"
+          },
+          "client_seconds": 5.463942499998666
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ани"
+          },
+          "client_seconds": 5.477826249996724
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          },
+          "client_seconds": 5.488065749996167
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ща"
+          },
+          "client_seconds": 5.500445541998488
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " "
+          },
+          "client_seconds": 5.5120767499975045
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "5"
+          },
+          "client_seconds": 5.524403208997683
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 5.536314124998171
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 5.548048666998511
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Г"
+          },
+          "client_seconds": 5.560549124995305
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б"
+          },
+          "client_seconds": 5.57234479199542
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 5.583924083999591
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " На"
+          },
+          "client_seconds": 5.595926583999244
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " данный"
+          },
+          "client_seconds": 5.608001291999244
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " момент"
+          },
+          "client_seconds": 5.619791624994832
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вы"
+          },
+          "client_seconds": 5.632216375001008
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " использ"
+          },
+          "client_seconds": 5.6436291669961065
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ует"
+          },
+          "client_seconds": 5.656088666997675
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "е"
+          },
+          "client_seconds": 5.668182875000639
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " "
+          },
+          "client_seconds": 5.679856292001205
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "4"
+          },
+          "client_seconds": 5.692038249995676
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "8"
+          },
+          "client_seconds": 5.704120417001832
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 5.715221999998903
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Г"
+          },
+          "client_seconds": 5.727825417001441
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б"
+          },
+          "client_seconds": 5.739934541998082
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 5.752222625000286
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " что"
+          },
+          "client_seconds": 5.765119374998903
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " о"
+          },
+          "client_seconds": 5.776800833999005
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "став"
+          },
+          "client_seconds": 5.789014750000206
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ляет"
+          },
+          "client_seconds": 5.8012437090001185
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " свобод"
+          },
+          "client_seconds": 5.812991250000778
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ное"
+          },
+          "client_seconds": 5.825943749994622
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " место"
+          },
+          "client_seconds": 5.838061041999026
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на"
+          },
+          "client_seconds": 5.8496092919958755
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " "
+          },
+          "client_seconds": 5.862158541996905
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2"
+          },
+          "client_seconds": 5.87463349999598
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 5.886714416999894
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Г"
+          },
+          "client_seconds": 5.899087749996397
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б"
+          },
+          "client_seconds": 5.910576166999817
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 5.922743416995218
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Ф"
+          },
+          "client_seconds": 5.934805958997458
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "айл"
+          },
+          "client_seconds": 5.947322249994613
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " объ"
+          },
+          "client_seconds": 5.958779916996718
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ём"
+          },
+          "client_seconds": 5.970872583995515
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          },
+          "client_seconds": 5.982969917000446
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " "
+          },
+          "client_seconds": 5.996420958996168
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "8"
+          },
+          "client_seconds": 6.0082439170000725
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 6.021797124994919
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и"
+          },
+          "client_seconds": 6.034077625001373
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Б"
+          },
+          "client_seconds": 6.045897167001385
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ("
+          },
+          "client_seconds": 6.0597997500008205
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 6.071924042000319
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 6.084188834000088
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "8"
+          },
+          "client_seconds": 6.097188084000663
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Г"
+          },
+          "client_seconds": 6.109791458999098
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б"
+          },
+          "client_seconds": 6.122834166999382
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ")"
+          },
+          "client_seconds": 6.135463916994922
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не"
+          },
+          "client_seconds": 6.147565833998669
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пр"
+          },
+          "client_seconds": 6.160905291995732
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ев"
+          },
+          "client_seconds": 6.172819874998822
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ыш"
+          },
+          "client_seconds": 6.185438084001362
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ает"
+          },
+          "client_seconds": 6.198425541995675
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " текущ"
+          },
+          "client_seconds": 6.210252999997465
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ий"
+          },
+          "client_seconds": 6.223203249996004
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " л"
+          },
+          "client_seconds": 6.235776083995006
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "им"
+          },
+          "client_seconds": 6.247803166996164
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          },
+          "client_seconds": 6.2613081249946845
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и"
+          },
+          "client_seconds": 6.2732156249985565
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " может"
+          },
+          "client_seconds": 6.286061916995095
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " быть"
+          },
+          "client_seconds": 6.29862733399932
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг"
+          },
+          "client_seconds": 6.3108104999992065
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ру"
+          },
+          "client_seconds": 6.324328208997031
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "жен"
+          },
+          "client_seconds": 6.336728333997598
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " без"
+          },
+          "client_seconds": 6.3494454589963425
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " проблем"
+          },
+          "client_seconds": 6.3628729170013685
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 6.374867250000534
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 6.387723708998237
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "С"
+          },
+          "client_seconds": 6.400619291998737
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ог"
+          },
+          "client_seconds": 6.412487834000785
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лас"
+          },
+          "client_seconds": 6.425819124997361
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "но"
+          },
+          "client_seconds": 6.438414459000342
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прав"
+          },
+          "client_seconds": 6.450599958996463
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ил"
+          },
+          "client_seconds": 6.463717708997137
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ам"
+          },
+          "client_seconds": 6.475519874999009
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сервис"
+          },
+          "client_seconds": 6.488373291998869
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 6.50114775000111
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 6.51290070899995
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " л"
+          },
+          "client_seconds": 6.526007916996605
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "им"
+          },
+          "client_seconds": 6.538515416999871
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          },
+          "client_seconds": 6.550924999995914
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " по"
+          },
+          "client_seconds": 6.563973459000408
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " хр"
+          },
+          "client_seconds": 6.576258417000645
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ани"
+          },
+          "client_seconds": 6.589507749995391
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          },
+          "client_seconds": 6.602456959000847
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "щу"
+          },
+          "client_seconds": 6.615049458996509
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " оп"
+          },
+          "client_seconds": 6.628740084001038
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ред"
+          },
+          "client_seconds": 6.6408167089975905
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "еля"
+          },
+          "client_seconds": 6.654352291996474
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ется"
+          },
+          "client_seconds": 6.667435625000508
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в"
+          },
+          "client_seconds": 6.680712124994898
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " г"
+          },
+          "client_seconds": 6.694732333999127
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "иг"
+          },
+          "client_seconds": 6.707355334001477
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "аб"
+          },
+          "client_seconds": 6.72043487499468
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ай"
+          },
+          "client_seconds": 6.733670000001439
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "та"
+          },
+          "client_seconds": 6.745761958998628
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "х"
+          },
+          "client_seconds": 6.759500749998551
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и"
+          },
+          "client_seconds": 6.77203699999518
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не"
+          },
+          "client_seconds": 6.785053667001193
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " зависит"
+          },
+          "client_seconds": 6.7983729999978095
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " от"
+          },
+          "client_seconds": 6.810763458997826
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " размер"
+          },
+          "client_seconds": 6.824638917001721
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 6.838121542001318
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " от"
+          },
+          "client_seconds": 6.850657709001098
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "дель"
+          },
+          "client_seconds": 6.865201458997035
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ных"
+          },
+          "client_seconds": 6.877966959000332
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файл"
+          },
+          "client_seconds": 6.893276374998095
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          },
+          "client_seconds": 6.906176541997411
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 6.918802916996356
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " если"
+          },
+          "client_seconds": 6.9324446669998
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " об"
+          },
+          "client_seconds": 6.944554166999296
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "щий"
+          },
+          "client_seconds": 6.958384083998681
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " объ"
+          },
+          "client_seconds": 6.970615916994575
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ём"
+          },
+          "client_seconds": 6.983679334000044
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не"
+          },
+          "client_seconds": 6.997501166995789
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пр"
+          },
+          "client_seconds": 7.0106837499988615
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ев"
+          },
+          "client_seconds": 7.024854208997567
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ыш"
+          },
+          "client_seconds": 7.049193874998309
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ает"
+          },
+          "client_seconds": 7.049645624996629
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " установлен"
+          },
+          "client_seconds": 7.063587999997253
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ный"
+          },
+          "client_seconds": 7.076839417000883
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " л"
+          },
+          "client_seconds": 7.09045674999652
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "им"
+          },
+          "client_seconds": 7.102251917000103
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          },
+          "client_seconds": 7.114824416996271
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ["
+          },
+          "client_seconds": 7.128854666996631
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "document"
+          },
+          "client_seconds": 7.141425875001005
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_id"
+          },
+          "client_seconds": 7.154225708996819
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@"
+          },
+          "client_seconds": 7.167341458996816
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "version"
+          },
+          "client_seconds": 7.179635833999782
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]."
+          },
+          "client_seconds": 7.193512459001795
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 7.207372166994901
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Т"
+          },
+          "client_seconds": 7.220607999995991
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ак"
+          },
+          "client_seconds": 7.2340411670011235
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "им"
+          },
+          "client_seconds": 7.246953249996295
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " образом"
+          },
+          "client_seconds": 7.262021249996906
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 7.274812499999825
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг"
+          },
+          "client_seconds": 7.28759749999881
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руз"
+          },
+          "client_seconds": 7.300248291998287
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          },
+          "client_seconds": 7.312635999995109
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла"
+          },
+          "client_seconds": 7.325812916998984
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " "
+          },
+          "client_seconds": 7.338214584000525
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "8"
+          },
+          "client_seconds": 7.3515972919994965
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 7.364655958997901
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "0"
+          },
+          "client_seconds": 7.377108959000907
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " М"
+          },
+          "client_seconds": 7.390198959001282
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б"
+          },
+          "client_seconds": 7.402392584001063
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " возмож"
+          },
+          "client_seconds": 7.415101792001224
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "на"
+          },
+          "client_seconds": 7.428893625001365
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и"
+          },
+          "client_seconds": 7.4413206669996725
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не"
+          },
+          "client_seconds": 7.454482749999443
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на"
+          },
+          "client_seconds": 7.467731833996368
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руш"
+          },
+          "client_seconds": 7.480949166994833
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ает"
+          },
+          "client_seconds": 7.494691916996089
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " действ"
+          },
+          "client_seconds": 7.506914291996509
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ующ"
+          },
+          "client_seconds": 7.5198945839947555
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ие"
+          },
+          "client_seconds": 7.532755624997662
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " условия"
+          },
+          "client_seconds": 7.544935917001567
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " т"
+          },
+          "client_seconds": 7.558035041998664
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ар"
+          },
+          "client_seconds": 7.570318917001714
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "иф"
+          },
+          "client_seconds": 7.584043874994677
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 7.598057124996558
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 7.610007041999779
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 7.62293795900041
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Е"
+          },
+          "client_seconds": 7.635785291997308
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сли"
+          },
+          "client_seconds": 7.647896583999682
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " воз"
+          },
+          "client_seconds": 7.661762916999578
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ник"
+          },
+          "client_seconds": 7.673813583998708
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "нут"
+          },
+          "client_seconds": 7.687530124996556
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " дополн"
+          },
+          "client_seconds": 7.702147625001089
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "итель"
+          },
+          "client_seconds": 7.714946499996586
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ные"
+          },
+          "client_seconds": 7.728592999999819
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вопросы"
+          },
+          "client_seconds": 7.740964708995307
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —"
+          },
+          "client_seconds": 7.7534729999970295
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " у"
+          },
+          "client_seconds": 7.7665273749953485
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "то"
+          },
+          "client_seconds": 7.778676958994765
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ч"
+          },
+          "client_seconds": 7.7919927920011105
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "н"
+          },
+          "client_seconds": 7.804357000000891
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ите"
+          },
+          "client_seconds": 7.816453084000386
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 7.829906667000614
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " п"
+          },
+          "client_seconds": 7.842444208996312
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ож"
+          },
+          "client_seconds": 7.855918542001746
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ал"
+          },
+          "client_seconds": 7.868770333996508
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "уй"
+          },
+          "client_seconds": 7.88116679200175
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ста"
+          },
+          "client_seconds": 7.894393541995669
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 7.907471458995133
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " их"
+          },
+          "client_seconds": 7.921067041999777
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " форму"
+          },
+          "client_seconds": 7.934470374995726
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          },
+          "client_seconds": 7.946515541996632
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ров"
+          },
+          "client_seconds": 7.960268249997171
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          },
+          "client_seconds": 7.973007542001142
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 7.985897708997072
+        },
+        {
+          "event": "error",
+          "data": {
+            "code": "unknown_citation",
+            "message": "В ответе появилась неподтверждённая ссылка. Ответ не сохранён как завершённый.",
+            "request_id": "f58590d8-8d40-43b0-afaf-97b3eb26fedb",
+            "state": "failed"
+          },
+          "client_seconds": 8.006896541999595
+        }
+      ],
+      "done": null,
+      "error": {
+        "code": "unknown_citation",
+        "message": "В ответе появилась неподтверждённая ссылка. Ответ не сохранён как завершённый.",
+        "request_id": "f58590d8-8d40-43b0-afaf-97b3eb26fedb",
+        "state": "failed"
+      },
+      "request_id": "f58590d8-8d40-43b0-afaf-97b3eb26fedb",
+      "trace_id": "a486a0ab6b9f48ec421abce418f01c59",
+      "replayed": false,
+      "client_elapsed_seconds": 8.006961333994695
+    },
+    {
+      "label": "текущее состояние",
+      "text": "Есть ли сейчас массовая проблема с загрузкой файлов в нашем регионе? Проверьте текущее состояние сервиса загрузки.",
+      "dialog_id": "ad2d5675-a314-4fd2-a7b9-c89d62b8e98c",
+      "idempotency_key": "check11-04e8d87b98564f928890043c120988f8",
+      "events": [
+        {
+          "event": "accepted",
+          "data": {
+            "config_version": "baseline-local-read-v1:d8d493aea6ca",
+            "dialog_id": "ad2d5675-a314-4fd2-a7b9-c89d62b8e98c",
+            "replayed": false,
+            "request_id": "3418abe3-1d3f-4e27-8792-e01bdb48596e",
+            "trace_id": "899414879a5a02132a991832e7498a04"
+          },
+          "client_seconds": 0.10178116699535167
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "planning",
+            "step": 1
+          },
+          "client_seconds": 0.10697054200136336
+        },
+        {
+          "event": "status",
+          "data": {
+            "name": "get_service_status",
+            "stage": "tool"
+          },
+          "client_seconds": 0.5265297919977456
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "planning",
+            "step": 2
+          },
+          "client_seconds": 0.5543617919975077
+        },
+        {
+          "event": "status",
+          "data": {
+            "stage": "answer"
+          },
+          "client_seconds": 2.100737125001615
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "В"
+          },
+          "client_seconds": 2.2431005420003203
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " текущ"
+          },
+          "client_seconds": 2.2556524999963585
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ий"
+          },
+          "client_seconds": 2.26852508400043
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " момент"
+          },
+          "client_seconds": 2.280188791999535
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в"
+          },
+          "client_seconds": 2.2924963749974268
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " рег"
+          },
+          "client_seconds": 2.304249583998171
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "и"
+          },
+          "client_seconds": 2.317443583997374
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "он"
+          },
+          "client_seconds": 2.3287180839979555
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "е"
+          },
+          "client_seconds": 2.3416416670006583
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Е"
+          },
+          "client_seconds": 2.3534451669984264
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "в"
+          },
+          "client_seconds": 2.365297249998548
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "р"
+          },
+          "client_seconds": 2.378013875000761
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "оп"
+          },
+          "client_seconds": 2.3899735839950154
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ы"
+          },
+          "client_seconds": 2.402063333996921
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " наб"
+          },
+          "client_seconds": 2.4151104999982635
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "люд"
+          },
+          "client_seconds": 2.426844166999217
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ается"
+          },
+          "client_seconds": 2.439098709000973
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " у"
+          },
+          "client_seconds": 2.4525594169972464
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "х"
+          },
+          "client_seconds": 2.46340304199839
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "уд"
+          },
+          "client_seconds": 2.475850333998096
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "шение"
+          },
+          "client_seconds": 2.487959583995689
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " состоя"
+          },
+          "client_seconds": 2.5000256249986705
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ния"
+          },
+          "client_seconds": 2.5119969169973047
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сервис"
+          },
+          "client_seconds": 2.5245632090009167
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 2.5364004590010154
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг"
+          },
+          "client_seconds": 2.548863459000131
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руз"
+          },
+          "client_seconds": 2.5604181669987156
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ки"
+          },
+          "client_seconds": 2.5725262089981697
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файл"
+          },
+          "client_seconds": 2.584553084001527
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          },
+          "client_seconds": 2.5966065419997904
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 2.608639541998855
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " О"
+          },
+          "client_seconds": 2.6209521669952665
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "писан"
+          },
+          "client_seconds": 2.6321898749956745
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "о"
+          },
+          "client_seconds": 2.6444792920010514
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " увели"
+          },
+          "client_seconds": 2.6568221249981434
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ч"
+          },
+          "client_seconds": 2.6683652919964516
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ение"
+          },
+          "client_seconds": 2.680908417001774
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " времени"
+          },
+          "client_seconds": 2.6924961670010816
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг"
+          },
+          "client_seconds": 2.704214334000426
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руз"
+          },
+          "client_seconds": 2.7170394169952488
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ки"
+          },
+          "client_seconds": 2.7280877500015777
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файл"
+          },
+          "client_seconds": 2.741401125000266
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          },
+          "client_seconds": 2.7520452919998206
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 2.76370579200011
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " однако"
+          },
+          "client_seconds": 2.7761082500001066
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пот"
+          },
+          "client_seconds": 2.7879336249970947
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ери"
+          },
+          "client_seconds": 2.8003659999958472
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " данных"
+          },
+          "client_seconds": 2.8120699589999276
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не"
+          },
+          "client_seconds": 2.8247025839955313
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " за"
+          },
+          "client_seconds": 2.8368622499983758
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "фикс"
+          },
+          "client_seconds": 2.849059791995387
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ирован"
+          },
+          "client_seconds": 2.8609837499971036
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ы"
+          },
+          "client_seconds": 2.873620916994696
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ["
+          },
+          "client_seconds": 2.885279083995556
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "document"
+          },
+          "client_seconds": 2.8969064170014462
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_id"
+          },
+          "client_seconds": 2.9101408339993213
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@"
+          },
+          "client_seconds": 2.9223340839962475
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "version"
+          },
+          "client_seconds": 2.934646417001204
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]."
+          },
+          "client_seconds": 2.9466511249993346
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " С"
+          },
+          "client_seconds": 2.9582579170019017
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "остоя"
+          },
+          "client_seconds": 2.9705049170006532
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ние"
+          },
+          "client_seconds": 2.9829161250017933
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сервис"
+          },
+          "client_seconds": 2.994134499997017
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 3.0071844999984023
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " о"
+          },
+          "client_seconds": 3.0199343339991174
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ха"
+          },
+          "client_seconds": 3.031130874995142
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "рак"
+          },
+          "client_seconds": 3.0434797089983476
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "тер"
+          },
+          "client_seconds": 3.055394499999238
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "из"
+          },
+          "client_seconds": 3.0674632500013104
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ован"
+          },
+          "client_seconds": 3.0802942919981433
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "о"
+          },
+          "client_seconds": 3.09184154200193
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " как"
+          },
+          "client_seconds": 3.104615874995943
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " «"
+          },
+          "client_seconds": 3.116618667001603
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "у"
+          },
+          "client_seconds": 3.128335708999657
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "мен"
+          },
+          "client_seconds": 3.1409513339967816
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ь"
+          },
+          "client_seconds": 3.1525342919994728
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "шен"
+          },
+          "client_seconds": 3.164148791998741
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ное"
+          },
+          "client_seconds": 3.1770495000018855
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "»"
+          },
+          "client_seconds": 3.1888737920016865
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ("
+          },
+          "client_seconds": 3.205821167000977
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "de"
+          },
+          "client_seconds": 3.2141085420007585
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "graded"
+          },
+          "client_seconds": 3.2329234589997213
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "),"
+          },
+          "client_seconds": 3.237905417001457
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " что"
+          },
+          "client_seconds": 3.250221292000788
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " указ"
+          },
+          "client_seconds": 3.261665499994706
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ывает"
+          },
+          "client_seconds": 3.2742799170009675
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на"
+          },
+          "client_seconds": 3.2859709589974955
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сни"
+          },
+          "client_seconds": 3.2976287089986727
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "жение"
+          },
+          "client_seconds": 3.3101367089984706
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " производ"
+          },
+          "client_seconds": 3.322481124996557
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "итель"
+          },
+          "client_seconds": 3.334091625001747
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ности"
+          },
+          "client_seconds": 3.3468536250002217
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 3.3582967089969316
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " но"
+          },
+          "client_seconds": 3.370295000000624
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " без"
+          },
+          "client_seconds": 3.38259133399697
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пол"
+          },
+          "client_seconds": 3.39419474999886
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ного"
+          },
+          "client_seconds": 3.406078499996511
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " с"
+          },
+          "client_seconds": 3.418150124998647
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "б"
+          },
+          "client_seconds": 3.4298660839995136
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "оя"
+          },
+          "client_seconds": 3.4420166249983595
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 3.4549844169960124
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 3.4672822919965256
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "И"
+          },
+          "client_seconds": 3.479442666997784
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д"
+          },
+          "client_seconds": 3.4917527500001597
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ент"
+          },
+          "client_seconds": 3.5032091670000227
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "иф"
+          },
+          "client_seconds": 3.5157065839957795
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ик"
+          },
+          "client_seconds": 3.526861166996241
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "атор"
+          },
+          "client_seconds": 3.538581875000091
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ин"
+          },
+          "client_seconds": 3.5509941249983967
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ци"
+          },
+          "client_seconds": 3.562961499999801
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д"
+          },
+          "client_seconds": 3.5751662499969825
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ента"
+          },
+          "client_seconds": 3.5871985420017154
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":"
+          },
+          "client_seconds": 3.599120375001803
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " INC"
+          },
+          "client_seconds": 3.6117206669950974
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "-"
+          },
+          "client_seconds": 3.623869625000225
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "1"
+          },
+          "client_seconds": 3.6351930839955457
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "7"
+          },
+          "client_seconds": 3.649199999999837
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 3.6590761670013308
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 3.670878042001277
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          },
+          "client_seconds": 3.68365216699749
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ля"
+          },
+          "client_seconds": 3.695623166997393
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пользоват"
+          },
+          "client_seconds": 3.7077058750001015
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ел"
+          },
+          "client_seconds": 3.7193552919998183
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ей"
+          },
+          "client_seconds": 3.731128749997879
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в"
+          },
+          "client_seconds": 3.74366258399823
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " рег"
+          },
+          "client_seconds": 3.755782000000181
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "и"
+          },
+          "client_seconds": 3.7689737920009065
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "он"
+          },
+          "client_seconds": 3.7802374589955434
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "е"
+          },
+          "client_seconds": 3.7919102090017986
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Е"
+          },
+          "client_seconds": 3.803954374998284
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "в"
+          },
+          "client_seconds": 3.8160166250017937
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "р"
+          },
+          "client_seconds": 3.828066583999316
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "оп"
+          },
+          "client_seconds": 3.8397818340017693
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ы"
+          },
+          "client_seconds": 3.852244041998347
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " рек"
+          },
+          "client_seconds": 3.8640184169998975
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          },
+          "client_seconds": 3.8765045420004753
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ен"
+          },
+          "client_seconds": 3.888386458995228
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ду"
+          },
+          "client_seconds": 3.9001993339988985
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ется"
+          },
+          "client_seconds": 3.9121242499968503
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " о"
+          },
+          "client_seconds": 3.924599666999711
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ж"
+          },
+          "client_seconds": 3.9367947499995353
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ид"
+          },
+          "client_seconds": 3.949167209000734
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ать"
+          },
+          "client_seconds": 3.961332124999899
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " у"
+          },
+          "client_seconds": 3.973203834000742
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "луч"
+          },
+          "client_seconds": 3.9859667089986033
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ш"
+          },
+          "client_seconds": 3.997443708998617
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ения"
+          },
+          "client_seconds": 4.009946917001798
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ситуации"
+          },
+          "client_seconds": 4.021708125001169
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и"
+          },
+          "client_seconds": 4.033536249997269
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 4.045828292000806
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " возможно"
+          },
+          "client_seconds": 4.057535874999303
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 4.072547208998003
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пер"
+          },
+          "client_seconds": 4.08201245899545
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ез"
+          },
+          "client_seconds": 4.0936056669961545
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "аг"
+          },
+          "client_seconds": 4.106048708999879
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руж"
+          },
+          "client_seconds": 4.118520249998255
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ать"
+          },
+          "client_seconds": 4.129963916995621
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файл"
+          },
+          "client_seconds": 4.142696458999126
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ы"
+          },
+          "client_seconds": 4.154141166996851
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " с"
+          },
+          "client_seconds": 4.166174666999723
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " н"
+          },
+          "client_seconds": 4.178462459000002
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "еб"
+          },
+          "client_seconds": 4.189998750000086
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "оль"
+          },
+          "client_seconds": 4.2016369999983
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ш"
+          },
+          "client_seconds": 4.214399999997113
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ими"
+          },
+          "client_seconds": 4.227097124996362
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " част"
+          },
+          "client_seconds": 4.240020249999361
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ями"
+          },
+          "client_seconds": 4.252716791997955
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 4.265083666999999
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 4.2786341669998365
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "П"
+          },
+          "client_seconds": 4.290741541997704
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ровер"
+          },
+          "client_seconds": 4.30372416699538
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          },
+          "client_seconds": 4.316754583996953
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " текущ"
+          },
+          "client_seconds": 4.3287921250012005
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "его"
+          },
+          "client_seconds": 4.341941124999721
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " состоя"
+          },
+          "client_seconds": 4.354026166998665
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ния"
+          },
+          "client_seconds": 4.366991833994689
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сервис"
+          },
+          "client_seconds": 4.379901959000563
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "а"
+          },
+          "client_seconds": 4.392267791998165
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " выполн"
+          },
+          "client_seconds": 4.405677583999932
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ена"
+          },
+          "client_seconds": 4.418006374995457
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 4.430163917000755
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          },
+          "client_seconds": 4.443313584000862
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Е"
+          },
+          "client_seconds": 4.455220249998092
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сли"
+          },
+          "client_seconds": 4.467637916997774
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " требуется"
+          },
+          "client_seconds": 4.480412333999993
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " более"
+          },
+          "client_seconds": 4.492400750001252
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " подроб"
+          },
+          "client_seconds": 4.505421000001661
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ная"
+          },
+          "client_seconds": 4.518694083999435
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " информация"
+          },
+          "client_seconds": 4.531042499998875
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —"
+          },
+          "client_seconds": 4.544543541996973
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " у"
+          },
+          "client_seconds": 4.5568312089963
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "то"
+          },
+          "client_seconds": 4.5703295419953065
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ч"
+          },
+          "client_seconds": 4.583165791998908
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "н"
+          },
+          "client_seconds": 4.595778750001045
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ите"
+          },
+          "client_seconds": 4.6094006249986705
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 4.621383792000415
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " п"
+          },
+          "client_seconds": 4.634442416994716
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ож"
+          },
+          "client_seconds": 4.6476028749966645
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ал"
+          },
+          "client_seconds": 4.6598110839986475
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "уй"
+          },
+          "client_seconds": 4.672898500000883
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ста"
+          },
+          "client_seconds": 4.685546000000613
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ","
+          },
+          "client_seconds": 4.69907366699772
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " рег"
+          },
+          "client_seconds": 4.7126399999979185
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "и"
+          },
+          "client_seconds": 4.72501850000117
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "он"
+          },
+          "client_seconds": 4.738210416995571
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " или"
+          },
+          "client_seconds": 4.750641792001261
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тип"
+          },
+          "client_seconds": 4.762716208999336
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла"
+          },
+          "client_seconds": 4.775682667001092
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "."
+          },
+          "client_seconds": 4.787693958998716
+        },
+        {
+          "event": "error",
+          "data": {
+            "code": "unknown_citation",
+            "message": "В ответе появилась неподтверждённая ссылка. Ответ не сохранён как завершённый.",
+            "request_id": "3418abe3-1d3f-4e27-8792-e01bdb48596e",
+            "state": "failed"
+          },
+          "client_seconds": 4.812817041995004
+        }
+      ],
+      "done": null,
+      "error": {
+        "code": "unknown_citation",
+        "message": "В ответе появилась неподтверждённая ссылка. Ответ не сохранён как завершённый.",
+        "request_id": "3418abe3-1d3f-4e27-8792-e01bdb48596e",
+        "state": "failed"
+      },
+      "request_id": "3418abe3-1d3f-4e27-8792-e01bdb48596e",
+      "trace_id": "899414879a5a02132a991832e7498a04",
+      "replayed": false,
+      "client_elapsed_seconds": 4.812914292000642
+    }
+  ],
+  "scope": "development smoke, real local model; not final evaluation",
+  "model": {
+    "status": "ready",
+    "profile": "ollama_local",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "server_version": "0.40.22",
+    "num_ctx": 16384,
+    "generation_checked": false
+  },
+  "trace_export": "reports/step11/traces/trace-dea945767004418cd7f3fbb96d71b5fa.json",
+  "passed": 27,
+  "total": 29
+}

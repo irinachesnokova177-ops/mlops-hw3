@@ -1,0 +1,56 @@
+{
+  "version": "step11-grounding-fix-v1",
+  "backup_directory": "backups/step11-fix-20261212T160150Z-e102e4",
+  "files": {
+    "app/agent_prompt.txt": {
+      "before_sha256": "6bace8cbfa32aa2e9cede2e5f56b3a9d3327df478e3155a3c343031da78df615",
+      "after_sha256": "060d820dfaaf417793f033df22e594146247017da7116e542cee529cabb5cc6e",
+      "mode": 420
+    },
+    "app/agent_config.json": {
+      "before_sha256": "9001653fec76c9cdd454dc381db57c12afb88c3836bdd7a4aa6e5ee607345ed2",
+      "after_sha256": "920fb9073fb7e47ba9f1d202bcef499294d0fb1ada2d6717f002a42e533e2f6c",
+      "mode": 420
+    },
+    "app/agent_tools.py": {
+      "before_sha256": "2c924b06b99c8806c6031274162b04037d4201a627de817609c4115120fc3a90",
+      "after_sha256": "75775e899a7db91319ccc3dda756341816f670bd3a5d73d57aa4d9e9a65136ae",
+      "mode": 420
+    },
+    "app/agent_contracts.py": {
+      "before_sha256": "6e5fbcb2e08ccd6b761122a7c5fb62707efc2870246de4a51c0ccfa0e0e63a83",
+      "after_sha256": "581babfb8e10a698f026b2a17837e8b8f19f3886c4ecbba6e3a48ebe9c92a024",
+      "mode": 420
+    },
+    "app/agent.py": {
+      "before_sha256": "5a105697928d515aeba755ede652fe602d959e6e2ffa69e40fb452c077f75074",
+      "after_sha256": "cb6223d229e309a2702736d9a3dae85995330a4fc0a4a4e29f30eaa63692e6d4",
+      "mode": 420
+    },
+    "tools/check_step11.py": {
+      "before_sha256": "647e7286f2f168fb25f3e9b854ec9919ccca2629e00a513d995a95c1800f29da",
+      "after_sha256": "780d7548fb7d0cf52eea252ab6eba33aae353d28f3b691f55c0479d309f3e20f",
+      "mode": 420
+    },
+    "tests/test_agent_contracts.py": {
+      "before_sha256": "b1666adc67ed6187fb7870c715b93314e5af0839265399b813ca3e6b0a2cb39c",
+      "after_sha256": "9d5303b1cf50eff680be92e35206705caed5b2d9afcbe9d639608cf2b0b43772",
+      "mode": 420
+    },
+    "tests_agent/test_agent_runtime.py": {
+      "before_sha256": "8f1016e1446c8bb07618b2754605e56795bb1cae69796f3f87b59e44d8f528d9",
+      "after_sha256": "1efd1c9a774f63d3e2ca0bfb3e0439fc18c6237161512a1a4ac765bc04de5dc0",
+      "mode": 420
+    },
+    "STEP11_README.md": {
+      "before_sha256": "4097d9fbaf9c212a50d4bda89bc37ae0a7ea90d2a02561279a7b7e96b3ec4d18",
+      "after_sha256": "4796011d9f171ffe22f3724e7c40e1d5951b63cc13a6170f754e899514ee4af9",
+      "mode": 420
+    },
+    "tools/step11_install_manifest.json": {
+      "before_sha256": "ad33494a16c28bb8789576807c0830b0fcb692586f8b9dd2d1a6faf03275fe97",
+      "after_sha256": "0d16a9116ea875704eb1a64ab66ed5978baab05e09cf5cd03efb4e307b36df79",
+      "mode": 420
+    }
+  }
+}

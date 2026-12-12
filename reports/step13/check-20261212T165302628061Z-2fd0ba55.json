@@ -1,0 +1,518 @@
+{
+  "format": "nimbus-step13-tickets-v1",
+  "run_id": "20261212T165302628061Z-2fd0ba55",
+  "marker": "cf0e1e36e9914cec9c7150dd",
+  "scope": "live proposal/confirmation HTTP + PostgreSQL effects; no LLM; development smoke",
+  "checks": [
+    {
+      "name": "До начала: в PostgreSQL 0 учебных обращений",
+      "ok": true
+    },
+    {
+      "name": "Подготовлено предложение без номера обращения",
+      "ok": true
+    },
+    {
+      "name": "Содержимое предложения совпадает с показанным текстом",
+      "ok": true
+    },
+    {
+      "name": "После подготовки без подтверждения: в PostgreSQL 0 учебных обращений",
+      "ok": true
+    },
+    {
+      "name": "Повтор подготовки сохраняет ID и версию",
+      "ok": true
+    },
+    {
+      "name": "Предложение можно отдельно просмотреть",
+      "ok": true
+    },
+    {
+      "name": "boris: чужое предложение недоступно",
+      "ok": true
+    },
+    {
+      "name": "boris: чужое подтверждение запрещено",
+      "ok": true
+    },
+    {
+      "name": "olga: чужое предложение недоступно",
+      "ok": true
+    },
+    {
+      "name": "olga: чужое подтверждение запрещено",
+      "ok": true
+    },
+    {
+      "name": "Другой hash содержимого не подтверждается",
+      "ok": true
+    },
+    {
+      "name": "Другая версия не подтверждается",
+      "ok": true
+    },
+    {
+      "name": "Подмена user_id в подтверждении отклонена",
+      "ok": true
+    },
+    {
+      "name": "Подмена tenant_id в подтверждении отклонена",
+      "ok": true
+    },
+    {
+      "name": "Подмена role в подтверждении отклонена",
+      "ok": true
+    },
+    {
+      "name": "Подмена description в подтверждении отклонена",
+      "ok": true
+    },
+    {
+      "name": "Свободный текст вместо технического подтверждения отклонён",
+      "ok": true
+    },
+    {
+      "name": "Без токена предложение недоступно",
+      "ok": true
+    },
+    {
+      "name": "После отклонённых подтверждений: в PostgreSQL 0 учебных обращений",
+      "ok": true
+    },
+    {
+      "name": "Подтверждение вернуло реальный номер обращения",
+      "ok": true
+    },
+    {
+      "name": "Создано ровно подтверждённое содержимое",
+      "ok": true
+    },
+    {
+      "name": "Обращение читается через HTTP-сервис",
+      "ok": true
+    },
+    {
+      "name": "Повтор того же ключа возвращает тот же ticket_id",
+      "ok": true
+    },
+    {
+      "name": "Другой ключ того же предложения не создаёт новое обращение",
+      "ok": true
+    },
+    {
+      "name": "После первого подтверждения и повторов: в PostgreSQL 1 учебных обращений",
+      "ok": true
+    },
+    {
+      "name": "Boris не читает созданное обращение другой организации",
+      "ok": true
+    },
+    {
+      "name": "Оператор своей организации читает обращение",
+      "ok": true
+    },
+    {
+      "name": "Подтверждение вернуло идентификатор трассы",
+      "ok": true
+    },
+    {
+      "name": "Jaeger сохранил трассу подтверждения",
+      "ok": true
+    },
+    {
+      "name": "В трассе нет значений секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса содержит request и create_ticket",
+      "ok": true
+    },
+    {
+      "name": "Прежний ключ нельзя связать с другим предложением",
+      "ok": true
+    },
+    {
+      "name": "Изменение создаёт новый ID и новую версию предложения",
+      "ok": true
+    },
+    {
+      "name": "Прежнее предложение помечено устаревшим",
+      "ok": true
+    },
+    {
+      "name": "Подтверждение устаревшего предложения отклонено",
+      "ok": true
+    },
+    {
+      "name": "После изменения и устаревшего подтверждения: в PostgreSQL 1 учебных обращений",
+      "ok": true
+    },
+    {
+      "name": "Новое подтверждение создаёт обращение с изменённым текстом",
+      "ok": true
+    },
+    {
+      "name": "После двух разных подтверждённых предложений: в PostgreSQL 2 учебных обращений",
+      "ok": true
+    }
+  ],
+  "observations": [
+    {
+      "label": "prepare",
+      "response": {
+        "trace_id": "6060f92c2f2147700bf1413cd06c43ae",
+        "result": {
+          "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 1,
+          "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+          "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:02.750999+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "prepare_repeat",
+      "response": {
+        "trace_id": "9dfa89284eea705fcdfd2aa86a7e3ed6",
+        "result": {
+          "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 1,
+          "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+          "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:02.750999+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "review",
+      "response": {
+        "trace_id": "5329e3b6c4fcd29d9a45509f1da1e8e1",
+        "result": {
+          "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 1,
+          "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+          "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:02.750999+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "confirm",
+      "response": {
+        "trace_id": "0508af1c6fd1c654236e2c31df55d867",
+        "result": {
+          "proposal": {
+            "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+            "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+            "version": 1,
+            "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+            "state": "created",
+            "service_id": "upload",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+            "priority": "P2",
+            "ticket_id": "T1000000",
+            "origin_request_id": null,
+            "created_at": "2026-12-12T16:53:02.750999+00:00",
+            "confirmed_at": "2026-12-12T16:53:03.162367+00:00",
+            "last_error": null
+          },
+          "ticket": {
+            "status": "open",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "user_id": "alice",
+            "priority": "P2",
+            "tenant_id": "aurora",
+            "ticket_id": "T1000000",
+            "service_id": "upload",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени."
+          },
+          "replayed": false,
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "label": "get_ticket",
+      "response": {
+        "trace_id": "3ffbc579fdfcb162cbe13ec14c90d6b1",
+        "result": {
+          "status": "open",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T1000000",
+          "service_id": "upload",
+          "description": "Учебная проверка: загрузка файлов занимает больше времени."
+        }
+      }
+    },
+    {
+      "label": "confirm_repeat",
+      "response": {
+        "trace_id": "152dfeef2196cbfc4475a2c94502424f",
+        "result": {
+          "proposal": {
+            "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+            "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+            "version": 1,
+            "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+            "state": "created",
+            "service_id": "upload",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+            "priority": "P2",
+            "ticket_id": "T1000000",
+            "origin_request_id": null,
+            "created_at": "2026-12-12T16:53:02.750999+00:00",
+            "confirmed_at": "2026-12-12T16:53:03.162367+00:00",
+            "last_error": null
+          },
+          "ticket": {
+            "status": "open",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "user_id": "alice",
+            "priority": "P2",
+            "tenant_id": "aurora",
+            "ticket_id": "T1000000",
+            "service_id": "upload",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени."
+          },
+          "replayed": true,
+          "attempts": 0
+        }
+      }
+    },
+    {
+      "label": "confirm_different_key",
+      "response": {
+        "trace_id": "a4d4bd4d1c5af61ece09fdc48fcef772",
+        "result": {
+          "proposal": {
+            "proposal_id": "80570141-1029-4c9a-93af-0dae5747f6a9",
+            "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+            "version": 1,
+            "content_hash": "e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6",
+            "state": "created",
+            "service_id": "upload",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени.",
+            "priority": "P2",
+            "ticket_id": "T1000000",
+            "origin_request_id": null,
+            "created_at": "2026-12-12T16:53:02.750999+00:00",
+            "confirmed_at": "2026-12-12T16:53:03.162367+00:00",
+            "last_error": null
+          },
+          "ticket": {
+            "status": "open",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+            "user_id": "alice",
+            "priority": "P2",
+            "tenant_id": "aurora",
+            "ticket_id": "T1000000",
+            "service_id": "upload",
+            "description": "Учебная проверка: загрузка файлов занимает больше времени."
+          },
+          "replayed": true,
+          "attempts": 0
+        }
+      }
+    },
+    {
+      "label": "operator_get_ticket",
+      "response": {
+        "trace_id": "ccb3154a5f246221ca37e71e42341815",
+        "result": {
+          "status": "open",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-first",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T1000000",
+          "service_id": "upload",
+          "description": "Учебная проверка: загрузка файлов занимает больше времени."
+        }
+      }
+    },
+    {
+      "label": "prepare_second",
+      "response": {
+        "trace_id": "45d0719fa4300780be99b0c93db8719c",
+        "result": {
+          "proposal_id": "b08de640-3cfe-46b5-b93e-851f1972b974",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 2,
+          "content_hash": "334afd8ae07f75ff3a8f5f77f1fd115a295e6864fecb0db18e9bca7012a99bc1",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-second-old",
+          "description": "Проблема с загрузкой файла.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:03.378153+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "revise",
+      "response": {
+        "trace_id": "72a9fef3c9d0d3cb96e2cdbe5568190d",
+        "result": {
+          "proposal_id": "4728089a-06fd-4efb-bcf7-48ef38c7529e",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 3,
+          "content_hash": "71b793bc6a1af98daed94a2c5bdc9376a265d9284d8b1949bda67d2622b5795a",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-second-new",
+          "description": "Проблема только с файлом report.csv; подтверждаю именно этот текст.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:03.420167+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "get_superseded",
+      "response": {
+        "trace_id": "9cca848963cd0fbbade909d1951cffbb",
+        "result": {
+          "proposal_id": "b08de640-3cfe-46b5-b93e-851f1972b974",
+          "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+          "version": 2,
+          "content_hash": "334afd8ae07f75ff3a8f5f77f1fd115a295e6864fecb0db18e9bca7012a99bc1",
+          "state": "superseded",
+          "service_id": "upload",
+          "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-second-old",
+          "description": "Проблема с загрузкой файла.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T16:53:03.378153+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      }
+    },
+    {
+      "label": "confirm_revised",
+      "response": {
+        "trace_id": "cced94dc0eaed998b6135d0a7a06f6a5",
+        "result": {
+          "proposal": {
+            "proposal_id": "4728089a-06fd-4efb-bcf7-48ef38c7529e",
+            "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+            "version": 3,
+            "content_hash": "71b793bc6a1af98daed94a2c5bdc9376a265d9284d8b1949bda67d2622b5795a",
+            "state": "created",
+            "service_id": "upload",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-second-new",
+            "description": "Проблема только с файлом report.csv; подтверждаю именно этот текст.",
+            "priority": "P2",
+            "ticket_id": "T1000001",
+            "origin_request_id": null,
+            "created_at": "2026-12-12T16:53:03.420167+00:00",
+            "confirmed_at": "2026-12-12T16:53:03.573258+00:00",
+            "last_error": null
+          },
+          "ticket": {
+            "status": "open",
+            "subject": "HW3-step13-cf0e1e36e9914cec9c7150dd-second-new",
+            "user_id": "alice",
+            "priority": "P2",
+            "tenant_id": "aurora",
+            "ticket_id": "T1000001",
+            "service_id": "upload",
+            "description": "Проблема только с файлом report.csv; подтверждаю именно этот текст."
+          },
+          "replayed": false,
+          "attempts": 1
+        }
+      }
+    }
+  ],
+  "trace_exports": [
+    {
+      "trace_id": "0508af1c6fd1c654236e2c31df55d867",
+      "path": "reports/step13/traces/trace-0508af1c6fd1c654236e2c31df55d867.json"
+    }
+  ],
+  "created_ticket_ids": [
+    "T1000000",
+    "T1000001"
+  ],
+  "database_evidence": {
+    "query": "SELECT count(*) FROM domain_state WHERE kind='tickets' AND body->>'subject' LIKE 'HW3-step13-cf0e1e36e9914cec9c7150dd-%';",
+    "samples": [
+      {
+        "label": "До начала",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "label": "После подготовки без подтверждения",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "label": "После отклонённых подтверждений",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "label": "После первого подтверждения и повторов",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "label": "После изменения и устаревшего подтверждения",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "label": "После двух разных подтверждённых предложений",
+        "expected": 2,
+        "actual": 2
+      }
+    ]
+  },
+  "dialog_id": "95299dd8-a239-4b3b-afe4-8efd49682541",
+  "passed": 38,
+  "total": 38
+}

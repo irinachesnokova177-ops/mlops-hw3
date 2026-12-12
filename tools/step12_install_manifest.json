@@ -1,0 +1,127 @@
+{
+  "version": "step12-memory-v1",
+  "backup_directory": "backups/step12-20261212T162208Z-ff7b2d",
+  "previous_fix_manifest_sha256": "5d2ff3b6fc22bf5c3ab7423ed1e6933b6c37c3e2e53502305c48b9854fce9fd4",
+  "files": {
+    ".dockerignore": {
+      "existed": true,
+      "before_sha256": "07bd57de45cab2ddee271d169d06516be2710f845703b97e3b697c2c002a0938",
+      "after_sha256": "3d020d93671e1529f294d43e3f249e660cbf05cbec475c64fb64c4dd5ec04ba8",
+      "mode": 420
+    },
+    "Makefile": {
+      "existed": true,
+      "before_sha256": "764e704af3cd13c389a1bc3a07b5a47e45feb9c6a423fb5f7adfca4d1035b758",
+      "after_sha256": "6d3acc6c2a44a4db38ad4a33b8b822ec27d65770253e80138b5ca7082c88ecdc",
+      "mode": 420
+    },
+    "app/main.py": {
+      "existed": true,
+      "before_sha256": "3c7e4c534e658c925ba58ddba83c7cce93743df5b2d520bb479d784cfa033205",
+      "after_sha256": "0165bd5d89d4291b90d84b85dc5d8c335ffec76775843d09e4a83f541965981d",
+      "mode": 420
+    },
+    "app/agent.py": {
+      "existed": true,
+      "before_sha256": "cb6223d229e309a2702736d9a3dae85995330a4fc0a4a4e29f30eaa63692e6d4",
+      "after_sha256": "7b5b79af5ddfea88beea1c74cf7e244d496652f972fbd3274f857e8ec6abac74",
+      "mode": 420
+    },
+    "app/agent_state.py": {
+      "existed": true,
+      "before_sha256": "1cf2b59490abed67152d459ea37db102649b4857d6186c94e3080c34854d0e2c",
+      "after_sha256": "bae5fe64eb9f75088c31c0816d37a9f8045bef896113f0a2be341ee63d5b8914",
+      "mode": 420
+    },
+    "app/agent_config.json": {
+      "existed": true,
+      "before_sha256": "920fb9073fb7e47ba9f1d202bcef499294d0fb1ada2d6717f002a42e533e2f6c",
+      "after_sha256": "ab8bb5f265417926215be0854a2b2b7833a5e1a55f352b49ce1fb36025adab6f",
+      "mode": 420
+    },
+    "app/agent_prompt.txt": {
+      "existed": true,
+      "before_sha256": "060d820dfaaf417793f033df22e594146247017da7116e542cee529cabb5cc6e",
+      "after_sha256": "063499644916fde856064a5bcc8893821e69a5bf2f5f0988991e8b053a0cfd28",
+      "mode": 420
+    },
+    "app/memory.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "c6bc0249274a0083b92646c33d316978d1fc1f098452d8b41556c21396ee90be",
+      "mode": 420
+    },
+    "app/memory_core.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "c889322870b9f738dac61064e54a2366ae1b022ffb2afd71dc28a5b274a4a033",
+      "mode": 420
+    },
+    "app/memory_config.json": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "91330ae41e609f3b4e3346312fe2aab26f257affeb3adeb0aef0034292ec3a8e",
+      "mode": 420
+    },
+    "tools/chat.py": {
+      "existed": true,
+      "before_sha256": "542040ef238df26ff8a42fbaa60907ef61bcb7814a3c774a17eb0b9eae5f5421",
+      "after_sha256": "f4b1d4df4b306385d5f9e1d2da15e082488d9269ef9e26ed4cacf84c83ae3a35",
+      "mode": 420
+    },
+    "tools/memory.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "5f323cfe19d8be91ed2bdf4804d882eb04e5ea5fccad5587fdff5f533026dead",
+      "mode": 420
+    },
+    "tools/check_step12.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "9d84ed730527fadc582a5272d928d24fb484c3f65fa9403a436d7175cd0e7bdf",
+      "mode": 420
+    },
+    "tests/test_memory_contracts.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "005ca8cf757fc69bb95884d731904c36b276452c68e0e89e5f69c97de6846da5",
+      "mode": 420
+    },
+    "tests/test_memory_cli.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "db7091a4c236dd5e8e76d33e876f7d88a3ec2a3bc29fd44bd77c15d3c92370e7",
+      "mode": 420
+    },
+    "tests_agent/test_memory_store.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "1f53b5a1db93793e5efa337556143cc454fbb8dcc3595006e16af3e07f551cf0",
+      "mode": 420
+    },
+    "tests_agent/test_agent_runtime.py": {
+      "existed": true,
+      "before_sha256": "1efd1c9a774f63d3e2ca0bfb3e0439fc18c6237161512a1a4ac765bc04de5dc0",
+      "after_sha256": "59ae865e1ba8c3c95a46986890c5fe65a2368137e1aea291bc1fd9fd78e60cd6",
+      "mode": 420
+    },
+    "tests_agent/test_request_state.py": {
+      "existed": true,
+      "before_sha256": "b4e76e04490d58651c9f14d3cc9d362fe63ee97226979e06465610ed081099da",
+      "after_sha256": "0421e36126ebc9c3f672dc15638208423f82e9a7233cd9135c2da7e6776845f7",
+      "mode": 420
+    },
+    "STEP12_README.md": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "7494b406515a614d399248c5577a5813b16a5a2e99d62f0fe3bff83683965263",
+      "mode": 420
+    },
+    "tools/step11_install_manifest.json": {
+      "existed": true,
+      "before_sha256": "0d16a9116ea875704eb1a64ab66ed5978baab05e09cf5cd03efb4e307b36df79",
+      "after_sha256": "3ce89da4fa06277313c82ae25a797a22f13a8748043db3e1466194c731efd880",
+      "mode": 420
+    }
+  }
+}

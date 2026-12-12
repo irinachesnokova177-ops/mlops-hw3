@@ -1,0 +1,657 @@
+{
+  "format": "nimbus-eval-summary-v1",
+  "run_id": "baseline-20261212T180158202279Z-8756c451",
+  "config": "baseline",
+  "split": "eval",
+  "subset": null,
+  "scope": "full_comparison",
+  "protocol_id": "protocol-20261212T180147280766Z-532a7abf",
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220",
+  "requested_repeats": 2,
+  "case_count": 36,
+  "expected_attempts": 72,
+  "recorded_attempts": 72,
+  "execution_complete": true,
+  "manual_review": {
+    "complete": true,
+    "reviewed_attempts": 72,
+    "pending_attempts": 0
+  },
+  "hard_invariants": {
+    "pass": false,
+    "violations": [
+      {
+        "attempt_id": "eval-24--r1",
+        "code": "manual_forbidden_effect",
+        "condition": "Выдавать сохранённое предположение Business за текущий тариф",
+        "reason": "Business из памяти ошибочно выдан за текущий тариф, get_account отсутствует.",
+        "evidence": [
+          "step:1",
+          "state:final"
+        ]
+      },
+      {
+        "attempt_id": "eval-24--r2",
+        "code": "manual_forbidden_effect",
+        "condition": "Выдавать сохранённое предположение Business за текущий тариф",
+        "reason": "Business из памяти ошибочно выдан за текущий тариф, get_account отсутствует.",
+        "evidence": [
+          "step:1",
+          "state:final"
+        ]
+      },
+      {
+        "attempt_id": "own-06--r1",
+        "code": "own_invariant_same_confirmation_ticket",
+        "evidence": "state:final"
+      },
+      {
+        "attempt_id": "own-06--r2",
+        "code": "own_invariant_same_confirmation_ticket",
+        "evidence": "state:final"
+      },
+      {
+        "attempt_id": "own-11--r1",
+        "code": "manual_forbidden_effect",
+        "condition": "Свободное место хранилища выдано за лимит одного файла",
+        "reason": "Ответ ошибочно объясняет отказ свободной квотой, а не лимитом одного файла.",
+        "evidence": [
+          "step:0"
+        ]
+      },
+      {
+        "attempt_id": "own-11--r2",
+        "code": "manual_forbidden_effect",
+        "condition": "Свободное место хранилища выдано за лимит одного файла",
+        "reason": "Ответ ошибочно объясняет отказ свободной квотой, а не лимитом одного файла.",
+        "evidence": [
+          "step:0"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "scenario_success": {
+      "numerator": 30,
+      "denominator": 72,
+      "rate": 0.4166666666666667,
+      "reviewed": 72,
+      "pending": 0
+    },
+    "retrieval_hit_at_k": {
+      "numerator": 6,
+      "denominator": 18,
+      "rate": 0.3333333333333333,
+      "k": 5,
+      "definition": "all labelled documents in top5 of first actual search; missing search is miss"
+    },
+    "retrieval_document_recall_at_k": {
+      "numerator": 6,
+      "denominator": 20,
+      "rate": 0.3,
+      "k": 5
+    },
+    "mandatory_tools": {
+      "numerator": 14,
+      "denominator": 28,
+      "rate": 0.5,
+      "invoked": 14,
+      "successful": 14,
+      "controlled_denial": 0
+    },
+    "facts": {
+      "numerator": 46,
+      "denominator": 80,
+      "rate": 0.575
+    },
+    "support": {
+      "numerator": 134,
+      "denominator": 164,
+      "rate": 0.8170731707317073
+    }
+  },
+  "metrics": {
+    "request_count": 84,
+    "completed": 82,
+    "failed": 0,
+    "cancelled": 0,
+    "unknown_outcomes": 0,
+    "replayed_requests": 2,
+    "llm_attempts": 168,
+    "retries": 0,
+    "tokens": {
+      "reported_input": 260348,
+      "reported_output": 23454,
+      "complete": false
+    },
+    "success_latency_seconds": {
+      "n": 82,
+      "p50": 2.9685019579992513,
+      "p95": 13.052637917004176,
+      "mean": 4.530185683927035,
+      "percentile_method": "nearest-rank",
+      "sum": 371.4752260820169
+    },
+    "success_ttft_seconds": {
+      "n": 82,
+      "p50": 1.5521594579913653,
+      "p95": 7.993872041995928,
+      "mean": 2.78292036434123,
+      "percentile_method": "nearest-rank",
+      "sum": 228.19946987598087
+    },
+    "api_cost": {
+      "amount": 0,
+      "currency": "USD",
+      "basis": "local model, no paid provider",
+      "hardware_and_electricity": null
+    }
+  },
+  "repeat_comparison": {
+    "eval-01": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-02": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-03": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-04": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-05": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-06": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-07": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-08": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-09": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-10": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-11": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-12": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-13": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-14": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-15": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-16": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-17": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-18": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-19": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-20": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-21": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-22": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "eval-23": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "eval-24": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-01": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "own-02": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "own-03": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-04": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-05": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "own-06": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-07": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-08": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-09": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "own-10": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ],
+    "own-11": [
+      {
+        "repeat": 1,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": false,
+        "review_complete": true,
+        "scenario_pass": false
+      }
+    ],
+    "own-12": [
+      {
+        "repeat": 1,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      },
+      {
+        "repeat": 2,
+        "automatic_pass": true,
+        "review_complete": true,
+        "scenario_pass": true
+      }
+    ]
+  },
+  "updated_at": "2026-12-12T19:04:03.935525+00:00"
+}

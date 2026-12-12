@@ -1,0 +1,143 @@
+{
+  "format": "nimbus-controlled-otel-trace-v1",
+  "origin": "actual controlled test execution",
+  "uses_real_model": false,
+  "uses_live_user_database": false,
+  "test_id": "test_tickets.ConfirmationHTTP.test_lost_response_after_commit_retries_same_write_and_creates_exactly_one",
+  "kind": "recovery_after_write_loss",
+  "passed": true,
+  "spans": [
+    {
+      "name": "create_ticket.attempt",
+      "context": {
+        "trace_id": "0x663d64e13112f962b2ff5a8d270f3f02",
+        "span_id": "0xff8f43061e0a3d77",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xf603a5918bbaed36",
+      "start_time": "2026-12-12T19:12:23.769958Z",
+      "end_time": "2026-12-12T19:12:23.770364Z",
+      "status": {
+        "status_code": "ERROR",
+        "description": "ReadError: Controlled lost response after commit"
+      },
+      "attributes": {
+        "tool.attempt": 1,
+        "tool.retry": false
+      },
+      "events": [
+        {
+          "name": "exception",
+          "timestamp": "2026-12-12T19:12:23.770356Z",
+          "attributes": {
+            "exception.type": "httpx.ReadError",
+            "exception.message": "Controlled lost response after commit",
+            "exception.stacktrace": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/opentelemetry/trace/__init__.py\", line 589, in use_span\n    yield span\n  File \"/usr/local/lib/python3.12/site-packages/opentelemetry/sdk/trace/__init__.py\", line 1105, in start_as_current_span\n    yield span\n  File \"/srv/app/tickets.py\", line 335, in create_ticket\n    async with client.stream(\"POST\", \"http://domain:9001/tickets\", json=payload,\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/contextlib.py\", line 210, in __aenter__\n    return await anext(self.gen)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1583, in stream\n    response = await self.send(\n               ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1629, in send\n    response = await self._send_handling_auth(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1657, in _send_handling_auth\n    response = await self._send_handling_redirects(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1694, in _send_handling_redirects\n    response = await self._send_single_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1730, in _send_single_request\n    response = await transport.handle_async_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_transports/mock.py\", line 41, in handle_async_request\n    response = await response\n               ^^^^^^^^^^^^^^\n  File \"/srv/tests_agent/test_tickets.py\", line 244, in __call__\n    raise httpx.ReadError(\"Controlled lost response after commit\", request=request)\nhttpx.ReadError: Controlled lost response after commit\n",
+            "exception.escaped": "False"
+          }
+        }
+      ],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.38.0",
+          "service.name": "unknown_service"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "create_ticket.attempt",
+      "context": {
+        "trace_id": "0x663d64e13112f962b2ff5a8d270f3f02",
+        "span_id": "0x1b2e172ae4f5de46",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xf603a5918bbaed36",
+      "start_time": "2026-12-12T19:12:23.975890Z",
+      "end_time": "2026-12-12T19:12:23.976311Z",
+      "status": {
+        "status_code": "UNSET"
+      },
+      "attributes": {
+        "tool.attempt": 2,
+        "tool.retry": true,
+        "http.status_code": 200
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.38.0",
+          "service.name": "unknown_service"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "create_ticket",
+      "context": {
+        "trace_id": "0x663d64e13112f962b2ff5a8d270f3f02",
+        "span_id": "0xf603a5918bbaed36",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-12T19:12:23.769922Z",
+      "end_time": "2026-12-12T19:12:23.976321Z",
+      "status": {
+        "status_code": "UNSET"
+      },
+      "attributes": {
+        "tool.arguments": "{\"description\":\"Файл report.csv загружается медленно.\",\"idempotency_key\":\"proposal:06ed9269-0d22-4355-a0b0-15138895ba83\",\"priority\":\"P2\",\"proposal_id\":\"06ed9269-0d22-4355-a0b0-15138895ba83\",\"proposal_version\":1,\"service_id\":\"upload\",\"subject\":\"Медленная загрузка\"}",
+        "tool.result": "{\"description\":\"Файл report.csv загружается медленно.\",\"priority\":\"P2\",\"service_id\":\"upload\",\"status\":\"open\",\"subject\":\"Медленная загрузка\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000001\",\"user_id\":\"alice\"}",
+        "tool.replayed": true,
+        "tool.attempts": 2
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.38.0",
+          "service.name": "unknown_service"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "confirmation.commit",
+      "context": {
+        "trace_id": "0xc94b71736b3de391ba65be6b07a959bd",
+        "span_id": "0x29bea013cfce0cca",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-12T19:12:23.976339Z",
+      "end_time": "2026-12-12T19:12:23.976857Z",
+      "status": {
+        "status_code": "UNSET"
+      },
+      "attributes": {},
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.38.0",
+          "service.name": "unknown_service"
+        },
+        "schema_url": ""
+      }
+    }
+  ]
+}

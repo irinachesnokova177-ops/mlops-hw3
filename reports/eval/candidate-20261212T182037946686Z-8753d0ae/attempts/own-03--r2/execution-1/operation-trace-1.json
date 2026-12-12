@@ -1,0 +1,69 @@
+{
+  "data": [
+    {
+      "traceID": "ba2c55e7baaf3033ad46057123138673",
+      "spans": [
+        {
+          "traceID": "ba2c55e7baaf3033ad46057123138673",
+          "spanID": "a84f1ea7611d6469",
+          "operationName": "memory.save",
+          "references": [],
+          "startTime": 1797100493255440,
+          "duration": 15624,
+          "tags": [
+            {
+              "key": "memory.id",
+              "type": "string",
+              "value": "d003fc1b-0ef5-4eac-a375-31b4a06bdab7"
+            },
+            {
+              "key": "memory.version",
+              "type": "int64",
+              "value": 2
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

@@ -1,0 +1,15 @@
+{
+  "config_version": "search-v1",
+  "namespace": "main",
+  "chunker_version": "chars-token-checked-v1",
+  "chunk_size_chars": 400,
+  "chunk_overlap_chars": 60,
+  "max_embedding_tokens": 512,
+  "default_top_k": 5,
+  "max_top_k": 30,
+  "max_query_chars": 1000,
+  "context_max_chars": 20000,
+  "max_corpus_bytes": 8388608,
+  "max_documents": 5000,
+  "index_format": "pgvector-cosine-exact-v1"
+}

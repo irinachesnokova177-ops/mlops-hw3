@@ -1,0 +1,469 @@
+{
+  "format": "nimbus-cli-v1",
+  "started_at": "2026-12-12T16:25:24.708866+00:00",
+  "user": "alice",
+  "dialog_id": "5682e0c7-301c-448e-8edd-68a031eba304",
+  "idempotency_key": "9921fcc8cadc44a9a5dc39a6535cabfa",
+  "text": "Для какой операционной системы я просил инструкции?",
+  "events": [
+    {
+      "elapsed_seconds": 0.04541287500614999,
+      "event": "accepted",
+      "data": {
+        "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+        "dialog_id": "5682e0c7-301c-448e-8edd-68a031eba304",
+        "replayed": false,
+        "request_id": "65d7d0e3-cd77-45e0-8b1f-5859c0d39cfe",
+        "trace_id": "efb862795b20e88349b77e2f2f960e1a"
+      }
+    },
+    {
+      "elapsed_seconds": 0.04611229100555647,
+      "event": "status",
+      "data": {
+        "stage": "memory"
+      }
+    },
+    {
+      "elapsed_seconds": 0.08270533300674288,
+      "event": "status",
+      "data": {
+        "stage": "planning",
+        "step": 1
+      }
+    },
+    {
+      "elapsed_seconds": 0.4324504579999484,
+      "event": "status",
+      "data": {
+        "stage": "answer"
+      }
+    },
+    {
+      "elapsed_seconds": 0.5430458750051912,
+      "event": "delta",
+      "data": {
+        "text": "Вы"
+      }
+    },
+    {
+      "elapsed_seconds": 0.5557873750003637,
+      "event": "delta",
+      "data": {
+        "text": " прос"
+      }
+    },
+    {
+      "elapsed_seconds": 0.5687223750064732,
+      "event": "delta",
+      "data": {
+        "text": "или"
+      }
+    },
+    {
+      "elapsed_seconds": 0.5818413330052863,
+      "event": "delta",
+      "data": {
+        "text": " ин"
+      }
+    },
+    {
+      "elapsed_seconds": 0.5943194999999832,
+      "event": "delta",
+      "data": {
+        "text": "струк"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6076810000013211,
+      "event": "delta",
+      "data": {
+        "text": "ции"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6206287910026731,
+      "event": "delta",
+      "data": {
+        "text": " для"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6335739580026711,
+      "event": "delta",
+      "data": {
+        "text": " опер"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6468339160055621,
+      "event": "delta",
+      "data": {
+        "text": "ацион"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6590407500043511,
+      "event": "delta",
+      "data": {
+        "text": "ной"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6722672500036424,
+      "event": "delta",
+      "data": {
+        "text": " системы"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6849915000057081,
+      "event": "delta",
+      "data": {
+        "text": " macOS"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6978075410006568,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 0.7252486249999492,
+      "event": "done",
+      "data": {
+        "answer_text": "Вы просили инструкции для операционной системы macOS.",
+        "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+        "dialog_id": "5682e0c7-301c-448e-8edd-68a031eba304",
+        "finished_at": "2026-12-12T16:25:25.429234+00:00",
+        "metrics": {
+          "allowed_document_references": [],
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 0.7130652080013533,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 2,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.335931208999682,
+                  "first_event_seconds": 0.16343495899855043,
+                  "provider_metrics": {
+                    "eval_duration_ns": 171807000,
+                    "load_duration_ns": 1702334,
+                    "prompt_eval_duration_ns": 78718000,
+                    "total_duration_ns": 331638459
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.16343495899855043,
+                  "ttft_seconds": 0.16343495899855043,
+                  "usage": {
+                    "cached_input_tokens": 1513,
+                    "input_tokens": 1543,
+                    "output_tokens": 14,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1557
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.3359365420001268,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.16343495899855043,
+              "input_bytes": 7267,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 171807000,
+                "load_duration_ns": 1702334,
+                "prompt_eval_duration_ns": 78718000,
+                "total_duration_ns": 331638459
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.16343495899855043,
+              "ttft_seconds": 0.16343495899855043,
+              "usage": {
+                "cached_input_tokens": 1513,
+                "input_tokens": 1543,
+                "output_tokens": 14,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1557
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.26615341599972453,
+                  "first_event_seconds": 0.09713874999943073,
+                  "provider_metrics": {
+                    "eval_duration_ns": 169013000,
+                    "load_duration_ns": 517958,
+                    "prompt_eval_duration_ns": 57768000,
+                    "total_duration_ns": 262264417
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.09713874999943073,
+                  "ttft_seconds": 0.09713874999943073,
+                  "usage": {
+                    "cached_input_tokens": 950,
+                    "input_tokens": 980,
+                    "output_tokens": 14,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 994
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.2661588750015653,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.09713874999943073,
+              "input_bytes": 5293,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 169013000,
+                "load_duration_ns": 517958,
+                "prompt_eval_duration_ns": 57768000,
+                "total_duration_ns": 262264417
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.09713874999943073,
+              "ttft_seconds": 0.09713874999943073,
+              "usage": {
+                "cached_input_tokens": 950,
+                "input_tokens": 980,
+                "output_tokens": 14,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 994
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 5,
+            "history_since": "2026-12-12T16:24:59.567320+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [
+              {
+                "memory_id": "adfc44a9-2ec1-45c7-a6fe-22bcdfe011f0",
+                "memory_key": "client_os",
+                "score": 0.8394791829741278,
+                "version": 2
+              }
+            ],
+            "selected": [
+              {
+                "memory_id": "adfc44a9-2ec1-45c7-a6fe-22bcdfe011f0",
+                "memory_key": "client_os",
+                "version": 2
+              }
+            ]
+          },
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 2523,
+            "reported_output": 28,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 0.5396914580014709
+        },
+        "request_id": "65d7d0e3-cd77-45e0-8b1f-5859c0d39cfe",
+        "started_at": "2026-12-12T16:25:24.735338+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "efb862795b20e88349b77e2f2f960e1a"
+      }
+    }
+  ],
+  "request_id": "65d7d0e3-cd77-45e0-8b1f-5859c0d39cfe",
+  "trace_id": "efb862795b20e88349b77e2f2f960e1a",
+  "first_delta_seconds": 0.5429696250066627,
+  "terminal_event": "done",
+  "terminal_data": {
+    "answer_text": "Вы просили инструкции для операционной системы macOS.",
+    "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+    "dialog_id": "5682e0c7-301c-448e-8edd-68a031eba304",
+    "finished_at": "2026-12-12T16:25:25.429234+00:00",
+    "metrics": {
+      "allowed_document_references": [],
+      "api_cost": {
+        "amount": 0,
+        "currency": "USD",
+        "source": "local_no_api_billing"
+      },
+      "citations": [],
+      "elapsed_seconds": 0.7130652080013533,
+      "hardware_cost": {
+        "amount": null,
+        "reason": "not_estimated"
+      },
+      "history_omitted": 0,
+      "llm_attempts": 2,
+      "llm_calls": [
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.335931208999682,
+              "first_event_seconds": 0.16343495899855043,
+              "provider_metrics": {
+                "eval_duration_ns": 171807000,
+                "load_duration_ns": 1702334,
+                "prompt_eval_duration_ns": 78718000,
+                "total_duration_ns": 331638459
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.16343495899855043,
+              "ttft_seconds": 0.16343495899855043,
+              "usage": {
+                "cached_input_tokens": 1513,
+                "input_tokens": 1543,
+                "output_tokens": 14,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1557
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.3359365420001268,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.16343495899855043,
+          "input_bytes": 7267,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "planning",
+          "provider_metrics": {
+            "eval_duration_ns": 171807000,
+            "load_duration_ns": 1702334,
+            "prompt_eval_duration_ns": 78718000,
+            "total_duration_ns": 331638459
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.16343495899855043,
+          "ttft_seconds": 0.16343495899855043,
+          "usage": {
+            "cached_input_tokens": 1513,
+            "input_tokens": 1543,
+            "output_tokens": 14,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1557
+          }
+        },
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.26615341599972453,
+              "first_event_seconds": 0.09713874999943073,
+              "provider_metrics": {
+                "eval_duration_ns": 169013000,
+                "load_duration_ns": 517958,
+                "prompt_eval_duration_ns": 57768000,
+                "total_duration_ns": 262264417
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.09713874999943073,
+              "ttft_seconds": 0.09713874999943073,
+              "usage": {
+                "cached_input_tokens": 950,
+                "input_tokens": 980,
+                "output_tokens": 14,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 994
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.2661588750015653,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.09713874999943073,
+          "input_bytes": 5293,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "final",
+          "provider_metrics": {
+            "eval_duration_ns": 169013000,
+            "load_duration_ns": 517958,
+            "prompt_eval_duration_ns": 57768000,
+            "total_duration_ns": 262264417
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.09713874999943073,
+          "ttft_seconds": 0.09713874999943073,
+          "usage": {
+            "cached_input_tokens": 950,
+            "input_tokens": 980,
+            "output_tokens": 14,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 994
+          }
+        }
+      ],
+      "memory": {
+        "epoch": 5,
+        "history_since": "2026-12-12T16:24:59.567320+00:00",
+        "omitted_due_to_budget": 0,
+        "query_truncated": false,
+        "retrieved": [
+          {
+            "memory_id": "adfc44a9-2ec1-45c7-a6fe-22bcdfe011f0",
+            "memory_key": "client_os",
+            "score": 0.8394791829741278,
+            "version": 2
+          }
+        ],
+        "selected": [
+          {
+            "memory_id": "adfc44a9-2ec1-45c7-a6fe-22bcdfe011f0",
+            "memory_key": "client_os",
+            "version": 2
+          }
+        ]
+      },
+      "retries": 0,
+      "tokens": {
+        "complete": true,
+        "reported_input": 2523,
+        "reported_output": 28,
+        "source": "ollama_reported"
+      },
+      "tool_calls": [],
+      "ttft_seconds": 0.5396914580014709
+    },
+    "request_id": "65d7d0e3-cd77-45e0-8b1f-5859c0d39cfe",
+    "started_at": "2026-12-12T16:25:24.735338+00:00",
+    "state": "completed",
+    "terminal_reason": null,
+    "trace_id": "efb862795b20e88349b77e2f2f960e1a"
+  },
+  "elapsed_seconds": 0.7253077500063227
+}

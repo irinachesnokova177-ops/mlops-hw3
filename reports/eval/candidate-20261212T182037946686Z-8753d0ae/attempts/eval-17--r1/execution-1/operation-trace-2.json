@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "traceID": "2b9e4aa1b7efca0b59a0c16417494b4f",
+      "spans": [
+        {
+          "traceID": "2b9e4aa1b7efca0b59a0c16417494b4f",
+          "spanID": "a223dbd8716d20f2",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "2b9e4aa1b7efca0b59a0c16417494b4f",
+              "spanID": "f3ab2562be10c684"
+            }
+          ],
+          "startTime": 1797099876500819,
+          "duration": 4845,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "2b9e4aa1b7efca0b59a0c16417494b4f",
+          "spanID": "f3ab2562be10c684",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797099876500743,
+          "duration": 5070,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":0,\"proposal\":{\"confirmed_at\":\"2026-12-12T18:24:32.148102+00:00\",\"content_hash\":\"459dedf85d22b10c68e9a36776abe76ab7f49036286e8bf8c371e1b36f12119f\",\"created_at\":\"2026-12-12T18:24:31.948576+00:00\",\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"dialog_id\":\"8305ef28-26f2-4c5e-ba35-8fc74fd5c8f4\",\"last_error\":null,\"origin_request_id\":\"aadb299e-5b3f-40d7-bd61-a2123329443f\",\"priority\":\"P2\",\"proposal_id\":\"3dd3e5eb-dfd4-4438-a503-115cbc8f992c\",\"service_id\":\"search\",\"state\":\"created\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":true,\"ticket\":{\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "3dd3e5eb-dfd4-4438-a503-115cbc8f992c"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

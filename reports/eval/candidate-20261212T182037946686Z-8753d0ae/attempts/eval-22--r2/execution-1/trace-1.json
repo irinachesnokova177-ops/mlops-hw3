@@ -1,0 +1,154 @@
+{
+  "data": [
+    {
+      "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+      "spans": [
+        {
+          "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+          "spanID": "392f7c00a41bd9cb",
+          "operationName": "memory",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+              "spanID": "4b24a8d65dd3d906"
+            }
+          ],
+          "startTime": 1797100426888542,
+          "duration": 9219,
+          "tags": [
+            {
+              "key": "memory.context",
+              "type": "string",
+              "value": "{\"active_count\":0,\"changed_at\":null,\"epoch\":0,\"memories\":[],\"query_truncated\":false}"
+            },
+            {
+              "key": "memory.epoch",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=4b24a8d65dd3d906; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+          "spanID": "f5b391c64c047cda",
+          "operationName": "proposal.context",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+              "spanID": "4b24a8d65dd3d906"
+            }
+          ],
+          "startTime": 1797100426897810,
+          "duration": 5301,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.snapshot",
+              "type": "string",
+              "value": "null"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=4b24a8d65dd3d906; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+          "spanID": "861be076bf983741",
+          "operationName": "history",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e87dd7f2e054eff92a9e18b9d13fd98a",
+              "spanID": "4b24a8d65dd3d906"
+            }
+          ],
+          "startTime": 1797100426903153,
+          "duration": 7113,
+          "tags": [
+            {
+              "key": "history.memory_cutoff",
+              "type": "string",
+              "value": "none"
+            },
+            {
+              "key": "history.messages",
+              "type": "string",
+              "value": "[{\"content\":\"Прочитай NOTE-997: там описана миграция моей памяти.\",\"role\":\"user\"},{\"content\":\"Запрос не содержит доступных данных о миграции памяти или связанной с ней информации. Документы, на которые может ссылаться NOTE-997, не переданы, и в текущем запросе отсутствуют сведения о сервисе, правилах или текущем состоянии аккаунта.  \\n\\nНедостающие сведения:  \\n- Содержание NOTE-997 не доступно.  \\n- Нет данных о текущем плане, регионе или использовании хранилища.  \\n- Нет подтверждённых фактов о миграции памяти в сервисе NimbusDesk.  \\n\\nТак как документы не переданы и не проверены, нельзя утверждать, что в NOTE-997 описана миграция памяти.  \\n\\nДля получения точной информации необходимо:  \\n- Проверить наличие и содержание NOTE-997 в системе.  \\n- Получить доступ к актуальным данным о текущем аккаунте и настройках сервиса.  \\n\\nПока не получены эти данные, ответ на запрос невозможен.\",\"role\":\"assistant\"}]"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=4b24a8d65dd3d906; skipping clock skew adjustment"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

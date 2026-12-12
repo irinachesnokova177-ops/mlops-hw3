@@ -1,0 +1,78 @@
+{
+  "version": "step13-dialog-fix-v1",
+  "backup_directory": "backups/step13-fix-20261212T171322Z-61decf",
+  "previous_manifests": {
+    "tools/step13_install_manifest.json": "4977bd7bdb1bedf73c85b7fe2ddbb40efdcbbb3f473e964e175345d9d1617918",
+    "tools/step12_install_manifest.json": "b65e13ac979d8a9601de7c5c6fbc271ada0b951c0f1a0aded32d42cd3987f632",
+    "tools/step11_install_manifest.json": "3ce89da4fa06277313c82ae25a797a22f13a8748043db3e1466194c731efd880",
+    "tools/step11_fix_install_manifest.json": "5d2ff3b6fc22bf5c3ab7423ed1e6933b6c37c3e2e53502305c48b9854fce9fd4"
+  },
+  "files": {
+    "app/agent.py": {
+      "existed": true,
+      "before_sha256": "3b8ff42cf2cfd62da6ca67d6a3642046c63a57c518dd64362dd9f530f54112ed",
+      "after_sha256": "e20d0d7181e92df8507264300de1303a832a896f5802d2518757ecee39353c6f",
+      "mode": 420
+    },
+    "app/ticket_dialog.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "b1f72f308344aee3173c095d89f5fa66ab4eb7287b7edc0b55fe00954d88c3b9",
+      "mode": 420
+    },
+    "app/ollama_client.py": {
+      "existed": true,
+      "before_sha256": "7756df034929ece1cd7e6f762978777fbc5f1605368f5868941ac4899b30901f",
+      "after_sha256": "61b5edc4611fadf4addff4f038e2f55b87757dae0989cacc2c5fae5692c53670",
+      "mode": 420
+    },
+    "app/agent_prompt.txt": {
+      "existed": true,
+      "before_sha256": "9fe3c526ed79a3d90bccda1873835a245dfe8de204da9b443fea62194e03db18",
+      "after_sha256": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+      "mode": 420
+    },
+    "app/agent_config.json": {
+      "existed": true,
+      "before_sha256": "dc58be855b78dd22b2e890436d89a2902615afdddfc894107629cbccc5e7ddee",
+      "after_sha256": "6b545d84fba67e626ac43e544614f86a9d7a692826c5a5696a353d6bf849e073",
+      "mode": 420
+    },
+    "tests_agent/test_agent_runtime.py": {
+      "existed": true,
+      "before_sha256": "14cd2bc9794f6fb6de45259a5d4db27a8139462fcfd0268ad33fc55b586c6e2f",
+      "after_sha256": "897aaeefe790feb6de921ed7076aad1b54e67c79bf77e2c52a8490de489596f5",
+      "mode": 420
+    },
+    "tests_agent/test_transport.py": {
+      "existed": true,
+      "before_sha256": "73f9f2cc8721b77739e141ea8ec5c3a3724bd079b10829f537fbbb107482b953",
+      "after_sha256": "0a83b8dd628f5ae4603505b5ca317d5ae24b92e7f962768551f9b2d98229a4dd",
+      "mode": 420
+    },
+    "tools/check_step13_fix.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "81472ce5a1d0fc70c6ecfdfb759a93c75593e5cad2660543229d7d3934074e6f",
+      "mode": 420
+    },
+    "tests/test_ticket_dialog_cli.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "cea9f8e116d14f371f2f94eea4696352492e50a770cdc6989e796a3bb5ff19fe",
+      "mode": 420
+    },
+    "Makefile": {
+      "existed": true,
+      "before_sha256": "13f6fa34e3b1281188ca7324b9814f0716417593fc9a4893a2db13a62228d574",
+      "after_sha256": "9aa1c7d6d9e6cea3111df00b06a6105d47abab457fefaa8d4005d63108af325d",
+      "mode": 420
+    },
+    "STEP13_FIX_README.md": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "d9058538d32e981169489b23f2728c7525f4d3f559e559696b153e0ae1e4bc46",
+      "mode": 420
+    }
+  }
+}

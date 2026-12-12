@@ -1,0 +1,225 @@
+{
+  "data": [
+    {
+      "traceID": "0508af1c6fd1c654236e2c31df55d867",
+      "spans": [
+        {
+          "traceID": "0508af1c6fd1c654236e2c31df55d867",
+          "spanID": "4ba6c2b911c4e61e",
+          "operationName": "confirmation.commit",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0508af1c6fd1c654236e2c31df55d867",
+              "spanID": "019b9fa9795ce1db"
+            }
+          ],
+          "startTime": 1797094383180095,
+          "duration": 3920,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "0508af1c6fd1c654236e2c31df55d867",
+          "spanID": "019b9fa9795ce1db",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0508af1c6fd1c654236e2c31df55d867",
+              "spanID": "0d12b644bb19f0f2"
+            }
+          ],
+          "startTime": 1797094383158277,
+          "duration": 25759,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "0508af1c6fd1c654236e2c31df55d867",
+          "spanID": "0d12b644bb19f0f2",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797094383158205,
+          "duration": 25966,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":1,\"proposal\":{\"confirmed_at\":\"2026-12-12T16:53:03.162367+00:00\",\"content_hash\":\"e7d4e0ec563bb6ee59dcdd568bae628497bbb610c22462dee6975acb1a4a9dc6\",\"created_at\":\"2026-12-12T16:53:02.750999+00:00\",\"description\":\"Учебная проверка: загрузка файлов занимает больше времени.\",\"dialog_id\":\"95299dd8-a239-4b3b-afe4-8efd49682541\",\"last_error\":null,\"origin_request_id\":null,\"priority\":\"P2\",\"proposal_id\":\"80570141-1029-4c9a-93af-0dae5747f6a9\",\"service_id\":\"upload\",\"state\":\"created\",\"subject\":\"HW3-step13-cf0e1e36e9914cec9c7150dd-first\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":false,\"ticket\":{\"description\":\"Учебная проверка: загрузка файлов занимает больше времени.\",\"priority\":\"P2\",\"service_id\":\"upload\",\"status\":\"open\",\"subject\":\"HW3-step13-cf0e1e36e9914cec9c7150dd-first\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "80570141-1029-4c9a-93af-0dae5747f6a9"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "0508af1c6fd1c654236e2c31df55d867",
+          "spanID": "8cd8c5b3428dc74f",
+          "operationName": "create_ticket.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0508af1c6fd1c654236e2c31df55d867",
+              "spanID": "440a45e04a515b78"
+            }
+          ],
+          "startTime": 1797094383170393,
+          "duration": 9599,
+          "tags": [
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "tool.retry",
+              "type": "bool",
+              "value": false
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "0508af1c6fd1c654236e2c31df55d867",
+          "spanID": "440a45e04a515b78",
+          "operationName": "create_ticket",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "0508af1c6fd1c654236e2c31df55d867",
+              "spanID": "019b9fa9795ce1db"
+            }
+          ],
+          "startTime": 1797094383170352,
+          "duration": 9651,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.arguments",
+              "type": "string",
+              "value": "{\"description\":\"Учебная проверка: загрузка файлов занимает больше времени.\",\"idempotency_key\":\"proposal:80570141-1029-4c9a-93af-0dae5747f6a9\",\"priority\":\"P2\",\"proposal_id\":\"80570141-1029-4c9a-93af-0dae5747f6a9\",\"proposal_version\":1,\"service_id\":\"upload\",\"subject\":\"HW3-step13-cf0e1e36e9914cec9c7150dd-first\"}"
+            },
+            {
+              "key": "tool.attempts",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "tool.replayed",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "tool.result",
+              "type": "string",
+              "value": "{\"description\":\"Учебная проверка: загрузка файлов занимает больше времени.\",\"priority\":\"P2\",\"service_id\":\"upload\",\"status\":\"open\",\"subject\":\"HW3-step13-cf0e1e36e9914cec9c7150dd-first\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

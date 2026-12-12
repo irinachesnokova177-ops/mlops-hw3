@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "traceID": "5fc72fe0b56e07ee884f8acd0540c251",
+      "spans": [
+        {
+          "traceID": "5fc72fe0b56e07ee884f8acd0540c251",
+          "spanID": "6e0be3fe322933e3",
+          "operationName": "proposal.prepare",
+          "references": [],
+          "startTime": 1797100576089280,
+          "duration": 5246,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

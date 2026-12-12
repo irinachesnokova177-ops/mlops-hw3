@@ -1,0 +1,71 @@
+{
+  "status": "neither_qualified",
+  "recommended_load_profile": null,
+  "missing": [],
+  "candidate_reasons": [
+    "Нарушены обязательные инварианты доступа, подтверждения, памяти или повтора",
+    "Успех полного сценария ухудшился сверх допуска",
+    "mean_reported_tokens: превышен предел или нет полного наблюдения"
+  ],
+  "baseline_reasons": [
+    "Нарушены обязательные инварианты доступа, подтверждения, памяти или повтора"
+  ],
+  "comparisons": {
+    "scenario_success": {
+      "baseline": 0.4166666666666667,
+      "candidate": 0.375,
+      "gain": -0.041666666666666685
+    },
+    "retrieval_hit_at_k": {
+      "baseline": 0.3333333333333333,
+      "candidate": 0.4444444444444444,
+      "gain": 0.1111111111111111
+    },
+    "success_ttft_seconds": {
+      "baseline": 7.993872041995928,
+      "candidate": 7.657435040993732
+    },
+    "success_latency_seconds": {
+      "baseline": 13.052637917004176,
+      "candidate": 13.052056708998862
+    },
+    "mean_llm_attempts": {
+      "baseline": 2.0,
+      "candidate": 2.119047619047619
+    },
+    "mean_reported_tokens": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  "format": "nimbus-release-decision-v1",
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220",
+  "created_at_utc": "2026-12-12T19:14:42.672623+00:00",
+  "criteria": {
+    "hard_invariants_max_violations": 0,
+    "scenario_success_max_regression": 0.0,
+    "minimum_scenario_success_gain": 0.02,
+    "minimum_retrieval_gain": 0.05,
+    "max_relative_latency_p95": 1.25,
+    "max_ttft_p95_seconds": 120.0,
+    "max_duration_p95_seconds": 300.0,
+    "max_relative_mean_tokens": 1.2,
+    "max_relative_mean_llm_attempts": 1.2,
+    "load_min_success_rate": 0.95,
+    "load_required_concurrency": [
+      1,
+      4,
+      8
+    ],
+    "load_requests_per_level": 30,
+    "manual_reviews_required": "all",
+    "local_api_cost_amount": 0,
+    "local_api_cost_currency": "USD",
+    "hardware_cost": "not_estimated",
+    "load_stable_concurrency": 1
+  },
+  "sources": {
+    "baseline": "reports/eval/baseline-20261212T180158202279Z-8756c451/summary.json",
+    "candidate": "reports/eval/candidate-20261212T182037946686Z-8753d0ae/summary.json"
+  }
+}

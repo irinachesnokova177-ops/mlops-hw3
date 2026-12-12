@@ -1,0 +1,310 @@
+{
+  "data": [
+    {
+      "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+      "spans": [
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "414f8d1959051980",
+          "operationName": "create_ticket.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+              "spanID": "a945c1381ab6a922"
+            }
+          ],
+          "startTime": 1797099872158225,
+          "duration": 4004795,
+          "tags": [
+            {
+              "key": "error",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "ERROR"
+            },
+            {
+              "key": "otel.status_description",
+              "type": "string",
+              "value": "ReadTimeout: "
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "tool.retry",
+              "type": "bool",
+              "value": false
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1797099876163008,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "exception"
+                },
+                {
+                  "key": "exception.escaped",
+                  "type": "string",
+                  "value": "False"
+                },
+                {
+                  "key": "exception.message",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "key": "exception.stacktrace",
+                  "type": "string",
+                  "value": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py\", line 101, in map_httpcore_exceptions\n    yield\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py\", line 394, in handle_async_request\n    resp = await self._pool.handle_async_request(req)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/connection_pool.py\", line 256, in handle_async_request\n    raise exc from None\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/connection_pool.py\", line 236, in handle_async_request\n    response = await connection.handle_async_request(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/connection.py\", line 103, in handle_async_request\n    return await self._connection.handle_async_request(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py\", line 136, in handle_async_request\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py\", line 106, in handle_async_request\n    ) = await self._receive_response_headers(**kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py\", line 177, in _receive_response_headers\n    event = await self._receive_event(timeout=timeout)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py\", line 217, in _receive_event\n    data = await self._network_stream.read(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_backends/anyio.py\", line 32, in read\n    with map_exceptions(exc_map):\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/contextlib.py\", line 158, in __exit__\n    self.gen.throw(value)\n  File \"/usr/local/lib/python3.12/site-packages/httpcore/_exceptions.py\", line 14, in map_exceptions\n    raise to_exc(exc) from exc\nhttpcore.ReadTimeout\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/opentelemetry/trace/__init__.py\", line 589, in use_span\n    yield span\n  File \"/usr/local/lib/python3.12/site-packages/opentelemetry/sdk/trace/__init__.py\", line 1105, in start_as_current_span\n    yield span\n  File \"/srv/app/tickets.py\", line 335, in create_ticket\n    async with client.stream(\"POST\", \"http://domain:9001/tickets\", json=payload,\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/contextlib.py\", line 210, in __aenter__\n    return await anext(self.gen)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1583, in stream\n    response = await self.send(\n               ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1629, in send\n    response = await self._send_handling_auth(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1657, in _send_handling_auth\n    response = await self._send_handling_redirects(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1694, in _send_handling_redirects\n    response = await self._send_single_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_client.py\", line 1730, in _send_single_request\n    response = await transport.handle_async_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py\", line 393, in handle_async_request\n    with map_httpcore_exceptions():\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/contextlib.py\", line 158, in __exit__\n    self.gen.throw(value)\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py\", line 118, in map_httpcore_exceptions\n    raise mapped_exc(message) from exc\nhttpx.ReadTimeout\n"
+                },
+                {
+                  "key": "exception.type",
+                  "type": "string",
+                  "value": "httpx.ReadTimeout"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "d102dbc77f918b03",
+          "operationName": "create_ticket.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+              "spanID": "a945c1381ab6a922"
+            }
+          ],
+          "startTime": 1797099876363753,
+          "duration": 16666,
+          "tags": [
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.attempt",
+              "type": "int64",
+              "value": 2
+            },
+            {
+              "key": "tool.retry",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "a945c1381ab6a922",
+          "operationName": "create_ticket",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+              "spanID": "3d9c22aafb1e2523"
+            }
+          ],
+          "startTime": 1797099872158176,
+          "duration": 4222255,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.arguments",
+              "type": "string",
+              "value": "{\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"idempotency_key\":\"proposal:3dd3e5eb-dfd4-4438-a503-115cbc8f992c\",\"priority\":\"P2\",\"proposal_id\":\"3dd3e5eb-dfd4-4438-a503-115cbc8f992c\",\"proposal_version\":1,\"service_id\":\"search\",\"subject\":\"Поиск не находит мой файл, помогите проверить\"}"
+            },
+            {
+              "key": "tool.attempts",
+              "type": "int64",
+              "value": 2
+            },
+            {
+              "key": "tool.replayed",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "tool.result",
+              "type": "string",
+              "value": "{\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "c4e7ccc1dac8f7c0",
+          "operationName": "confirmation.commit",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+              "spanID": "3d9c22aafb1e2523"
+            }
+          ],
+          "startTime": 1797099876380555,
+          "duration": 5799,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "3d9c22aafb1e2523",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+              "spanID": "b6495be95424b966"
+            }
+          ],
+          "startTime": 1797099872142561,
+          "duration": 4243819,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "5baba0d97632d99ace2bf2f4dafc1bbc",
+          "spanID": "b6495be95424b966",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797099872142469,
+          "duration": 4244080,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":2,\"proposal\":{\"confirmed_at\":\"2026-12-12T18:24:32.148102+00:00\",\"content_hash\":\"459dedf85d22b10c68e9a36776abe76ab7f49036286e8bf8c371e1b36f12119f\",\"created_at\":\"2026-12-12T18:24:31.948576+00:00\",\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"dialog_id\":\"8305ef28-26f2-4c5e-ba35-8fc74fd5c8f4\",\"last_error\":null,\"origin_request_id\":\"aadb299e-5b3f-40d7-bd61-a2123329443f\",\"priority\":\"P2\",\"proposal_id\":\"3dd3e5eb-dfd4-4438-a503-115cbc8f992c\",\"service_id\":\"search\",\"state\":\"created\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":true,\"ticket\":{\"description\":\"Файл не обнаруживается при поиске. Проверьте настройки и доступность поиска.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "3dd3e5eb-dfd4-4438-a503-115cbc8f992c"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

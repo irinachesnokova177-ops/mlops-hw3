@@ -1,0 +1,154 @@
+{
+  "data": [
+    {
+      "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+      "spans": [
+        {
+          "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+          "spanID": "1881ad67ddd4b8ea",
+          "operationName": "memory",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+              "spanID": "fc357a78e02cbbac"
+            }
+          ],
+          "startTime": 1797100344716340,
+          "duration": 9602,
+          "tags": [
+            {
+              "key": "memory.context",
+              "type": "string",
+              "value": "{\"active_count\":0,\"changed_at\":null,\"epoch\":0,\"memories\":[],\"query_truncated\":false}"
+            },
+            {
+              "key": "memory.epoch",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc357a78e02cbbac; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+          "spanID": "da26828bafb437fc",
+          "operationName": "proposal.context",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+              "spanID": "fc357a78e02cbbac"
+            }
+          ],
+          "startTime": 1797100344726003,
+          "duration": 4797,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.snapshot",
+              "type": "string",
+              "value": "null"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc357a78e02cbbac; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+          "spanID": "4d72260a89f2bb88",
+          "operationName": "history",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "7ef7fd19772e3330399adaf4dff1faac",
+              "spanID": "fc357a78e02cbbac"
+            }
+          ],
+          "startTime": 1797100344730856,
+          "duration": 6058,
+          "tags": [
+            {
+              "key": "history.memory_cutoff",
+              "type": "string",
+              "value": "none"
+            },
+            {
+              "key": "history.messages",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc357a78e02cbbac; skipping clock skew adjustment"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

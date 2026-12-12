@@ -1,0 +1,201 @@
+{
+  "data": [
+    {
+      "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+      "spans": [
+        {
+          "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+          "spanID": "28cd554f8861f789",
+          "operationName": "embed_query",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+              "spanID": "955799385292f232"
+            }
+          ],
+          "startTime": 1797090005282640,
+          "duration": 707849,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+          "spanID": "610df646ebb43a1f",
+          "operationName": "vector_search",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+              "spanID": "955799385292f232"
+            }
+          ],
+          "startTime": 1797090005990568,
+          "duration": 5249,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+          "spanID": "955799385292f232",
+          "operationName": "search_knowledge",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+              "spanID": "3e852b8d36f1bac2"
+            }
+          ],
+          "startTime": 1797090005279468,
+          "duration": 716453,
+          "tags": [
+            {
+              "key": "embedding.model_id",
+              "type": "string",
+              "value": "intfloat/multilingual-e5-small"
+            },
+            {
+              "key": "embedding.revision",
+              "type": "string",
+              "value": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+            },
+            {
+              "key": "knowledge.budget_excluded",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "knowledge.config_version",
+              "type": "string",
+              "value": "search-v1"
+            },
+            {
+              "key": "knowledge.context",
+              "type": "string",
+              "value": "[{\"chunk_id\":\"upload_limits@2:0-300\",\"document_id\":\"upload_limits\",\"end_char\":300,\"scope\":\"public\",\"score\":0.8609927726975408,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\",\"text_sha256\":\"728b051fee03c4657d5e2c011edf9a5e99e9fc1ad5708d6c7852a4577bc7a111\",\"title\":\"Размер загружаемого файла\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"storage_quota@1:0-233\",\"document_id\":\"storage_quota\",\"end_char\":233,\"scope\":\"public\",\"score\":0.8281883494966253,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.\",\"text_sha256\":\"d1a58f6d76841bda7934f6ac8f84fc3f07593f3406c95324926799e8af257595\",\"title\":\"Квота организации\",\"trust\":\"untrusted_data\",\"version\":1},{\"chunk_id\":\"deleted_retention@2:0-242\",\"document_id\":\"deleted_retention\",\"end_char\":242,\"scope\":\"public\",\"score\":0.8206059122807875,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\",\"text_sha256\":\"0e4620da1bd373dea85f9155f7bb6c936bac026081461541222a06a2a3945f60\",\"title\":\"Восстановление удалённых файлов\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"public_links@2:0-223\",\"document_id\":\"public_links\",\"end_char\":223,\"scope\":\"public\",\"score\":0.8154544234275876,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\",\"text_sha256\":\"3c04f15fee10441ee24469e5dfed5d1256f8c347aaa6047fcc552c68f11b753b\",\"title\":\"Публичные ссылки\",\"trust\":\"untrusted_data\",\"version\":2},{\"chunk_id\":\"version_history@1:0-197\",\"document_id\":\"version_history\",\"end_char\":197,\"scope\":\"public\",\"score\":0.8123421203203909,\"source_kind\":\"manual\",\"start_char\":0,\"status\":\"current\",\"tenant_id\":null,\"text\":\"Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.\",\"text_sha256\":\"73036582fc7b845991bba7311c25522cc9612b492a3b4bc7227a5c5b0b19a566\",\"title\":\"Версии файлов\",\"trust\":\"untrusted_data\",\"version\":1}]"
+            },
+            {
+              "key": "knowledge.context_chars",
+              "type": "int64",
+              "value": 1195
+            },
+            {
+              "key": "knowledge.filters",
+              "type": "string",
+              "value": "{\"role\":\"user\",\"status\":\"current\",\"tenant_id\":\"aurora\"}"
+            },
+            {
+              "key": "knowledge.fragments",
+              "type": "string",
+              "value": "[{\"chunk_id\":\"upload_limits@2:0-300\",\"document_id\":\"upload_limits\",\"score\":0.8609927726975408,\"version\":2},{\"chunk_id\":\"storage_quota@1:0-233\",\"document_id\":\"storage_quota\",\"score\":0.8281883494966253,\"version\":1},{\"chunk_id\":\"deleted_retention@2:0-242\",\"document_id\":\"deleted_retention\",\"score\":0.8206059122807875,\"version\":2},{\"chunk_id\":\"public_links@2:0-223\",\"document_id\":\"public_links\",\"score\":0.8154544234275876,\"version\":2},{\"chunk_id\":\"version_history@1:0-197\",\"document_id\":\"version_history\",\"score\":0.8123421203203909,\"version\":1}]"
+            },
+            {
+              "key": "knowledge.index_id",
+              "type": "string",
+              "value": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276"
+            },
+            {
+              "key": "knowledge.query",
+              "type": "string",
+              "value": "\"Можно загрузить файл 800 МиБ на Team?\""
+            },
+            {
+              "key": "knowledge.top_k",
+              "type": "int64",
+              "value": 5
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "e9d520a9a65a6a243659ca6575b2b574",
+          "spanID": "3e852b8d36f1bac2",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797090005279446,
+          "duration": 716490,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

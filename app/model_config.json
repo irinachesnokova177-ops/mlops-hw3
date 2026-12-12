@@ -1,0 +1,32 @@
+{
+  "model_id": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "format": "onnx-fp32",
+  "dimensions": 384,
+  "max_tokens": 512,
+  "pooling": "attention-mask-mean-l2-v1",
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "batch_size": 8,
+  "threads": 2,
+  "lock_timeout_seconds": 2,
+  "download_timeout_seconds": 900,
+  "download_attempts": 2,
+  "runtime": {
+    "onnxruntime": "1.23.2",
+    "tokenizers": "0.22.1",
+    "numpy": "2.2.6"
+  },
+  "files": {
+    "model.onnx": {
+      "remote_path": "onnx/model.onnx",
+      "size": 470268510,
+      "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665"
+    },
+    "tokenizer.json": {
+      "remote_path": "tokenizer.json",
+      "size": 17082730,
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Additional pinned dependencies for the local CPU embedding backend.
+# Existing requests, protobuf and typing-extensions pins remain in requirements.txt.
+onnxruntime==1.23.2
+tokenizers==0.22.1
+numpy==2.2.6
+coloredlogs==15.0.1
+humanfriendly==10.0
+flatbuffers==25.9.23
+packaging==25.0
+sympy==1.14.0
+mpmath==1.3.0
+huggingface-hub==0.25.2
+filelock==3.20.0
+fsspec==2025.10.0
+PyYAML==6.0.3
+tqdm==4.67.1

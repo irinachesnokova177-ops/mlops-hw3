@@ -1,0 +1,217 @@
+{
+  "version": "step14-evaluation-v1",
+  "backup_directory": "backups/step14-20261212T175442Z-0dfebf",
+  "previous_manifests": {
+    "tools/step13_fix_install_manifest.json": "13a993a73495180e90d86bebb78eeb15472c2f95ee837e836cae090f906dfd13",
+    "tools/step13_install_manifest.json": "4977bd7bdb1bedf73c85b7fe2ddbb40efdcbbb3f473e964e175345d9d1617918",
+    "tools/step12_install_manifest.json": "b65e13ac979d8a9601de7c5c6fbc271ada0b951c0f1a0aded32d42cd3987f632",
+    "tools/step11_install_manifest.json": "3ce89da4fa06277313c82ae25a797a22f13a8748043db3e1466194c731efd880",
+    "tools/step11_fix_install_manifest.json": "5d2ff3b6fc22bf5c3ab7423ed1e6933b6c37c3e2e53502305c48b9854fce9fd4"
+  },
+  "files": {
+    ".dockerignore": {
+      "existed": true,
+      "before_sha256": "da36bd1d91e9844a26e06a95f394b89ff6189c882bcdd8c6397cea63fe3db415",
+      "after_sha256": "aad9f274ce9f8a7d7b9e256f473227f8d946ee1d4787f468361066b431e96351",
+      "mode": 420
+    },
+    "Makefile": {
+      "existed": true,
+      "before_sha256": "9aa1c7d6d9e6cea3111df00b06a6105d47abab457fefaa8d4005d63108af325d",
+      "after_sha256": "13703b7d8ea157c08f04ec1a401f59f3007359530fcd663657c09229f37e621e",
+      "mode": 420
+    },
+    "STEP14_README.md": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "d5adcdfd5fc594b2dc8cb2c3aff7ffb7b6a6e2cb00274d14ec5aee1059e582db",
+      "mode": 420
+    },
+    "app/agent.py": {
+      "existed": true,
+      "before_sha256": "e20d0d7181e92df8507264300de1303a832a896f5802d2518757ecee39353c6f",
+      "after_sha256": "a364d944efc3387fd0ca51b17a552342d7f7470c3854ec075176f6b7346b2f98",
+      "mode": 420
+    },
+    "app/agent_profiles.json": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "da5d3e2d84e78dc5b1f98465a81763d39752b5fe9b36ca86e13770a0d138552d",
+      "mode": 420
+    },
+    "app/database_config.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "8fba7ade24db87c890da0b7f13f63dea53e9c4ade5355c7cf50703c1ad5a2ae1",
+      "mode": 420
+    },
+    "app/dialogs.py": {
+      "existed": true,
+      "before_sha256": "6eabc091e4cae0aa749a84aa6393eaf794460e492ae2de7d6620e76422b58be8",
+      "after_sha256": "62cbf67427f86fc2b06cfc7a8b5988ebaf7422ab19d3766b58bed1e00c6998e4",
+      "mode": 420
+    },
+    "app/domain_tickets.py": {
+      "existed": true,
+      "before_sha256": "b591313e10946e9c726640aa2a4beda37e6c766f95c1293c8fa80cdc53435707",
+      "after_sha256": "a03938183cb9c5b18711c97cc9921ca37a07acf03113bbd6094f07ec23291aec",
+      "mode": 420
+    },
+    "app/evaluation_faults.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "6b68d7725d01ae01553d8e01ec1d7622c69aa29b04ee4f919d21c9e53dfcfc33",
+      "mode": 420
+    },
+    "app/release_profiles.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "263478f7793caaf086bf116c967dafc42cb313f3b4d355710732101bad6fd77f",
+      "mode": 420
+    },
+    "app/store.py": {
+      "existed": true,
+      "before_sha256": "cdbaabf4dfd857f139d5f8e97d9441baa406ef636c5383e83b3ca9f39cf6098e",
+      "after_sha256": "d96cb197824fd82a723bf11cd7030f8db648516ac80e113ae38fb00397ba3890",
+      "mode": 420
+    },
+    "compose.eval.yaml": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "a769b442c9d37d9cad91e943b5563bedc3fff832028ee5ad3e6ccc4d8854822a",
+      "mode": 420
+    },
+    "data/cases_own.jsonl": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "504599f341c356c91767d691ed09c233b17618751059fdb661f6a83973ea18f4",
+      "mode": 420
+    },
+    "experiments/SCORING.md": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "226a56a39b2fe74b4aa01afa1e653790e82339ca27c6460060be33eb936839d8",
+      "mode": 420
+    },
+    "experiments/hypothesis.json": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "0e706a127b4c14b44f0119f30618c66993db49a4e15c3bb947d7673fc59a754b",
+      "mode": 420
+    },
+    "experiments/load_mix.json": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "465adac70b382adbe22b59fd9ccf8bc20a4393090d898a3b53918830f27417af",
+      "mode": 420
+    },
+    "tests/test_document_update.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "43b55baceb9f68b9886d186dcf41bd6def9e0f99be5a140c88c9b8ee881c516d",
+      "mode": 420
+    },
+    "tests/test_eval_stack.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "dfff8cab18dfceb5ab94573211984fdc326ddceed311ff6bfb521be540dd463f",
+      "mode": 420
+    },
+    "tests/test_evaluation.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "012256bed771c96fb36ea6d7bdff781048d8ae53d2156a5a2eb870a47351ec45",
+      "mode": 420
+    },
+    "tests/test_experiment_common.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "f15c79dbe6aebe39e08ac30336108ab4c0a820a754ff882dbbea19009bd98500",
+      "mode": 420
+    },
+    "tests/test_load_release.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "881e3f48a701d67210ceebafb0e3695da6fbe0f500371dfee0779768c9fa1cd9",
+      "mode": 420
+    },
+    "tests_agent/test_evaluation_isolation.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "84432019c37b84b98720f6f1d33dcec21f73fe2406030b57762255f423d0e58b",
+      "mode": 420
+    },
+    "tests_agent/test_profiles.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "4ae0fe46df72f1d0580487e22b7b34d9901132da5fd7938285f850e6263afc38",
+      "mode": 420
+    },
+    "tools/chat.py": {
+      "existed": true,
+      "before_sha256": "beb68d023599543d13acb78223f074e27547aee39de958d636b48a9c186824d8",
+      "after_sha256": "764b39ff39321116ae1696d9b862163b400dd1075ceda3967caf667b8bb8bdbd",
+      "mode": 420
+    },
+    "tools/demo_update.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "7fbc0a67229210786b6651d29b2884c04d524b4d2384f2cee9b25512862fb65a",
+      "mode": 420
+    },
+    "tools/eval_review.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "a81115144844dd505b216e66367430c5faa41740e9464774f6f39276ceee9c35",
+      "mode": 420
+    },
+    "tools/eval_stack.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "fb01d4fcdd3bc593623ea3617c98f457923036906859e7d439497e230a5ae2c0",
+      "mode": 420
+    },
+    "tools/evaluate.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "6d08bf99287e7906fedd533b6de255e7175ea3b65e44350a57965c0a3ebadad0",
+      "mode": 420
+    },
+    "tools/experiment.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "24b6bba2bdf51e3b4993a7e1ec07751b3573f365b76adfa35c677cc1d839b1ed",
+      "mode": 420
+    },
+    "tools/experiment_common.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "99e43b737af8927b0b58f68e03997f8b9e91326380fa4130d6482731cce07caf",
+      "mode": 420
+    },
+    "tools/load.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "99c3fbbee8737b010d1f88742b60ba8b1a5a27cacd02b17165a436d8dd162f52",
+      "mode": 420
+    },
+    "tools/release.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "64f8d75ab84b5bc26c18d0ab58b2a74fbb59ea92ff595f63aece8f60a7f90fbc",
+      "mode": 420
+    },
+    "tools/report.py": {
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "31e403bb864d723a5bf87273c53ba34e2895eb89c74c27e7b068719eff04fd1d",
+      "mode": 420
+    },
+    ".gitignore": {
+      "existed": true,
+      "before_sha256": "f7057d88d5811e84b95214dcaddf133c1d97e08ab697dcb11affc1e54770fec7",
+      "after_sha256": "b75af702d1b395d55daa41aa2ecced901f554ea0af4d8324ed0754b5b6a81d11",
+      "mode": 420
+    }
+  }
+}

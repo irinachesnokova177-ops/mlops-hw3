@@ -1,0 +1,225 @@
+{
+  "data": [
+    {
+      "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+      "spans": [
+        {
+          "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+          "spanID": "d669f834e0bae55c",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+              "spanID": "fe84af4d674f0adc"
+            }
+          ],
+          "startTime": 1797098775156657,
+          "duration": 51325,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+          "spanID": "fe84af4d674f0adc",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797098775156561,
+          "duration": 51716,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":1,\"proposal\":{\"confirmed_at\":\"2026-12-12T18:06:15.163702+00:00\",\"content_hash\":\"abeea168f31f49432c6fe21dd50e0c7c4ae2a2055c8d867b938630b0448c601d\",\"created_at\":\"2026-12-12T18:06:14.929260+00:00\",\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"dialog_id\":\"c381c02b-1fd2-4f73-ae57-f686c31d2ac2\",\"last_error\":null,\"origin_request_id\":\"7cb46b3d-428c-44b9-8a31-71209acdbb73\",\"priority\":\"P2\",\"proposal_id\":\"c32ea8c4-38a4-49f9-92cd-66ced4d3e4dd\",\"service_id\":\"search\",\"state\":\"created\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":false,\"ticket\":{\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "c32ea8c4-38a4-49f9-92cd-66ced4d3e4dd"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+          "spanID": "d77071b1cdc8e826",
+          "operationName": "create_ticket.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+              "spanID": "8723c4f641551efd"
+            }
+          ],
+          "startTime": 1797098775176680,
+          "duration": 22702,
+          "tags": [
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.attempt",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "tool.retry",
+              "type": "bool",
+              "value": false
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+          "spanID": "8723c4f641551efd",
+          "operationName": "create_ticket",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+              "spanID": "d669f834e0bae55c"
+            }
+          ],
+          "startTime": 1797098775176569,
+          "duration": 22825,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.arguments",
+              "type": "string",
+              "value": "{\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"idempotency_key\":\"proposal:c32ea8c4-38a4-49f9-92cd-66ced4d3e4dd\",\"priority\":\"P2\",\"proposal_id\":\"c32ea8c4-38a4-49f9-92cd-66ced4d3e4dd\",\"proposal_version\":1,\"service_id\":\"search\",\"subject\":\"Поиск не находит мой файл, помогите проверить\"}"
+            },
+            {
+              "key": "tool.attempts",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "tool.replayed",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "tool.result",
+              "type": "string",
+              "value": "{\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+          "spanID": "db3fa66d7d3f961a",
+          "operationName": "confirmation.commit",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "77b4b9c866a84702238f5c8cf06a99fc",
+              "spanID": "d669f834e0bae55c"
+            }
+          ],
+          "startTime": 1797098775199541,
+          "duration": 8388,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

@@ -1,0 +1,42 @@
+{
+  "version": "step9-dialogs-v1",
+  "backup_directory": "backups/step9-20261212T130711Z-76c511",
+  "files": {
+    "app/main.py": {
+      "existed": true,
+      "original_sha256": "0465170ca4b57ab1c7ab0a1984056002011381bc387907d65eee183c4d929921",
+      "installed_sha256": "c84b4f283eed0c2d162f0e506ace68190d668ef1dd780a723080578c1497c6e3",
+      "mode": 420
+    },
+    "app/domain.py": {
+      "existed": true,
+      "original_sha256": "b893febb22ce0498852444916d04c236a333e37e0dd2125067212607a38877fe",
+      "installed_sha256": "126c63c641d7f9bac7232f60554df056ec3d0c1f86c4c344c53a6b88b36ca2cf",
+      "mode": 420
+    },
+    "compose.yaml": {
+      "existed": true,
+      "original_sha256": "ae2a7f3f82023751ce888ff8576460962137cbcf95f87a00afc243a50a6c6e55",
+      "installed_sha256": "6353ae10563ab5720e1b12e6eb7edcaffe8b35681ce821ebd97687268979ba66",
+      "mode": 420
+    },
+    "app/dialogs.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "ac07ec7a8250dbb5279fa75dce10aaa85a70176a01bcf0ec4618ab0e954f69eb",
+      "mode": 420
+    },
+    "tools/check_step9.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "370c824c29d34facb6ec8483acb121a8f6542fef3235dfe03ffcd125d121e37f",
+      "mode": 420
+    },
+    "STEP9_README.md": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "f4f66d50570f00cc0168fdb7671274e6718aa31426435d20ed3a0f53cfa61b16",
+      "mode": 420
+    }
+  }
+}

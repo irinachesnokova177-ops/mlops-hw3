@@ -1,0 +1,15 @@
+{
+  "format": "nimbus-load-mix-v1",
+  "version": "read-only-six-v1",
+  "ordering": "repeat the six entries in their written order five times",
+  "warmup_entries": [0, 1, 2],
+  "measured_repetitions": 5,
+  "requests": [
+    {"name": "greeting", "user": "alice", "text": "Здравствуйте!"},
+    {"name": "documentation", "user": "alice", "text": "Сколько времени удалённые файлы хранятся в корзине NimbusDesk? Ответь по действующей документации."},
+    {"name": "account", "user": "alice", "text": "Проверьте наш фактический тариф и сколько места занято в хранилище нашей организации."},
+    {"name": "service_status", "user": "alice", "text": "Проверьте, есть ли сейчас проблема с сервисом загрузки в нашем регионе."},
+    {"name": "account_and_rule", "user": "alice", "text": "Мы не можем загрузить файл 800 МиБ. Проверьте фактический тариф нашей организации и объясните ограничение размера одного файла по действующим правилам."},
+    {"name": "ticket_status", "user": "alice", "text": "Проверьте текущее состояние моего обращения T100."}
+  ]
+}

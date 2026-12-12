@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source": "ollama_local",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "num_ctx": 16384,
+  "seed": 42,
+  "server_version": "0.40.22",
+  "configured_at": "2026-12-12T15:35:33Z",
+  "host_base_url": "http://127.0.0.1:11434",
+  "metadata": {
+    "size_bytes": 2497293803,
+    "capabilities": [
+      "completion",
+      "thinking",
+      "tools"
+    ],
+    "details": {
+      "format": "gguf",
+      "family": "qwen3",
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "model_context_length": 262144,
+    "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+    "show_metadata": {
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "details": {
+        "format": "gguf",
+        "family": "qwen3",
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "qwen3.context_length": 262144,
+        "qwen3.block_count": 36,
+        "qwen3.embedding_length": 2560,
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8
+      }
+    }
+  },
+  "hardware": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "os_version": "26.6.2",
+    "memory_bytes": 25769803776,
+    "chip": "Apple M5 Pro"
+  }
+}

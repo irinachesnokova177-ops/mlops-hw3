@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "traceID": "cd771e1a6ba2eb646c165369321dc4be",
+      "spans": [
+        {
+          "traceID": "cd771e1a6ba2eb646c165369321dc4be",
+          "spanID": "fb4ff9ad19ca840e",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797098788767810,
+          "duration": 10298,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":0,\"proposal\":{\"confirmed_at\":\"2026-12-12T18:06:24.369807+00:00\",\"content_hash\":\"abeea168f31f49432c6fe21dd50e0c7c4ae2a2055c8d867b938630b0448c601d\",\"created_at\":\"2026-12-12T18:06:24.171302+00:00\",\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"dialog_id\":\"238f2d33-dfe6-439f-9aab-39a945785ca9\",\"last_error\":null,\"origin_request_id\":\"7f51b4dd-0fe9-42f9-83f7-75da668ad3cf\",\"priority\":\"P2\",\"proposal_id\":\"1d1ce0a7-d022-40b6-bb6f-924bb261869a\",\"service_id\":\"search\",\"state\":\"created\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":true,\"ticket\":{\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"priority\":\"P2\",\"service_id\":\"search\",\"status\":\"open\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "1d1ce0a7-d022-40b6-bb6f-924bb261869a"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "cd771e1a6ba2eb646c165369321dc4be",
+          "spanID": "c255eff7aacb2188",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "cd771e1a6ba2eb646c165369321dc4be",
+              "spanID": "fb4ff9ad19ca840e"
+            }
+          ],
+          "startTime": 1797098788767882,
+          "duration": 10097,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

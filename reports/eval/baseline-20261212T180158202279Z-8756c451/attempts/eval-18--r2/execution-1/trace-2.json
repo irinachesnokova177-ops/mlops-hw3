@@ -1,0 +1,113 @@
+{
+  "data": [
+    {
+      "traceID": "6cc97813056d350aa338a5a4ba0426ef",
+      "spans": [
+        {
+          "traceID": "6cc97813056d350aa338a5a4ba0426ef",
+          "spanID": "83910b9647833746",
+          "operationName": "memory",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "6cc97813056d350aa338a5a4ba0426ef",
+              "spanID": "6fdd1bb85901ece1"
+            }
+          ],
+          "startTime": 1797099292978232,
+          "duration": 7444,
+          "tags": [
+            {
+              "key": "memory.context",
+              "type": "string",
+              "value": "{\"active_count\":0,\"changed_at\":null,\"epoch\":0,\"memories\":[],\"query_truncated\":false}"
+            },
+            {
+              "key": "memory.epoch",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=6fdd1bb85901ece1; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "6cc97813056d350aa338a5a4ba0426ef",
+          "spanID": "58a917d37bc46b35",
+          "operationName": "proposal.context",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "6cc97813056d350aa338a5a4ba0426ef",
+              "spanID": "6fdd1bb85901ece1"
+            }
+          ],
+          "startTime": 1797099292985710,
+          "duration": 3497,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.snapshot",
+              "type": "string",
+              "value": "{\"content_hash\":\"abeea168f31f49432c6fe21dd50e0c7c4ae2a2055c8d867b938630b0448c601d\",\"description\":\"Файл не обнаруживается при поиске. Проверьте, пожалуйста, настройки поиска и доступность файла в системе.\",\"dialog_id\":\"6a836ab8-d7ca-41d4-8c7d-2f9b13fa1dd5\",\"priority\":\"P2\",\"proposal_id\":\"51f06aeb-0cf1-409d-b937-c644f4f58ea3\",\"service_id\":\"search\",\"state\":\"pending\",\"subject\":\"Поиск не находит мой файл, помогите проверить\",\"ticket_id\":null,\"version\":1}"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=6fdd1bb85901ece1; skipping clock skew adjustment"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

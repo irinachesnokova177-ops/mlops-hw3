@@ -1,0 +1,6 @@
+fastapi==0.120.4
+uvicorn==0.38.0
+httpx==0.28.1
+psycopg[binary]==3.2.12
+opentelemetry-sdk==1.38.0
+opentelemetry-exporter-otlp-proto-http==1.38.0

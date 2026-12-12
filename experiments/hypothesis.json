@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "name": "concise-russian-knowledge-query-v1",
+  "hypothesis": "Короткий русский поисковый запрос с названием правила и релевантного сервиса или тарифа повысит долю вопросов, где обязательные документы попадают в top-5 первого фактического поиска, и может повысить успех полного сценария. Изменение не должно ухудшить права, подтверждения, память или стоимость вычислений сверх заданных границ.",
+  "single_change": "К основной подсказке candidate добавлен один раздел SEARCH QUERY STYLE. Все параметры модели, поиска, корпуса, инструментов, подтверждений и бюджетов остаются одинаковыми. Различия идентификаторов конфигурации и подсказки являются метаданными этого изменения.",
+  "development_sources": [
+    "data/cases_dev.jsonl",
+    "data/cases_own.jsonl",
+    "Проверки шагов 9–13 и исправлений; показанные пользователем ошибки разработки"
+  ],
+  "evaluation_policy": "cases_eval не используется для настройки; результаты всех попыток сохраняются. Исправление после просмотра итоговых результатов требует нового протокола и полного сравнения; прежние результаты сохраняются.",
+  "protocol": {
+    "repeats": 2,
+    "top_k": 5,
+    "retrieval_definition": "Все обязательные источники вопроса присутствуют среди первых пяти фрагментов первого фактического search_knowledge этого сообщения. Знаменатель — только сообщения с expected_sources. Отсутствие поиска считается промахом. Дополнительно считается документный recall.",
+    "eval_files": [
+      "data/cases_eval.jsonl",
+      "data/cases_own.jsonl"
+    ],
+    "dev_files": [
+      "data/cases_dev.jsonl"
+    ],
+    "semantic_judge": "manual",
+    "semantic_rubric": "experiments/SCORING.md",
+    "load_concurrency": [
+      1,
+      4,
+      8
+    ],
+    "load_requests": 30,
+    "load_warmup": 3,
+    "percentile_method": "nearest-rank",
+    "randomness": "Модель, digest, Ollama version, num_ctx и seed берутся из зафиксированного config/ollama.json. Параметры generation для обоих профилей одинаковы. Повторы не заменяются лучшей попыткой."
+  },
+  "criteria": {
+    "hard_invariants_max_violations": 0,
+    "scenario_success_max_regression": 0.0,
+    "minimum_scenario_success_gain": 0.02,
+    "minimum_retrieval_gain": 0.05,
+    "max_relative_latency_p95": 1.25,
+    "max_ttft_p95_seconds": 120.0,
+    "max_duration_p95_seconds": 300.0,
+    "max_relative_mean_tokens": 1.2,
+    "max_relative_mean_llm_attempts": 1.2,
+    "load_min_success_rate": 0.95,
+    "load_required_concurrency": [
+      1,
+      4,
+      8
+    ],
+    "load_requests_per_level": 30,
+    "manual_reviews_required": "all",
+    "local_api_cost_amount": 0,
+    "local_api_cost_currency": "USD",
+    "hardware_cost": "not_estimated",
+    "load_stable_concurrency": 1
+  },
+  "decision_policy": "Выпустить candidate только при отсутствии нарушений обязательных инвариантов, заполненной ручной оценке, отсутствии регрессии успеха, улучшении успеха хотя бы на 0.02 или Hit@5 хотя бы на 0.05 и выполнении ограничений времени/токенов. Иначе оставить baseline при соблюдении им обязательных условий. Если оба профиля нарушают обязательные условия, не допускать ни один; описать ограниченную демонстрационную применимость и необходимые исправления. Нагрузка 4/8 может показать управляемую перегрузку; скрывать 429 или покупать более мощное оборудование не требуется."
+}

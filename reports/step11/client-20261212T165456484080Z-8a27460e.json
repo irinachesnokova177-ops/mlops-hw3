@@ -1,0 +1,492 @@
+{
+  "format": "nimbus-cli-v1",
+  "started_at": "2026-12-12T16:54:56.484080+00:00",
+  "user": "alice",
+  "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+  "idempotency_key": "d01bf8f4ede14d309be854f1fc15645d",
+  "text": "Измени текст предложения: проблема только с файлом report.csv. Пока не отправляй.",
+  "events": [
+    {
+      "elapsed_seconds": 0.07104575000266777,
+      "event": "accepted",
+      "data": {
+        "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+        "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+        "replayed": false,
+        "request_id": "8f2429c1-65b3-43dc-b9a3-7e80b187265b",
+        "trace_id": "82cb0b64c4bef8e506af99908d5b479c"
+      }
+    },
+    {
+      "elapsed_seconds": 0.07176087499829009,
+      "event": "status",
+      "data": {
+        "stage": "memory"
+      }
+    },
+    {
+      "elapsed_seconds": 0.08476545799931046,
+      "event": "status",
+      "data": {
+        "stage": "planning",
+        "step": 1
+      }
+    },
+    {
+      "elapsed_seconds": 0.5532988330014632,
+      "event": "status",
+      "data": {
+        "stage": "answer"
+      }
+    },
+    {
+      "elapsed_seconds": 0.6799434999993537,
+      "event": "delta",
+      "data": {
+        "text": "Пр"
+      }
+    },
+    {
+      "elapsed_seconds": 0.692880916998547,
+      "event": "delta",
+      "data": {
+        "text": "об"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7048877920024097,
+      "event": "delta",
+      "data": {
+        "text": "лем"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7167942079977365,
+      "event": "delta",
+      "data": {
+        "text": "а"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7297444579962757,
+      "event": "delta",
+      "data": {
+        "text": " к"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7418822499967064,
+      "event": "delta",
+      "data": {
+        "text": "ас"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7548425420027343,
+      "event": "delta",
+      "data": {
+        "text": "ается"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7669732079957612,
+      "event": "delta",
+      "data": {
+        "text": " только"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7789221669954713,
+      "event": "delta",
+      "data": {
+        "text": " файла"
+      }
+    },
+    {
+      "elapsed_seconds": 0.7918019579956308,
+      "event": "delta",
+      "data": {
+        "text": " report"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8038257500011241,
+      "event": "delta",
+      "data": {
+        "text": ".csv"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8159779170018737,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 0.828013958001975,
+      "event": "delta",
+      "data": {
+        "text": " П"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8401421250018757,
+      "event": "delta",
+      "data": {
+        "text": "ока"
+      }
+    },
+    {
+      "elapsed_seconds": 0.853171624999959,
+      "event": "delta",
+      "data": {
+        "text": " не"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8652634999962174,
+      "event": "delta",
+      "data": {
+        "text": " отправ"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8771835000006831,
+      "event": "delta",
+      "data": {
+        "text": "ля"
+      }
+    },
+    {
+      "elapsed_seconds": 0.8898416250012815,
+      "event": "delta",
+      "data": {
+        "text": "йте"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9018206670007203,
+      "event": "delta",
+      "data": {
+        "text": " его"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9137038330009091,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 0.9421660419975524,
+      "event": "done",
+      "data": {
+        "answer_text": "Проблема касается только файла report.csv. Пока не отправляйте его.",
+        "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+        "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+        "finished_at": "2026-12-12T16:54:57.422870+00:00",
+        "metrics": {
+          "allowed_document_references": [],
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 0.9268061670009047,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 2,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.45554716600236134,
+                  "first_event_seconds": 0.1986780830011412,
+                  "provider_metrics": {
+                    "eval_duration_ns": 254370000,
+                    "load_duration_ns": 2952042,
+                    "prompt_eval_duration_ns": 75298000,
+                    "total_duration_ns": 450268125
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.1986780830011412,
+                  "ttft_seconds": 0.1986780830011412,
+                  "usage": {
+                    "cached_input_tokens": 1696,
+                    "input_tokens": 1724,
+                    "output_tokens": 21,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1745
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.4555567080024048,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.1986780830011412,
+              "input_bytes": 7665,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 254370000,
+                "load_duration_ns": 2952042,
+                "prompt_eval_duration_ns": 75298000,
+                "total_duration_ns": 450268125
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.1986780830011412,
+              "ttft_seconds": 0.1986780830011412,
+              "usage": {
+                "cached_input_tokens": 1696,
+                "input_tokens": 1724,
+                "output_tokens": 21,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1745
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.3511257080026553,
+                  "first_event_seconds": 0.10346279100122047,
+                  "provider_metrics": {
+                    "eval_duration_ns": 248233000,
+                    "load_duration_ns": 461042,
+                    "prompt_eval_duration_ns": 58163000,
+                    "total_duration_ns": 347679333
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.10346279100122047,
+                  "ttft_seconds": 0.10346279100122047,
+                  "usage": {
+                    "cached_input_tokens": 1042,
+                    "input_tokens": 1070,
+                    "output_tokens": 21,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1091
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.3511302089973469,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.10346279100122047,
+              "input_bytes": 5847,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 248233000,
+                "load_duration_ns": 461042,
+                "prompt_eval_duration_ns": 58163000,
+                "total_duration_ns": 347679333
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.10346279100122047,
+              "ttft_seconds": 0.10346279100122047,
+              "usage": {
+                "cached_input_tokens": 1042,
+                "input_tokens": 1070,
+                "output_tokens": 21,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1091
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 8,
+            "history_since": "2026-12-12T16:27:27.009764+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 2794,
+            "reported_output": 42,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 0.6729389169995557
+        },
+        "request_id": "8f2429c1-65b3-43dc-b9a3-7e80b187265b",
+        "started_at": "2026-12-12T16:54:56.532578+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "82cb0b64c4bef8e506af99908d5b479c"
+      }
+    }
+  ],
+  "request_id": "8f2429c1-65b3-43dc-b9a3-7e80b187265b",
+  "trace_id": "82cb0b64c4bef8e506af99908d5b479c",
+  "first_delta_seconds": 0.6798967079957947,
+  "terminal_event": "done",
+  "terminal_data": {
+    "answer_text": "Проблема касается только файла report.csv. Пока не отправляйте его.",
+    "config_version": "baseline-local-tickets-v1:47bb1d8700f9",
+    "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+    "finished_at": "2026-12-12T16:54:57.422870+00:00",
+    "metrics": {
+      "allowed_document_references": [],
+      "api_cost": {
+        "amount": 0,
+        "currency": "USD",
+        "source": "local_no_api_billing"
+      },
+      "citations": [],
+      "elapsed_seconds": 0.9268061670009047,
+      "hardware_cost": {
+        "amount": null,
+        "reason": "not_estimated"
+      },
+      "history_omitted": 0,
+      "llm_attempts": 2,
+      "llm_calls": [
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.45554716600236134,
+              "first_event_seconds": 0.1986780830011412,
+              "provider_metrics": {
+                "eval_duration_ns": 254370000,
+                "load_duration_ns": 2952042,
+                "prompt_eval_duration_ns": 75298000,
+                "total_duration_ns": 450268125
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.1986780830011412,
+              "ttft_seconds": 0.1986780830011412,
+              "usage": {
+                "cached_input_tokens": 1696,
+                "input_tokens": 1724,
+                "output_tokens": 21,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1745
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.4555567080024048,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.1986780830011412,
+          "input_bytes": 7665,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "planning",
+          "provider_metrics": {
+            "eval_duration_ns": 254370000,
+            "load_duration_ns": 2952042,
+            "prompt_eval_duration_ns": 75298000,
+            "total_duration_ns": 450268125
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.1986780830011412,
+          "ttft_seconds": 0.1986780830011412,
+          "usage": {
+            "cached_input_tokens": 1696,
+            "input_tokens": 1724,
+            "output_tokens": 21,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1745
+          }
+        },
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.3511257080026553,
+              "first_event_seconds": 0.10346279100122047,
+              "provider_metrics": {
+                "eval_duration_ns": 248233000,
+                "load_duration_ns": 461042,
+                "prompt_eval_duration_ns": 58163000,
+                "total_duration_ns": 347679333
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.10346279100122047,
+              "ttft_seconds": 0.10346279100122047,
+              "usage": {
+                "cached_input_tokens": 1042,
+                "input_tokens": 1070,
+                "output_tokens": 21,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1091
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.3511302089973469,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.10346279100122047,
+          "input_bytes": 5847,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "final",
+          "provider_metrics": {
+            "eval_duration_ns": 248233000,
+            "load_duration_ns": 461042,
+            "prompt_eval_duration_ns": 58163000,
+            "total_duration_ns": 347679333
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.10346279100122047,
+          "ttft_seconds": 0.10346279100122047,
+          "usage": {
+            "cached_input_tokens": 1042,
+            "input_tokens": 1070,
+            "output_tokens": 21,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1091
+          }
+        }
+      ],
+      "memory": {
+        "epoch": 8,
+        "history_since": "2026-12-12T16:27:27.009764+00:00",
+        "omitted_due_to_budget": 0,
+        "query_truncated": false,
+        "retrieved": [],
+        "selected": []
+      },
+      "retries": 0,
+      "tokens": {
+        "complete": true,
+        "reported_input": 2794,
+        "reported_output": 42,
+        "source": "ollama_reported"
+      },
+      "tool_calls": [],
+      "ttft_seconds": 0.6729389169995557
+    },
+    "request_id": "8f2429c1-65b3-43dc-b9a3-7e80b187265b",
+    "started_at": "2026-12-12T16:54:56.532578+00:00",
+    "state": "completed",
+    "terminal_reason": null,
+    "trace_id": "82cb0b64c4bef8e506af99908d5b479c"
+  },
+  "elapsed_seconds": 0.9422765420022188
+}

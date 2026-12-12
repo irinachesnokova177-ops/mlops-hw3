@@ -1,0 +1,22 @@
+{
+  "config_version": "baseline-local-tickets-v2",
+  "prompt_version": "support-tickets-v2",
+  "tool_schema_version": "support-tools-v3",
+  "max_planning_calls": 4,
+  "max_provider_attempts": 8,
+  "max_attempts_per_call": 2,
+  "max_tool_calls": 8,
+  "max_repeated_tool_calls": 2,
+  "request_deadline_seconds": 300,
+  "max_parallel_requests": 4,
+  "max_input_bytes": 13500,
+  "max_history_messages": 16,
+  "max_history_chars": 6000,
+  "max_output_tokens_per_call": 768,
+  "max_answer_chars": 4000,
+  "temperature": 0.2,
+  "pricing": null,
+  "max_tool_result_bytes": 4500,
+  "memory_top_k": 3,
+  "max_memory_context_bytes": 1600
+}

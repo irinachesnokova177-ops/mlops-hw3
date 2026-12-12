@@ -1,0 +1,72 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_DB: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Use the evaluation runner}
+    volumes:
+      - evaldbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports:
+      - "127.0.0.1:17686:16686"
+  domain:
+    image: ${NIMBUS_EVAL_IMAGE:?Use the evaluation runner}
+    pull_policy: never
+    command: python -m uvicorn app.domain:api --host 0.0.0.0 --port 9001 --no-access-log
+    environment:
+      NIMBUS_EVAL_MODE: "1"
+      NIMBUS_DB_NAME: ${NIMBUS_DB_NAME:?Use the evaluation runner}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      TICKET_API_KEY: ${TICKET_API_KEY}
+      TOKEN_ALICE: ${TOKEN_ALICE}
+      TOKEN_ANTON: ${TOKEN_ANTON}
+      TOKEN_BORIS: ${TOKEN_BORIS}
+      TOKEN_OLGA: ${TOKEN_OLGA}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9001/health', timeout=3)"]
+      interval: 2s
+      timeout: 4s
+      retries: 30
+  app:
+    image: ${NIMBUS_EVAL_IMAGE:?Use the evaluation runner}
+    pull_policy: never
+    command: python -m uvicorn app.main:api --host 0.0.0.0 --port 9000 --no-access-log
+    environment:
+      NIMBUS_EVAL_MODE: "1"
+      NIMBUS_DB_NAME: ${NIMBUS_DB_NAME:?Use the evaluation runner}
+      NIMBUS_AGENT_CONFIG: ${NIMBUS_AGENT_CONFIG:-baseline}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      TICKET_API_KEY: ${TICKET_API_KEY}
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      - modeldata:/srv/models:ro
+      - ./config:/srv/local-config:ro
+    ports:
+      - "127.0.0.1:9100:9000"
+    depends_on:
+      domain:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/health', timeout=3)"]
+      interval: 2s
+      timeout: 4s
+      retries: 30
+volumes:
+  evaldbdata:
+  modeldata:
+    external: true
+    name: ${NIMBUS_MODEL_VOLUME:?Use the evaluation runner}

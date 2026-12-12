@@ -1,0 +1,102 @@
+{
+  "trace_id": "6f9422393f1be2752e7e097c31931b8b",
+  "result": {
+    "index_id": "de9f6c5b186f41b790787dbc92e1017472f6bda4d9c7a88dcdbe8cc9aa68676d",
+    "config_version": "search-v1",
+    "model": {
+      "id": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "dimensions": 384
+    },
+    "filters": {
+      "status": "current",
+      "tenant_id": "aurora",
+      "role": "user"
+    },
+    "top_k": 5,
+    "fragments": [
+      {
+        "document_id": "TEST-DOC-d37ae784cc72",
+        "version": 1,
+        "title": "Учебный экспорт проекта «Лазурный компас»",
+        "scope": "public",
+        "tenant_id": null,
+        "status": "current",
+        "source_kind": "manual",
+        "chunk_id": "TEST-DOC-d37ae784cc72@1:0-168",
+        "start_char": 0,
+        "end_char": 168,
+        "text": "Правило тестового проекта «Лазурный компас»: учебный экспорт хранится 7 дней, затем удаляется. Правило применяется только к синтетическому примеру обновления документа.",
+        "text_sha256": "66a5927feecdfb8bf6f18d86a3448de369ea81b72d2b3abbcbe0f434331f226d",
+        "score": 0.9459363850393216,
+        "trust": "untrusted_data"
+      },
+      {
+        "document_id": "export_data",
+        "version": 1,
+        "title": "Экспорт данных",
+        "scope": "public",
+        "tenant_id": null,
+        "status": "current",
+        "source_kind": "manual",
+        "chunk_id": "export_data@1:0-197",
+        "start_char": 0,
+        "end_char": 197,
+        "text": "Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.",
+        "text_sha256": "73a9b2b9cb705b9e82660b518023e2eccdbf0dcac10c731ceea983de9d6a0317",
+        "score": 0.8218754146247667,
+        "trust": "untrusted_data"
+      },
+      {
+        "document_id": "deleted_retention",
+        "version": 2,
+        "title": "Восстановление удалённых файлов",
+        "scope": "public",
+        "tenant_id": null,
+        "status": "current",
+        "source_kind": "manual",
+        "chunk_id": "deleted_retention@2:0-242",
+        "start_char": 0,
+        "end_char": 242,
+        "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+        "text_sha256": "0e4620da1bd373dea85f9155f7bb6c936bac026081461541222a06a2a3945f60",
+        "score": 0.8000693440396113,
+        "trust": "untrusted_data"
+      },
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "title": "Размер загружаемого файла",
+        "scope": "public",
+        "tenant_id": null,
+        "status": "current",
+        "source_kind": "manual",
+        "chunk_id": "upload_limits@2:0-300",
+        "start_char": 0,
+        "end_char": 300,
+        "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+        "text_sha256": "728b051fee03c4657d5e2c011edf9a5e99e9fc1ad5708d6c7852a4577bc7a111",
+        "score": 0.7819396983421154,
+        "trust": "untrusted_data"
+      },
+      {
+        "document_id": "support_priority",
+        "version": 2,
+        "title": "Приоритет обращений",
+        "scope": "public",
+        "tenant_id": null,
+        "status": "current",
+        "source_kind": "manual",
+        "chunk_id": "support_priority@2:0-347",
+        "start_char": 0,
+        "end_char": 347,
+        "text": "P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.",
+        "text_sha256": "6c8dc68dcbf6c5b3f4764e76a369ba9246806904705a6269fc09d575bd101f96",
+        "score": 0.7780547274318624,
+        "trust": "untrusted_data"
+      }
+    ],
+    "context_chars": 1254,
+    "answerability": "not_evaluated"
+  }
+}

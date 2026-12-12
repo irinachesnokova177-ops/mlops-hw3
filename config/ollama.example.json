@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "source": "ollama_local",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "REPLACED_BY_CONFIGURE_WITH_ACTUAL_FULL_SHA256",
+  "num_ctx": 16384,
+  "seed": 42,
+  "server_version": "REPLACED_BY_CONFIGURE_WITH_ACTUAL_SERVER_VERSION",
+  "configured_at": null,
+  "host_base_url": "http://127.0.0.1:11434",
+  "metadata": {
+    "size_bytes": null,
+    "capabilities": ["completion", "tools"],
+    "details": {},
+    "model_context_length": null,
+    "show_sha256": null,
+    "show_metadata": {}
+  },
+  "hardware": {
+    "system": null,
+    "machine": null,
+    "os_version": null,
+    "memory_bytes": null,
+    "chip": null
+  }
+}

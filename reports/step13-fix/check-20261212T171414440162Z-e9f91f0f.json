@@ -1,0 +1,70 @@
+{
+  "format": "nimbus-step13-dialog-fix-check-v1",
+  "run_id": "20261212T171414440162Z-e9f91f0f",
+  "user": "alice",
+  "checks": [
+    {
+      "name": "API и БД показывают одно последнее предложение",
+      "ok": true
+    },
+    {
+      "name": "Учтённые внешние обращения существуют",
+      "ok": true
+    }
+  ],
+  "attempts": [],
+  "observations": [
+    {
+      "label": "latest:13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+      "result": {
+        "proposal_id": "ba10f49b-fdfb-4858-8bc5-47af5fdf0e23",
+        "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+        "version": 2,
+        "content_hash": "c67a08b608d7d2e1e646c0e26cc457c487891d014a9cc0d37af5f0269f67400f",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Проблема только с файлом report.csv. Другие файлы загружаются нормально.",
+        "description": "Проблема только с файлом report.csv. Другие файлы загружаются нормально.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T16:54:47.448070+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      }
+    }
+  ],
+  "database_evidence": [
+    {
+      "label": "inspect:13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+      "sql": "SELECT json_build_object(\n      'dialog_id', '13f4a99e-ba47-4a82-8f02-f1536aff38ed',\n      'proposal_count', (SELECT count(*) FROM agent_ticket_proposals WHERE dialog_id='13f4a99e-ba47-4a82-8f02-f1536aff38ed'::uuid),\n      'proposals', COALESCE((SELECT json_agg(row_to_json(p)) FROM (\n        SELECT proposal_id, version, state, ticket_id, content_hash, confirmed_at\n        FROM agent_ticket_proposals WHERE dialog_id='13f4a99e-ba47-4a82-8f02-f1536aff38ed'::uuid\n        ORDER BY version DESC LIMIT 100\n      ) AS p), '[]'::json),\n      'external_operations', COALESCE((SELECT json_agg(row_to_json(o)) FROM (\n        SELECT o.proposal_id, o.proposal_version, o.ticket_id,\n          EXISTS(SELECT 1 FROM domain_state d WHERE d.kind='tickets' AND d.id=o.ticket_id)\n          AS ticket_present\n        FROM domain_ticket_operations o JOIN agent_ticket_proposals p\n          ON p.proposal_id=o.proposal_id AND p.tenant_id=o.tenant_id AND p.user_id=o.user_id\n        WHERE p.dialog_id='13f4a99e-ba47-4a82-8f02-f1536aff38ed'::uuid ORDER BY o.created_at DESC LIMIT 100\n      ) AS o), '[]'::json)\n    );",
+      "result": {
+        "dialog_id": "13f4a99e-ba47-4a82-8f02-f1536aff38ed",
+        "proposal_count": 2,
+        "proposals": [
+          {
+            "proposal_id": "ba10f49b-fdfb-4858-8bc5-47af5fdf0e23",
+            "version": 2,
+            "state": "pending",
+            "ticket_id": null,
+            "content_hash": "c67a08b608d7d2e1e646c0e26cc457c487891d014a9cc0d37af5f0269f67400f",
+            "confirmed_at": null
+          },
+          {
+            "proposal_id": "dac004ab-db4a-48e3-a02f-00066d639648",
+            "version": 1,
+            "state": "superseded",
+            "ticket_id": null,
+            "content_hash": "f448bf2948c79c5d93b67d253ac1cbceb9ecdd1589a4e9125131a15ab23e9ad9",
+            "confirmed_at": null
+          }
+        ],
+        "external_operations": []
+      }
+    }
+  ],
+  "trace_exports": [],
+  "scope": "read-only API and PostgreSQL inspection; no LLM calls",
+  "passed": 2,
+  "total": 2
+}

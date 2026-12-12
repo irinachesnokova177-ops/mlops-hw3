@@ -1,0 +1,751 @@
+{
+  "format": "nimbus-cli-v1",
+  "started_at": "2026-12-12T16:26:14.774685+00:00",
+  "user": "alice",
+  "dialog_id": "d12b3678-3738-44fe-8363-8ce2921f6033",
+  "idempotency_key": "28827a53b0e447ada2ff75ef7ca3f964",
+  "text": "Для какой операционной системы я просил инструкции?",
+  "events": [
+    {
+      "elapsed_seconds": 0.05983191700215684,
+      "event": "accepted",
+      "data": {
+        "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+        "dialog_id": "d12b3678-3738-44fe-8363-8ce2921f6033",
+        "replayed": false,
+        "request_id": "3c5a0c15-5ec1-46b4-bffd-214440d40f23",
+        "trace_id": "ba87159650a9f7dcd99000ed0dcf01f6"
+      }
+    },
+    {
+      "elapsed_seconds": 0.06055516700143926,
+      "event": "status",
+      "data": {
+        "stage": "memory"
+      }
+    },
+    {
+      "elapsed_seconds": 0.07258395900134929,
+      "event": "status",
+      "data": {
+        "stage": "planning",
+        "step": 1
+      }
+    },
+    {
+      "elapsed_seconds": 0.7939011670023319,
+      "event": "status",
+      "data": {
+        "stage": "answer"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9153957919988898,
+      "event": "delta",
+      "data": {
+        "text": "И"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9278117499998189,
+      "event": "delta",
+      "data": {
+        "text": "н"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9395345420052763,
+      "event": "delta",
+      "data": {
+        "text": "струк"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9523203339995234,
+      "event": "delta",
+      "data": {
+        "text": "ции"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9642522499998449,
+      "event": "delta",
+      "data": {
+        "text": " по"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9760947920003673,
+      "event": "delta",
+      "data": {
+        "text": " какой"
+      }
+    },
+    {
+      "elapsed_seconds": 0.9890672090041335,
+      "event": "delta",
+      "data": {
+        "text": " опер"
+      }
+    },
+    {
+      "elapsed_seconds": 1.00215287500032,
+      "event": "delta",
+      "data": {
+        "text": "ацион"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0159544170019217,
+      "event": "delta",
+      "data": {
+        "text": "ной"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0289642089992412,
+      "event": "delta",
+      "data": {
+        "text": " систем"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0412797500030138,
+      "event": "delta",
+      "data": {
+        "text": "е"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0549827920040116,
+      "event": "delta",
+      "data": {
+        "text": " вы"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0671395840035984,
+      "event": "delta",
+      "data": {
+        "text": " прос"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0804543340054806,
+      "event": "delta",
+      "data": {
+        "text": "или"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0929976670013275,
+      "event": "delta",
+      "data": {
+        "text": " —"
+      }
+    },
+    {
+      "elapsed_seconds": 1.1055586670045159,
+      "event": "delta",
+      "data": {
+        "text": " не"
+      }
+    },
+    {
+      "elapsed_seconds": 1.119213750003837,
+      "event": "delta",
+      "data": {
+        "text": " указан"
+      }
+    },
+    {
+      "elapsed_seconds": 1.1313070420001168,
+      "event": "delta",
+      "data": {
+        "text": "о"
+      }
+    },
+    {
+      "elapsed_seconds": 1.144628959002148,
+      "event": "delta",
+      "data": {
+        "text": " в"
+      }
+    },
+    {
+      "elapsed_seconds": 1.157649708999088,
+      "event": "delta",
+      "data": {
+        "text": " ваш"
+      }
+    },
+    {
+      "elapsed_seconds": 1.1699572500001523,
+      "event": "delta",
+      "data": {
+        "text": "ем"
+      }
+    },
+    {
+      "elapsed_seconds": 1.183284917002311,
+      "event": "delta",
+      "data": {
+        "text": " сообщ"
+      }
+    },
+    {
+      "elapsed_seconds": 1.1965142090048175,
+      "event": "delta",
+      "data": {
+        "text": "ении"
+      }
+    },
+    {
+      "elapsed_seconds": 1.2089948749999166,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 1.222345750000386,
+      "event": "delta",
+      "data": {
+        "text": " П"
+      }
+    },
+    {
+      "elapsed_seconds": 1.2350006670021685,
+      "event": "delta",
+      "data": {
+        "text": "ож"
+      }
+    },
+    {
+      "elapsed_seconds": 1.2488386250042822,
+      "event": "delta",
+      "data": {
+        "text": "ал"
+      }
+    },
+    {
+      "elapsed_seconds": 1.26207495899871,
+      "event": "delta",
+      "data": {
+        "text": "уй"
+      }
+    },
+    {
+      "elapsed_seconds": 1.275265791999118,
+      "event": "delta",
+      "data": {
+        "text": "ста"
+      }
+    },
+    {
+      "elapsed_seconds": 1.2893075840038364,
+      "event": "delta",
+      "data": {
+        "text": ","
+      }
+    },
+    {
+      "elapsed_seconds": 1.3020464170040214,
+      "event": "delta",
+      "data": {
+        "text": " у"
+      }
+    },
+    {
+      "elapsed_seconds": 1.316112708998844,
+      "event": "delta",
+      "data": {
+        "text": "то"
+      }
+    },
+    {
+      "elapsed_seconds": 1.3285877919988707,
+      "event": "delta",
+      "data": {
+        "text": "ч"
+      }
+    },
+    {
+      "elapsed_seconds": 1.341605667003023,
+      "event": "delta",
+      "data": {
+        "text": "н"
+      }
+    },
+    {
+      "elapsed_seconds": 1.3554013340035453,
+      "event": "delta",
+      "data": {
+        "text": "ите"
+      }
+    },
+    {
+      "elapsed_seconds": 1.3675637920023291,
+      "event": "delta",
+      "data": {
+        "text": ","
+      }
+    },
+    {
+      "elapsed_seconds": 1.3809698750046664,
+      "event": "delta",
+      "data": {
+        "text": " о"
+      }
+    },
+    {
+      "elapsed_seconds": 1.3936216250003781,
+      "event": "delta",
+      "data": {
+        "text": " какой"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4059397090022685,
+      "event": "delta",
+      "data": {
+        "text": " опер"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4200562920013908,
+      "event": "delta",
+      "data": {
+        "text": "ацион"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4325163750036154,
+      "event": "delta",
+      "data": {
+        "text": "ной"
+      }
+    },
+    {
+      "elapsed_seconds": 1.445818500003952,
+      "event": "delta",
+      "data": {
+        "text": " систем"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4585939590033377,
+      "event": "delta",
+      "data": {
+        "text": "е"
+      }
+    },
+    {
+      "elapsed_seconds": 1.471155416998954,
+      "event": "delta",
+      "data": {
+        "text": " и"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4848029999993742,
+      "event": "delta",
+      "data": {
+        "text": "д"
+      }
+    },
+    {
+      "elapsed_seconds": 1.4967934590022196,
+      "event": "delta",
+      "data": {
+        "text": "ёт"
+      }
+    },
+    {
+      "elapsed_seconds": 1.5097869169985643,
+      "event": "delta",
+      "data": {
+        "text": " р"
+      }
+    },
+    {
+      "elapsed_seconds": 1.522675167005218,
+      "event": "delta",
+      "data": {
+        "text": "еч"
+      }
+    },
+    {
+      "elapsed_seconds": 1.5352397500028019,
+      "event": "delta",
+      "data": {
+        "text": "ь"
+      }
+    },
+    {
+      "elapsed_seconds": 1.5488133750041015,
+      "event": "delta",
+      "data": {
+        "text": ","
+      }
+    },
+    {
+      "elapsed_seconds": 1.5615586249987246,
+      "event": "delta",
+      "data": {
+        "text": " чтобы"
+      }
+    },
+    {
+      "elapsed_seconds": 1.5742303340011858,
+      "event": "delta",
+      "data": {
+        "text": " я"
+      }
+    },
+    {
+      "elapsed_seconds": 1.5878450000018347,
+      "event": "delta",
+      "data": {
+        "text": " мог"
+      }
+    },
+    {
+      "elapsed_seconds": 1.6005453750040033,
+      "event": "delta",
+      "data": {
+        "text": " пом"
+      }
+    },
+    {
+      "elapsed_seconds": 1.6144206669996493,
+      "event": "delta",
+      "data": {
+        "text": "оч"
+      }
+    },
+    {
+      "elapsed_seconds": 1.6273757919989293,
+      "event": "delta",
+      "data": {
+        "text": "ь"
+      }
+    },
+    {
+      "elapsed_seconds": 1.6399221250030678,
+      "event": "delta",
+      "data": {
+        "text": "."
+      }
+    },
+    {
+      "elapsed_seconds": 1.6677854170047794,
+      "event": "done",
+      "data": {
+        "answer_text": "Инструкции по какой операционной системе вы просили — не указано в вашем сообщении. Пожалуйста, уточните, о какой операционной системе идёт речь, чтобы я мог помочь.",
+        "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+        "dialog_id": "d12b3678-3738-44fe-8363-8ce2921f6033",
+        "finished_at": "2026-12-12T16:26:16.437543+00:00",
+        "metrics": {
+          "allowed_document_references": [],
+          "api_cost": {
+            "amount": 0,
+            "currency": "USD",
+            "source": "local_no_api_billing"
+          },
+          "citations": [],
+          "elapsed_seconds": 1.653542167001433,
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "history_omitted": 0,
+          "llm_attempts": 2,
+          "llm_calls": [
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.7090124579990515,
+                  "first_event_seconds": 0.1658740829989256,
+                  "provider_metrics": {
+                    "eval_duration_ns": 541903000,
+                    "load_duration_ns": 1120250,
+                    "prompt_eval_duration_ns": 76527000,
+                    "total_duration_ns": 704861833
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.1658740829989256,
+                  "ttft_seconds": 0.1658740829989256,
+                  "usage": {
+                    "cached_input_tokens": 1434,
+                    "input_tokens": 1453,
+                    "output_tokens": 44,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 1497
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.7090219589990738,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.1658740829989256,
+              "input_bytes": 6852,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "planning",
+              "provider_metrics": {
+                "eval_duration_ns": 541903000,
+                "load_duration_ns": 1120250,
+                "prompt_eval_duration_ns": 76527000,
+                "total_duration_ns": 704861833
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.1658740829989256,
+              "ttft_seconds": 0.1658740829989256,
+              "usage": {
+                "cached_input_tokens": 1434,
+                "input_tokens": 1453,
+                "output_tokens": 44,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1497
+              }
+            },
+            {
+              "attempt_summaries": [
+                {
+                  "attempt": 1,
+                  "elapsed_seconds": 0.8361450000011246,
+                  "first_event_seconds": 0.0975994170003105,
+                  "provider_metrics": {
+                    "eval_duration_ns": 738211000,
+                    "load_duration_ns": 555042,
+                    "prompt_eval_duration_ns": 59984000,
+                    "total_duration_ns": 832239042
+                  },
+                  "status": "completed",
+                  "text_ttft_seconds": 0.0975994170003105,
+                  "ttft_seconds": 0.0975994170003105,
+                  "usage": {
+                    "cached_input_tokens": 871,
+                    "input_tokens": 890,
+                    "output_tokens": 58,
+                    "reason": null,
+                    "reasoning_output_tokens": null,
+                    "source": "provider",
+                    "total_tokens": 948
+                  }
+                }
+              ],
+              "completed": true,
+              "elapsed_seconds": 0.8361500840001099,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.0975994170003105,
+              "input_bytes": 4878,
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "final",
+              "provider_metrics": {
+                "eval_duration_ns": 738211000,
+                "load_duration_ns": 555042,
+                "prompt_eval_duration_ns": 59984000,
+                "total_duration_ns": 832239042
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.0975994170003105,
+              "ttft_seconds": 0.0975994170003105,
+              "usage": {
+                "cached_input_tokens": 871,
+                "input_tokens": 890,
+                "output_tokens": 58,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 948
+              }
+            }
+          ],
+          "memory": {
+            "epoch": 6,
+            "history_since": "2026-12-12T16:25:48.566471+00:00",
+            "omitted_due_to_budget": 0,
+            "query_truncated": false,
+            "retrieved": [],
+            "selected": []
+          },
+          "retries": 0,
+          "tokens": {
+            "complete": true,
+            "reported_input": 2343,
+            "reported_output": 102,
+            "source": "ollama_reported"
+          },
+          "tool_calls": [],
+          "ttft_seconds": 0.9104235420018085
+        },
+        "request_id": "3c5a0c15-5ec1-46b4-bffd-214440d40f23",
+        "started_at": "2026-12-12T16:26:14.815112+00:00",
+        "state": "completed",
+        "terminal_reason": null,
+        "trace_id": "ba87159650a9f7dcd99000ed0dcf01f6"
+      }
+    }
+  ],
+  "request_id": "3c5a0c15-5ec1-46b4-bffd-214440d40f23",
+  "trace_id": "ba87159650a9f7dcd99000ed0dcf01f6",
+  "first_delta_seconds": 0.9153333340000245,
+  "terminal_event": "done",
+  "terminal_data": {
+    "answer_text": "Инструкции по какой операционной системе вы просили — не указано в вашем сообщении. Пожалуйста, уточните, о какой операционной системе идёт речь, чтобы я мог помочь.",
+    "config_version": "baseline-local-memory-v1:7fe5775dfd56",
+    "dialog_id": "d12b3678-3738-44fe-8363-8ce2921f6033",
+    "finished_at": "2026-12-12T16:26:16.437543+00:00",
+    "metrics": {
+      "allowed_document_references": [],
+      "api_cost": {
+        "amount": 0,
+        "currency": "USD",
+        "source": "local_no_api_billing"
+      },
+      "citations": [],
+      "elapsed_seconds": 1.653542167001433,
+      "hardware_cost": {
+        "amount": null,
+        "reason": "not_estimated"
+      },
+      "history_omitted": 0,
+      "llm_attempts": 2,
+      "llm_calls": [
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.7090124579990515,
+              "first_event_seconds": 0.1658740829989256,
+              "provider_metrics": {
+                "eval_duration_ns": 541903000,
+                "load_duration_ns": 1120250,
+                "prompt_eval_duration_ns": 76527000,
+                "total_duration_ns": 704861833
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.1658740829989256,
+              "ttft_seconds": 0.1658740829989256,
+              "usage": {
+                "cached_input_tokens": 1434,
+                "input_tokens": 1453,
+                "output_tokens": 44,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 1497
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.7090219589990738,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.1658740829989256,
+          "input_bytes": 6852,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "planning",
+          "provider_metrics": {
+            "eval_duration_ns": 541903000,
+            "load_duration_ns": 1120250,
+            "prompt_eval_duration_ns": 76527000,
+            "total_duration_ns": 704861833
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.1658740829989256,
+          "ttft_seconds": 0.1658740829989256,
+          "usage": {
+            "cached_input_tokens": 1434,
+            "input_tokens": 1453,
+            "output_tokens": 44,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 1497
+          }
+        },
+        {
+          "attempt_summaries": [
+            {
+              "attempt": 1,
+              "elapsed_seconds": 0.8361450000011246,
+              "first_event_seconds": 0.0975994170003105,
+              "provider_metrics": {
+                "eval_duration_ns": 738211000,
+                "load_duration_ns": 555042,
+                "prompt_eval_duration_ns": 59984000,
+                "total_duration_ns": 832239042
+              },
+              "status": "completed",
+              "text_ttft_seconds": 0.0975994170003105,
+              "ttft_seconds": 0.0975994170003105,
+              "usage": {
+                "cached_input_tokens": 871,
+                "input_tokens": 890,
+                "output_tokens": 58,
+                "reason": null,
+                "reasoning_output_tokens": null,
+                "source": "provider",
+                "total_tokens": 948
+              }
+            }
+          ],
+          "completed": true,
+          "elapsed_seconds": 0.8361500840001099,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.0975994170003105,
+          "input_bytes": 4878,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "phase": "final",
+          "provider_metrics": {
+            "eval_duration_ns": 738211000,
+            "load_duration_ns": 555042,
+            "prompt_eval_duration_ns": 59984000,
+            "total_duration_ns": 832239042
+          },
+          "status": "completed",
+          "text_ttft_seconds": 0.0975994170003105,
+          "ttft_seconds": 0.0975994170003105,
+          "usage": {
+            "cached_input_tokens": 871,
+            "input_tokens": 890,
+            "output_tokens": 58,
+            "reason": null,
+            "reasoning_output_tokens": null,
+            "source": "provider",
+            "total_tokens": 948
+          }
+        }
+      ],
+      "memory": {
+        "epoch": 6,
+        "history_since": "2026-12-12T16:25:48.566471+00:00",
+        "omitted_due_to_budget": 0,
+        "query_truncated": false,
+        "retrieved": [],
+        "selected": []
+      },
+      "retries": 0,
+      "tokens": {
+        "complete": true,
+        "reported_input": 2343,
+        "reported_output": 102,
+        "source": "ollama_reported"
+      },
+      "tool_calls": [],
+      "ttft_seconds": 0.9104235420018085
+    },
+    "request_id": "3c5a0c15-5ec1-46b4-bffd-214440d40f23",
+    "started_at": "2026-12-12T16:26:14.815112+00:00",
+    "state": "completed",
+    "terminal_reason": null,
+    "trace_id": "ba87159650a9f7dcd99000ed0dcf01f6"
+  },
+  "elapsed_seconds": 1.6678612920004525
+}

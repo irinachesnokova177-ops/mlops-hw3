@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "baseline": {
+      "config_version": "baseline-evaluation-v1",
+      "prompt_version": "support-tickets-v2",
+      "prompt_suffix": ""
+    },
+    "candidate": {
+      "config_version": "candidate-query-v1",
+      "prompt_version": "support-query-v1",
+      "prompt_suffix": "\nSEARCH QUERY STYLE\nUse concise Russian search_knowledge queries: name the rule and relevant service or plan; omit conversation filler and unsupported numbers. A user's asserted current plan remains unverified until get_account confirms it. This rule does not authorize extra tools.\n"
+    }
+  }
+}

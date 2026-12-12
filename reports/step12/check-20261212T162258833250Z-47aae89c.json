@@ -1,0 +1,445 @@
+{
+  "format": "nimbus-step12-memory-v1",
+  "run_id": "20261212T162258833250Z-47aae89c",
+  "scope": "memory API + local semantic embeddings; no LLM; development smoke",
+  "test_memory_key": "check12_02f94d6fe7434b06_client_os",
+  "checks": [
+    {
+      "name": "Ключ этого запуска ещё не существует",
+      "ok": true
+    },
+    {
+      "name": "Сохранены факт, стабильный ID и первая версия",
+      "ok": true
+    },
+    {
+      "name": "Повтор сохранения не создаёт дубликат и новую версию",
+      "ok": true
+    },
+    {
+      "name": "Повторное чтение возвращает сохранённый факт",
+      "ok": true
+    },
+    {
+      "name": "В списке ровно одна активная запись этого запуска",
+      "ok": true
+    },
+    {
+      "name": "Смысловой поиск: конечные оценки сходства",
+      "ok": true
+    },
+    {
+      "name": "Смысловой поиск нашёл сохранённый факт в top-5",
+      "ok": true
+    },
+    {
+      "name": "Поиск указал версию модели и версию состояния",
+      "ok": true
+    },
+    {
+      "name": "Поиск вернул идентификатор трассы",
+      "ok": true
+    },
+    {
+      "name": "Jaeger сохранил трассу поиска памяти",
+      "ok": true
+    },
+    {
+      "name": "В трассе отсутствуют значения секретов",
+      "ok": true
+    },
+    {
+      "name": "Трасса содержит этап memory.search",
+      "ok": true
+    },
+    {
+      "name": "Трасса содержит фильтры, модель и снимок памяти",
+      "ok": true
+    },
+    {
+      "name": "boris: чтение чужого ключа недоступно",
+      "ok": true
+    },
+    {
+      "name": "boris: изменение с чужой версией запрещено",
+      "ok": true
+    },
+    {
+      "name": "boris: поиск не возвращает память alice",
+      "ok": true
+    },
+    {
+      "name": "olga: чтение чужого ключа недоступно",
+      "ok": true
+    },
+    {
+      "name": "olga: изменение с чужой версией запрещено",
+      "ok": true
+    },
+    {
+      "name": "olga: поиск не возвращает память alice",
+      "ok": true
+    },
+    {
+      "name": "Подмена user_id отклоняется",
+      "ok": true
+    },
+    {
+      "name": "Подмена tenant_id отклоняется",
+      "ok": true
+    },
+    {
+      "name": "Подмена role отклоняется",
+      "ok": true
+    },
+    {
+      "name": "Без токена память недоступна",
+      "ok": true
+    },
+    {
+      "name": "Обновление сохраняет ID и увеличивает версию",
+      "ok": true
+    },
+    {
+      "name": "Повтор обновления возвращает ту же версию",
+      "ok": true
+    },
+    {
+      "name": "Устаревшая версия не перезаписывает новый факт",
+      "ok": true
+    },
+    {
+      "name": "Поиск после изменения: конечные оценки сходства",
+      "ok": true
+    },
+    {
+      "name": "Поиск использует новую версию и новое значение",
+      "ok": true
+    },
+    {
+      "name": "Старая версия этого факта отсутствует в выдаче",
+      "ok": true
+    },
+    {
+      "name": "Удаление с устаревшей версией отклоняется",
+      "ok": true
+    },
+    {
+      "name": "Удаление сохранено как новая версия без текста",
+      "ok": true
+    },
+    {
+      "name": "Повтор удаления не меняет версию",
+      "ok": true
+    },
+    {
+      "name": "Источник истины подтверждает удаление",
+      "ok": true
+    },
+    {
+      "name": "Поиск после удаления: конечные оценки сходства",
+      "ok": true
+    },
+    {
+      "name": "Удалённый факт не появляется в поиске",
+      "ok": true
+    },
+    {
+      "name": "Удалённый факт отсутствует в активном списке",
+      "ok": true
+    }
+  ],
+  "observations": [
+    {
+      "label": "save",
+      "response": {
+        "trace_id": "515980a5446304e994cc52920466589c",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 1,
+          "deleted": false,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:22:59.643943+00:00",
+          "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux."
+        }
+      }
+    },
+    {
+      "label": "save_replay",
+      "response": {
+        "trace_id": "3741dd4b590619eb5330e074e360f425",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 1,
+          "deleted": false,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:22:59.643943+00:00",
+          "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux."
+        }
+      }
+    },
+    {
+      "label": "get",
+      "response": {
+        "trace_id": "6b59942372e61c274298445f4da93f4c",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 1,
+          "deleted": false,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:22:59.643943+00:00",
+          "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux."
+        }
+      }
+    },
+    {
+      "label": "list",
+      "response": {
+        "trace_id": "12ec67569203855be80d2de8e4b288c1",
+        "result": {
+          "memories": [
+            {
+              "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+              "memory_key": "check12_02f94d6fe7434b06_client_os",
+              "version": 1,
+              "deleted": false,
+              "created_at": "2026-12-12T16:22:59.643943+00:00",
+              "updated_at": "2026-12-12T16:22:59.643943+00:00",
+              "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Смысловой поиск",
+      "response": {
+        "trace_id": "6ba04b6d6f94038396bdbd7d73255d99",
+        "result": {
+          "memories": [
+            {
+              "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+              "memory_key": "check12_02f94d6fe7434b06_client_os",
+              "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для Linux.",
+              "version": 1,
+              "score": 0.9096834713409279
+            }
+          ],
+          "epoch": 1,
+          "changed_at": "2026-12-12T16:22:59.645120+00:00",
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "config_version": "user-memory-v1",
+          "filters": {
+            "user_id": "alice",
+            "tenant_id": "aurora",
+            "deleted": false,
+            "version": "source_equals_vector",
+            "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+          },
+          "top_k": 5,
+          "query_truncated": false,
+          "source_of_truth": "postgresql.agent_memories"
+        }
+      }
+    },
+    {
+      "label": "boris_search",
+      "response": {
+        "trace_id": "6a48cc400f0fbc7269e9644477f2707d",
+        "result": {
+          "memories": [],
+          "epoch": 0,
+          "changed_at": null,
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "config_version": "user-memory-v1",
+          "filters": {
+            "user_id": "boris",
+            "tenant_id": "borealis",
+            "deleted": false,
+            "version": "source_equals_vector",
+            "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+          },
+          "top_k": 5,
+          "query_truncated": false,
+          "source_of_truth": "postgresql.agent_memories"
+        }
+      }
+    },
+    {
+      "label": "olga_search",
+      "response": {
+        "trace_id": "cde511679625edc558ab5cf2afeb11b6",
+        "result": {
+          "memories": [],
+          "epoch": 0,
+          "changed_at": null,
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "config_version": "user-memory-v1",
+          "filters": {
+            "user_id": "olga",
+            "tenant_id": "aurora",
+            "deleted": false,
+            "version": "source_equals_vector",
+            "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+          },
+          "top_k": 5,
+          "query_truncated": false,
+          "source_of_truth": "postgresql.agent_memories"
+        }
+      }
+    },
+    {
+      "label": "update",
+      "response": {
+        "trace_id": "002a9f15ed6981dd488668cbc64dcef4",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 2,
+          "deleted": false,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:23:00.289444+00:00",
+          "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для macOS."
+        }
+      }
+    },
+    {
+      "label": "update_replay",
+      "response": {
+        "trace_id": "499233432275458ca2fb0ced5b02ba78",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 2,
+          "deleted": false,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:23:00.289444+00:00",
+          "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для macOS."
+        }
+      }
+    },
+    {
+      "label": "Поиск после изменения",
+      "response": {
+        "trace_id": "557247c3979f9be787897ae488475e13",
+        "result": {
+          "memories": [
+            {
+              "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+              "memory_key": "check12_02f94d6fe7434b06_client_os",
+              "value": "В учебной проверке 02f94d6fe7434b06 предпочитаю инструкции для macOS.",
+              "version": 2,
+              "score": 0.8911916548723985
+            }
+          ],
+          "epoch": 2,
+          "changed_at": "2026-12-12T16:23:00.290129+00:00",
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "config_version": "user-memory-v1",
+          "filters": {
+            "user_id": "alice",
+            "tenant_id": "aurora",
+            "deleted": false,
+            "version": "source_equals_vector",
+            "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+          },
+          "top_k": 5,
+          "query_truncated": false,
+          "source_of_truth": "postgresql.agent_memories"
+        }
+      }
+    },
+    {
+      "label": "delete",
+      "response": {
+        "trace_id": "cf7cbab7a20e959d1c364fa6b546fc52",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 3,
+          "deleted": true,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:23:00.426302+00:00",
+          "value": null
+        }
+      }
+    },
+    {
+      "label": "delete_replay",
+      "response": {
+        "trace_id": "8ea2539ff2a50f372f4fef820719f910",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 3,
+          "deleted": true,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:23:00.426302+00:00",
+          "value": null
+        }
+      }
+    },
+    {
+      "label": "get_deleted",
+      "response": {
+        "trace_id": "3d4a598f8c3e3bda36c7ba21b2e06481",
+        "result": {
+          "memory_id": "9e630111-f2b5-4102-b062-2b5633116ae8",
+          "memory_key": "check12_02f94d6fe7434b06_client_os",
+          "version": 3,
+          "deleted": true,
+          "created_at": "2026-12-12T16:22:59.643943+00:00",
+          "updated_at": "2026-12-12T16:23:00.426302+00:00",
+          "value": null
+        }
+      }
+    },
+    {
+      "label": "Поиск после удаления",
+      "response": {
+        "trace_id": "4b17d1bdee2ddd7687677a3c79c70535",
+        "result": {
+          "memories": [],
+          "epoch": 3,
+          "changed_at": "2026-12-12T16:23:00.426532+00:00",
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "config_version": "user-memory-v1",
+          "filters": {
+            "user_id": "alice",
+            "tenant_id": "aurora",
+            "deleted": false,
+            "version": "source_equals_vector",
+            "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+          },
+          "top_k": 5,
+          "query_truncated": false,
+          "source_of_truth": "postgresql.agent_memories"
+        }
+      }
+    },
+    {
+      "label": "list_after_delete",
+      "response": {
+        "trace_id": "b4d4df1558fb5f92475d9c8283c2d370",
+        "result": {
+          "memories": []
+        }
+      }
+    }
+  ],
+  "trace_exports": [
+    {
+      "trace_id": "6ba04b6d6f94038396bdbd7d73255d99",
+      "path": "reports/step12/traces/trace-6ba04b6d6f94038396bdbd7d73255d99.json"
+    }
+  ],
+  "cleanup": {
+    "memory_key": "check12_02f94d6fe7434b06_client_os",
+    "active_fact_removed": true
+  },
+  "passed": 36,
+  "total": 36
+}

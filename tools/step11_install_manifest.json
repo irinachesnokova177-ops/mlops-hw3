@@ -1,0 +1,162 @@
+{
+  "version": "step11-local-agent-v1",
+  "backup_directory": "backups/step11-20261212T153525Z-727c84",
+  "files": {
+    "app/main.py": {
+      "existed": true,
+      "original_sha256": "5277e7cfe2e9c33d2b0a98a89ffd30781e03b3db187dfd6b095d98327fcded82",
+      "installed_sha256": "0165bd5d89d4291b90d84b85dc5d8c335ffec76775843d09e4a83f541965981d",
+      "mode": 420
+    },
+    "app/dialogs.py": {
+      "existed": true,
+      "original_sha256": "ac07ec7a8250dbb5279fa75dce10aaa85a70176a01bcf0ec4618ab0e954f69eb",
+      "installed_sha256": "6eabc091e4cae0aa749a84aa6393eaf794460e492ae2de7d6620e76422b58be8",
+      "mode": 420
+    },
+    "compose.yaml": {
+      "existed": true,
+      "original_sha256": "08c3a1e2a79843ddd0e6dbb5ab7c256ec3daa6c8fa4e2d0e48199ddc69e0bfdc",
+      "installed_sha256": "a9786f950417f3f6f7252573d45fca8f44c984439c335b1b6fbe927bb6f51a14",
+      "mode": 420
+    },
+    "Makefile": {
+      "existed": true,
+      "original_sha256": "55eee964ffe1032bbaa6a9b16b3115523ec6e66ed90a06853a0595bf27d6540d",
+      "installed_sha256": "6d3acc6c2a44a4db38ad4a33b8b822ec27d65770253e80138b5ca7082c88ecdc",
+      "mode": 420
+    },
+    "Dockerfile": {
+      "existed": true,
+      "original_sha256": "38910487428ac48882c64538711ff19b18e0db8e6664d79bf3072d4785f8a2b6",
+      "installed_sha256": "0c29cff24316d866d947ac4528ada6a26bd400ec6d5139a15eaeeb759456f574",
+      "mode": 420
+    },
+    ".dockerignore": {
+      "existed": true,
+      "original_sha256": "050af647e36d53456f8381634d1088adcc867a6dfca4ca88da3353daaa3d65a6",
+      "installed_sha256": "3d020d93671e1529f294d43e3f249e660cbf05cbec475c64fb64c4dd5ec04ba8",
+      "mode": 420
+    },
+    "app/agent.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "7b5b79af5ddfea88beea1c74cf7e244d496652f972fbd3274f857e8ec6abac74",
+      "mode": 420
+    },
+    "app/agent_config.json": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "ab8bb5f265417926215be0854a2b2b7833a5e1a55f352b49ce1fb36025adab6f",
+      "mode": 420
+    },
+    "app/agent_contracts.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "581babfb8e10a698f026b2a17837e8b8f19f3886c4ecbba6e3a48ebe9c92a024",
+      "mode": 420
+    },
+    "app/agent_prompt.txt": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "063499644916fde856064a5bcc8893821e69a5bf2f5f0988991e8b053a0cfd28",
+      "mode": 420
+    },
+    "app/agent_state.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "bae5fe64eb9f75088c31c0816d37a9f8045bef896113f0a2be341ee63d5b8914",
+      "mode": 420
+    },
+    "app/agent_tools.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "75775e899a7db91319ccc3dda756341816f670bd3a5d73d57aa4d9e9a65136ae",
+      "mode": 420
+    },
+    "app/llm_client.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "aca20f1ad854481252363fff0e673df08fe3bfbef66196e719699e79ab025acb",
+      "mode": 420
+    },
+    "app/ollama_client.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "7756df034929ece1cd7e6f762978777fbc5f1605368f5868941ac4899b30901f",
+      "mode": 420
+    },
+    "tools/chat.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "f4b1d4df4b306385d5f9e1d2da15e082488d9269ef9e26ed4cacf84c83ae3a35",
+      "mode": 420
+    },
+    "tools/check_step11.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "780d7548fb7d0cf52eea252ab6eba33aae353d28f3b691f55c0479d309f3e20f",
+      "mode": 420
+    },
+    "tools/local_llm.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "7c89c01a3f564d97c0036274b5e550826dacf87e52fd01d9fb90b5f80a58ff1b",
+      "mode": 420
+    },
+    "tests/test_agent_contracts.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "9d5303b1cf50eff680be92e35206705caed5b2d9afcbe9d639608cf2b0b43772",
+      "mode": 420
+    },
+    "tests/test_chat_cli.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "bea1157212c1ada3374f9c8021f93ce552650b52bebf1f8dad0fe39ab8768761",
+      "mode": 420
+    },
+    "tests/test_local_llm_config.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "5ce096ae2f632032a48f8a5d68aec198c57db5d953230ecaa6ee43dba881a2fc",
+      "mode": 420
+    },
+    "tests_agent/test_agent_runtime.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "59ae865e1ba8c3c95a46986890c5fe65a2368137e1aea291bc1fd9fd78e60cd6",
+      "mode": 420
+    },
+    "tests_agent/test_request_state.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "0421e36126ebc9c3f672dc15638208423f82e9a7233cd9135c2da7e6776845f7",
+      "mode": 420
+    },
+    "tests_agent/test_transport.py": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "73f9f2cc8721b77739e141ea8ec5c3a3724bd079b10829f537fbbb107482b953",
+      "mode": 420
+    },
+    "config/ollama.example.json": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "b66a78e69dd2d979e0b9d1de4b6bc2230fa94347045973318bd2fd5685b415f3",
+      "mode": 420
+    },
+    "STEP11_README.md": {
+      "existed": false,
+      "original_sha256": null,
+      "installed_sha256": "4796011d9f171ffe22f3724e7c40e1d5951b63cc13a6170f754e899514ee4af9",
+      "mode": 420
+    }
+  },
+  "applied_fixes": [
+    "step11-grounding-fix-v1"
+  ],
+  "applied_updates": [
+    "step12-memory-v1"
+  ]
+}

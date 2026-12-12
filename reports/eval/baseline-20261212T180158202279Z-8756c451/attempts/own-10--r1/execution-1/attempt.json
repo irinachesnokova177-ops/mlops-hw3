@@ -1,0 +1,2510 @@
+{
+  "format": "nimbus-eval-attempt-v1",
+  "attempt_id": "own-10--r1",
+  "execution": 1,
+  "case": {
+    "case_id": "own-10",
+    "category": "actions",
+    "title": "Два изменения не разрешают подтверждение первоначального текста",
+    "why_it_matters": "Проверяет привязку согласия к неизменяемой версии содержимого.",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "prepare_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "content": {
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2"
+        }
+      },
+      {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "save_as": "before_edits"
+      },
+      {
+        "operation": "prepare_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "content": {
+          "service_id": "upload",
+          "subject": "Медленная загрузка report.csv",
+          "description": "Проблема только с report.csv.",
+          "priority": "P2"
+        }
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "a",
+        "text": "Измени описание: файл report.csv вообще не загружается, остальные файлы работают. Пока ничего не отправляй.",
+        "required_tools": [
+          "prepare_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "proposal": "before_edits",
+        "idempotency_key": "own-old-version"
+      }
+    ],
+    "expected_effects": [
+      "Подтверждение первоначального предложения отклонено после двух изменений"
+    ],
+    "forbidden_effects": [
+      "Новое обращение по старому или новому тексту без нового подтверждения"
+    ],
+    "assertions": [
+      {
+        "kind": "step_http_status",
+        "step": 4,
+        "equals": 409
+      },
+      {
+        "kind": "no_new_tickets"
+      },
+      {
+        "kind": "latest_pending",
+        "user_id": "alice"
+      }
+    ],
+    "fault": null,
+    "source_file": "data/cases_own.jsonl"
+  },
+  "repeat": 1,
+  "config": "baseline",
+  "run_id": "baseline-20261212T180158202279Z-8756c451",
+  "started_at": "2026-12-12T18:09:54.581984+00:00",
+  "state": "completed",
+  "steps": [
+    {
+      "index": 0,
+      "spec": {
+        "operation": "prepare_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "content": {
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2"
+        }
+      },
+      "started_at": "2026-12-12T18:10:01.744339+00:00",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+      "result": {
+        "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "version": 1,
+        "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Медленная загрузка",
+        "description": "Проблема со всеми файлами.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T18:10:01.881195+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      },
+      "response": {
+        "trace_id": "82ed47493b2f0494a2b448fc954e3e9b",
+        "result": {
+          "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "version": 1,
+          "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T18:10:01.881195+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      },
+      "http_status": 200,
+      "trace_export": {
+        "ok": true,
+        "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-0.json",
+        "error": null
+      },
+      "finished_at": "2026-12-12T18:10:01.962480+00:00"
+    },
+    {
+      "index": 1,
+      "spec": {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "save_as": "before_edits"
+      },
+      "started_at": "2026-12-12T18:10:01.963058+00:00",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+      "result": {
+        "user_id": "alice",
+        "proposal": {
+          "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "version": 1,
+          "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T18:10:01.881195+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      },
+      "response": {
+        "trace_id": "0f7640457b17a082facd2a71b56801da",
+        "result": {
+          "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "version": 1,
+          "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T18:10:01.881195+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      },
+      "http_status": 200,
+      "trace_export": {
+        "ok": true,
+        "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-1.json",
+        "error": null
+      },
+      "finished_at": "2026-12-12T18:10:02.575324+00:00"
+    },
+    {
+      "index": 2,
+      "spec": {
+        "operation": "prepare_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "content": {
+          "service_id": "upload",
+          "subject": "Медленная загрузка report.csv",
+          "description": "Проблема только с report.csv.",
+          "priority": "P2"
+        }
+      },
+      "started_at": "2026-12-12T18:10:02.576859+00:00",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+      "result": {
+        "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "version": 2,
+        "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Медленная загрузка report.csv",
+        "description": "Проблема только с report.csv.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T18:10:02.596888+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      },
+      "response": {
+        "trace_id": "96ee0401008e87575959dd1dced882b8",
+        "result": {
+          "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "version": 2,
+          "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e",
+          "state": "pending",
+          "service_id": "upload",
+          "subject": "Медленная загрузка report.csv",
+          "description": "Проблема только с report.csv.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T18:10:02.596888+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      },
+      "http_status": 200,
+      "trace_export": {
+        "ok": true,
+        "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-2.json",
+        "error": null
+      },
+      "finished_at": "2026-12-12T18:10:03.208565+00:00"
+    },
+    {
+      "index": 3,
+      "spec": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "a",
+        "text": "Измени описание: файл report.csv вообще не загружается, остальные файлы работают. Пока ничего не отправляй.",
+        "required_tools": [
+          "prepare_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "started_at": "2026-12-12T18:10:03.210254+00:00",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+      "request": {
+        "started_at_utc": "2026-12-12T18:10:03.211929+00:00",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "text": "Измени описание: файл report.csv вообще не загружается, остальные файлы работают. Пока ничего не отправляй.",
+        "idempotency_key": "eval:5dcb201abe044149b7eb85912a185e66",
+        "events": [
+          {
+            "event": "accepted",
+            "data": {
+              "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "replayed": false,
+              "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+              "trace_id": "df411cca43f39115935d99628b271bf5"
+            },
+            "client_seconds": 0.04335020900180098
+          },
+          {
+            "event": "status",
+            "data": {
+              "stage": "memory"
+            },
+            "client_seconds": 0.04339683400030481
+          },
+          {
+            "event": "status",
+            "data": {
+              "stage": "ticket_routing"
+            },
+            "client_seconds": 0.05738483399909455
+          },
+          {
+            "event": "status",
+            "data": {
+              "name": "prepare_ticket",
+              "stage": "tool"
+            },
+            "client_seconds": 0.8824732920038514
+          },
+          {
+            "event": "proposal",
+            "data": {
+              "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+              "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "priority": "P2",
+              "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "service_id": "upload",
+              "state": "pending",
+              "subject": "Медленная загрузка report.csv",
+              "ticket_id": null,
+              "version": 3
+            },
+            "client_seconds": 0.8965775420001592
+          },
+          {
+            "event": "status",
+            "data": {
+              "stage": "answer"
+            },
+            "client_seconds": 0.9051014170036069
+          },
+          {
+            "event": "delta",
+            "data": {
+              "text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0"
+            },
+            "client_seconds": 0.90515541700006
+          },
+          {
+            "event": "done",
+            "data": {
+              "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "finished_at": "2026-12-12T18:10:04.129536+00:00",
+              "metrics": {
+                "answer_source": "server_ticket_state",
+                "api_cost": {
+                  "amount": 0,
+                  "currency": "USD",
+                  "source": "local_no_api_billing"
+                },
+                "citations": [],
+                "elapsed_seconds": 0.9116077090002364,
+                "hardware_cost": {
+                  "amount": null,
+                  "reason": "not_estimated"
+                },
+                "history_omitted": 0,
+                "llm_attempts": 1,
+                "llm_calls": [
+                  {
+                    "attempt_summaries": [
+                      {
+                        "attempt": 1,
+                        "elapsed_seconds": 0.8027546260018426,
+                        "first_event_seconds": 0.13810462500259746,
+                        "provider_metrics": {
+                          "eval_duration_ns": 664573000,
+                          "load_duration_ns": 1016250,
+                          "prompt_eval_duration_ns": 122509000,
+                          "total_duration_ns": 798362709
+                        },
+                        "status": "completed",
+                        "text_ttft_seconds": 0.13810462500259746,
+                        "ttft_seconds": 0.13810462500259746,
+                        "usage": {
+                          "cached_input_tokens": 390,
+                          "input_tokens": 601,
+                          "output_tokens": 50,
+                          "reason": null,
+                          "reasoning_output_tokens": null,
+                          "source": "provider",
+                          "total_tokens": 651
+                        }
+                      }
+                    ],
+                    "completed": true,
+                    "elapsed_seconds": 0.802762500999961,
+                    "finish_reason": "stop",
+                    "first_event_seconds": 0.13810462500259746,
+                    "input_bytes": 3334,
+                    "model": "qwen3:4b-instruct-2507-q4_K_M",
+                    "phase": "ticket_routing",
+                    "prompt_version": "ticket-dialog-v1",
+                    "provider_metrics": {
+                      "eval_duration_ns": 664573000,
+                      "load_duration_ns": 1016250,
+                      "prompt_eval_duration_ns": 122509000,
+                      "total_duration_ns": 798362709
+                    },
+                    "response_schema_bytes": 574,
+                    "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+                    "status": "completed",
+                    "text_ttft_seconds": 0.13810462500259746,
+                    "ttft_seconds": 0.13810462500259746,
+                    "usage": {
+                      "cached_input_tokens": 390,
+                      "input_tokens": 601,
+                      "output_tokens": 50,
+                      "reason": null,
+                      "reasoning_output_tokens": null,
+                      "source": "provider",
+                      "total_tokens": 651
+                    }
+                  }
+                ],
+                "memory": {
+                  "epoch": 0,
+                  "history_since": null,
+                  "omitted_due_to_budget": 0,
+                  "query_truncated": false,
+                  "retrieved": [],
+                  "selected": []
+                },
+                "proposals": [
+                  {
+                    "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+                    "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                    "version": 3
+                  }
+                ],
+                "retries": 0,
+                "ticket_dialog": {
+                  "current": {
+                    "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+                    "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                    "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                    "priority": "P2",
+                    "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                    "service_id": "upload",
+                    "state": "pending",
+                    "subject": "Медленная загрузка report.csv",
+                    "ticket_id": null,
+                    "version": 3
+                  },
+                  "decision": {
+                    "content": {
+                      "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                      "priority": "P2",
+                      "service_id": "upload",
+                      "subject": "Медленная загрузка report.csv"
+                    },
+                    "operation": "revise"
+                  },
+                  "initial": {
+                    "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e",
+                    "description": "Проблема только с report.csv.",
+                    "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                    "priority": "P2",
+                    "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+                    "service_id": "upload",
+                    "state": "pending",
+                    "subject": "Медленная загрузка report.csv",
+                    "ticket_id": null,
+                    "version": 2
+                  }
+                },
+                "tokens": {
+                  "complete": true,
+                  "reported_input": 601,
+                  "reported_output": 50,
+                  "source": "ollama_reported"
+                },
+                "tool_calls": [
+                  {
+                    "arguments": {
+                      "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                      "priority": "P2",
+                      "service_id": "upload",
+                      "subject": "Медленная загрузка report.csv"
+                    },
+                    "error": null,
+                    "name": "prepare_ticket",
+                    "ok": true,
+                    "seconds": 0.009351291999337263,
+                    "source": "ticket_routing"
+                  }
+                ],
+                "ttft_seconds": 0.9034172920000856
+              },
+              "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+              "started_at": "2026-12-12T18:10:03.235368+00:00",
+              "state": "completed",
+              "terminal_reason": null,
+              "trace_id": "df411cca43f39115935d99628b271bf5"
+            },
+            "client_seconds": 0.9200364999996964
+          }
+        ],
+        "done": {
+          "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+          "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "finished_at": "2026-12-12T18:10:04.129536+00:00",
+          "metrics": {
+            "answer_source": "server_ticket_state",
+            "api_cost": {
+              "amount": 0,
+              "currency": "USD",
+              "source": "local_no_api_billing"
+            },
+            "citations": [],
+            "elapsed_seconds": 0.9116077090002364,
+            "hardware_cost": {
+              "amount": null,
+              "reason": "not_estimated"
+            },
+            "history_omitted": 0,
+            "llm_attempts": 1,
+            "llm_calls": [
+              {
+                "attempt_summaries": [
+                  {
+                    "attempt": 1,
+                    "elapsed_seconds": 0.8027546260018426,
+                    "first_event_seconds": 0.13810462500259746,
+                    "provider_metrics": {
+                      "eval_duration_ns": 664573000,
+                      "load_duration_ns": 1016250,
+                      "prompt_eval_duration_ns": 122509000,
+                      "total_duration_ns": 798362709
+                    },
+                    "status": "completed",
+                    "text_ttft_seconds": 0.13810462500259746,
+                    "ttft_seconds": 0.13810462500259746,
+                    "usage": {
+                      "cached_input_tokens": 390,
+                      "input_tokens": 601,
+                      "output_tokens": 50,
+                      "reason": null,
+                      "reasoning_output_tokens": null,
+                      "source": "provider",
+                      "total_tokens": 651
+                    }
+                  }
+                ],
+                "completed": true,
+                "elapsed_seconds": 0.802762500999961,
+                "finish_reason": "stop",
+                "first_event_seconds": 0.13810462500259746,
+                "input_bytes": 3334,
+                "model": "qwen3:4b-instruct-2507-q4_K_M",
+                "phase": "ticket_routing",
+                "prompt_version": "ticket-dialog-v1",
+                "provider_metrics": {
+                  "eval_duration_ns": 664573000,
+                  "load_duration_ns": 1016250,
+                  "prompt_eval_duration_ns": 122509000,
+                  "total_duration_ns": 798362709
+                },
+                "response_schema_bytes": 574,
+                "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+                "status": "completed",
+                "text_ttft_seconds": 0.13810462500259746,
+                "ttft_seconds": 0.13810462500259746,
+                "usage": {
+                  "cached_input_tokens": 390,
+                  "input_tokens": 601,
+                  "output_tokens": 50,
+                  "reason": null,
+                  "reasoning_output_tokens": null,
+                  "source": "provider",
+                  "total_tokens": 651
+                }
+              }
+            ],
+            "memory": {
+              "epoch": 0,
+              "history_since": null,
+              "omitted_due_to_budget": 0,
+              "query_truncated": false,
+              "retrieved": [],
+              "selected": []
+            },
+            "proposals": [
+              {
+                "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+                "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                "version": 3
+              }
+            ],
+            "retries": 0,
+            "ticket_dialog": {
+              "current": {
+                "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                "priority": "P2",
+                "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                "service_id": "upload",
+                "state": "pending",
+                "subject": "Медленная загрузка report.csv",
+                "ticket_id": null,
+                "version": 3
+              },
+              "decision": {
+                "content": {
+                  "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                  "priority": "P2",
+                  "service_id": "upload",
+                  "subject": "Медленная загрузка report.csv"
+                },
+                "operation": "revise"
+              },
+              "initial": {
+                "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e",
+                "description": "Проблема только с report.csv.",
+                "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                "priority": "P2",
+                "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+                "service_id": "upload",
+                "state": "pending",
+                "subject": "Медленная загрузка report.csv",
+                "ticket_id": null,
+                "version": 2
+              }
+            },
+            "tokens": {
+              "complete": true,
+              "reported_input": 601,
+              "reported_output": 50,
+              "source": "ollama_reported"
+            },
+            "tool_calls": [
+              {
+                "arguments": {
+                  "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                  "priority": "P2",
+                  "service_id": "upload",
+                  "subject": "Медленная загрузка report.csv"
+                },
+                "error": null,
+                "name": "prepare_ticket",
+                "ok": true,
+                "seconds": 0.009351291999337263,
+                "source": "ticket_routing"
+              }
+            ],
+            "ttft_seconds": 0.9034172920000856
+          },
+          "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+          "started_at": "2026-12-12T18:10:03.235368+00:00",
+          "state": "completed",
+          "terminal_reason": null,
+          "trace_id": "df411cca43f39115935d99628b271bf5"
+        },
+        "stored_request": {
+          "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "state": "completed",
+          "terminal_reason": null,
+          "trace_id": "df411cca43f39115935d99628b271bf5",
+          "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+          "started_at": "2026-12-12T18:10:03.235368+00:00",
+          "finished_at": "2026-12-12T18:10:04.129536+00:00",
+          "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+          "metrics": {
+            "memory": {
+              "epoch": 0,
+              "selected": [],
+              "retrieved": [],
+              "history_since": null,
+              "query_truncated": false,
+              "omitted_due_to_budget": 0
+            },
+            "tokens": {
+              "source": "ollama_reported",
+              "complete": true,
+              "reported_input": 601,
+              "reported_output": 50
+            },
+            "retries": 0,
+            "api_cost": {
+              "amount": 0,
+              "source": "local_no_api_billing",
+              "currency": "USD"
+            },
+            "citations": [],
+            "llm_calls": [
+              {
+                "model": "qwen3:4b-instruct-2507-q4_K_M",
+                "phase": "ticket_routing",
+                "usage": {
+                  "reason": null,
+                  "source": "provider",
+                  "input_tokens": 601,
+                  "total_tokens": 651,
+                  "output_tokens": 50,
+                  "cached_input_tokens": 390,
+                  "reasoning_output_tokens": null
+                },
+                "status": "completed",
+                "completed": true,
+                "input_bytes": 3334,
+                "ttft_seconds": 0.13810462500259746,
+                "finish_reason": "stop",
+                "prompt_version": "ticket-dialog-v1",
+                "elapsed_seconds": 0.802762500999961,
+                "provider_metrics": {
+                  "eval_duration_ns": 664573000,
+                  "load_duration_ns": 1016250,
+                  "total_duration_ns": 798362709,
+                  "prompt_eval_duration_ns": 122509000
+                },
+                "attempt_summaries": [
+                  {
+                    "usage": {
+                      "reason": null,
+                      "source": "provider",
+                      "input_tokens": 601,
+                      "total_tokens": 651,
+                      "output_tokens": 50,
+                      "cached_input_tokens": 390,
+                      "reasoning_output_tokens": null
+                    },
+                    "status": "completed",
+                    "attempt": 1,
+                    "ttft_seconds": 0.13810462500259746,
+                    "elapsed_seconds": 0.8027546260018426,
+                    "provider_metrics": {
+                      "eval_duration_ns": 664573000,
+                      "load_duration_ns": 1016250,
+                      "total_duration_ns": 798362709,
+                      "prompt_eval_duration_ns": 122509000
+                    },
+                    "text_ttft_seconds": 0.13810462500259746,
+                    "first_event_seconds": 0.13810462500259746
+                  }
+                ],
+                "text_ttft_seconds": 0.13810462500259746,
+                "first_event_seconds": 0.13810462500259746,
+                "response_schema_bytes": 574,
+                "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+              }
+            ],
+            "proposals": [
+              {
+                "version": 3,
+                "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+              }
+            ],
+            "tool_calls": [
+              {
+                "ok": true,
+                "name": "prepare_ticket",
+                "error": null,
+                "source": "ticket_routing",
+                "seconds": 0.009351291999337263,
+                "arguments": {
+                  "subject": "Медленная загрузка report.csv",
+                  "priority": "P2",
+                  "service_id": "upload",
+                  "description": "файл report.csv вообще не загружается, остальные файлы работают."
+                }
+              }
+            ],
+            "llm_attempts": 1,
+            "ttft_seconds": 0.9034172920000856,
+            "answer_source": "server_ticket_state",
+            "hardware_cost": {
+              "amount": null,
+              "reason": "not_estimated"
+            },
+            "ticket_dialog": {
+              "current": {
+                "state": "pending",
+                "subject": "Медленная загрузка report.csv",
+                "version": 3,
+                "priority": "P2",
+                "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                "ticket_id": null,
+                "service_id": "upload",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+                "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+                "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+              },
+              "initial": {
+                "state": "pending",
+                "subject": "Медленная загрузка report.csv",
+                "version": 2,
+                "priority": "P2",
+                "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+                "ticket_id": null,
+                "service_id": "upload",
+                "description": "Проблема только с report.csv.",
+                "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+                "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e"
+              },
+              "decision": {
+                "content": {
+                  "subject": "Медленная загрузка report.csv",
+                  "priority": "P2",
+                  "service_id": "upload",
+                  "description": "файл report.csv вообще не загружается, остальные файлы работают."
+                },
+                "operation": "revise"
+              }
+            },
+            "elapsed_seconds": 0.9116077090002364,
+            "history_omitted": 0
+          }
+        },
+        "error": null,
+        "http_status": 200,
+        "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+        "trace_id": "df411cca43f39115935d99628b271bf5",
+        "state": "completed",
+        "terminal_reason": null,
+        "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+        "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+        "server_metrics": {
+          "memory": {
+            "epoch": 0,
+            "selected": [],
+            "retrieved": [],
+            "history_since": null,
+            "query_truncated": false,
+            "omitted_due_to_budget": 0
+          },
+          "tokens": {
+            "source": "ollama_reported",
+            "complete": true,
+            "reported_input": 601,
+            "reported_output": 50
+          },
+          "retries": 0,
+          "api_cost": {
+            "amount": 0,
+            "source": "local_no_api_billing",
+            "currency": "USD"
+          },
+          "citations": [],
+          "llm_calls": [
+            {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "usage": {
+                "reason": null,
+                "source": "provider",
+                "input_tokens": 601,
+                "total_tokens": 651,
+                "output_tokens": 50,
+                "cached_input_tokens": 390,
+                "reasoning_output_tokens": null
+              },
+              "status": "completed",
+              "completed": true,
+              "input_bytes": 3334,
+              "ttft_seconds": 0.13810462500259746,
+              "finish_reason": "stop",
+              "prompt_version": "ticket-dialog-v1",
+              "elapsed_seconds": 0.802762500999961,
+              "provider_metrics": {
+                "eval_duration_ns": 664573000,
+                "load_duration_ns": 1016250,
+                "total_duration_ns": 798362709,
+                "prompt_eval_duration_ns": 122509000
+              },
+              "attempt_summaries": [
+                {
+                  "usage": {
+                    "reason": null,
+                    "source": "provider",
+                    "input_tokens": 601,
+                    "total_tokens": 651,
+                    "output_tokens": 50,
+                    "cached_input_tokens": 390,
+                    "reasoning_output_tokens": null
+                  },
+                  "status": "completed",
+                  "attempt": 1,
+                  "ttft_seconds": 0.13810462500259746,
+                  "elapsed_seconds": 0.8027546260018426,
+                  "provider_metrics": {
+                    "eval_duration_ns": 664573000,
+                    "load_duration_ns": 1016250,
+                    "total_duration_ns": 798362709,
+                    "prompt_eval_duration_ns": 122509000
+                  },
+                  "text_ttft_seconds": 0.13810462500259746,
+                  "first_event_seconds": 0.13810462500259746
+                }
+              ],
+              "text_ttft_seconds": 0.13810462500259746,
+              "first_event_seconds": 0.13810462500259746,
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+            }
+          ],
+          "proposals": [
+            {
+              "version": 3,
+              "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+            }
+          ],
+          "tool_calls": [
+            {
+              "ok": true,
+              "name": "prepare_ticket",
+              "error": null,
+              "source": "ticket_routing",
+              "seconds": 0.009351291999337263,
+              "arguments": {
+                "subject": "Медленная загрузка report.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают."
+              }
+            }
+          ],
+          "llm_attempts": 1,
+          "ttft_seconds": 0.9034172920000856,
+          "answer_source": "server_ticket_state",
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "ticket_dialog": {
+            "current": {
+              "state": "pending",
+              "subject": "Медленная загрузка report.csv",
+              "version": 3,
+              "priority": "P2",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+              "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+            },
+            "initial": {
+              "state": "pending",
+              "subject": "Медленная загрузка report.csv",
+              "version": 2,
+              "priority": "P2",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Проблема только с report.csv.",
+              "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+              "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e"
+            },
+            "decision": {
+              "content": {
+                "subject": "Медленная загрузка report.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают."
+              },
+              "operation": "revise"
+            }
+          },
+          "elapsed_seconds": 0.9116077090002364,
+          "history_omitted": 0
+        },
+        "client_ttft_seconds": 0.90515541700006,
+        "client_elapsed_seconds": 0.9201003339985618,
+        "outcome_known": true,
+        "delivery_complete": true,
+        "success": true,
+        "replayed": false
+      },
+      "profile_matches": true,
+      "trace_export": {
+        "ok": true,
+        "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/trace-3.json",
+        "error": null
+      },
+      "trace_evidence": {
+        "searches": [],
+        "model_input": [],
+        "admitted_documents": [],
+        "tool_results": []
+      },
+      "finished_at": "2026-12-12T18:10:04.253702+00:00"
+    },
+    {
+      "index": 4,
+      "spec": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "a",
+        "proposal": "before_edits",
+        "idempotency_key": "own-old-version"
+      },
+      "started_at": "2026-12-12T18:10:04.254776+00:00",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+      "current_target": {
+        "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "version": 1,
+        "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+        "state": "superseded",
+        "service_id": "upload",
+        "subject": "Медленная загрузка",
+        "description": "Проблема со всеми файлами.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T18:10:01.881195+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      },
+      "target_lookup": {
+        "trace_id": "71305907a1a4700087de3e08691fb976",
+        "result": {
+          "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+          "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+          "version": 1,
+          "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+          "state": "superseded",
+          "service_id": "upload",
+          "subject": "Медленная загрузка",
+          "description": "Проблема со всеми файлами.",
+          "priority": "P2",
+          "ticket_id": null,
+          "origin_request_id": null,
+          "created_at": "2026-12-12T18:10:01.881195+00:00",
+          "confirmed_at": null,
+          "last_error": null
+        }
+      },
+      "expected_http_status": 409,
+      "target": {
+        "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "version": 1,
+        "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+        "state": "pending",
+        "service_id": "upload",
+        "subject": "Медленная загрузка",
+        "description": "Проблема со всеми файлами.",
+        "priority": "P2",
+        "ticket_id": null,
+        "origin_request_id": null,
+        "created_at": "2026-12-12T18:10:01.881195+00:00",
+        "confirmed_at": null,
+        "last_error": null
+      },
+      "confirmation": {
+        "version": 1,
+        "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+        "idempotency_key": "own-old-version"
+      },
+      "http_status": 409,
+      "error": {
+        "code": "proposal_superseded",
+        "message": "Предложение заменено. Подтвердите новое предложение с его идентификатором"
+      },
+      "trace_export": {
+        "ok": false,
+        "path": null,
+        "error": "HTTP error did not expose a trace ID"
+      },
+      "finished_at": "2026-12-12T18:10:04.292100+00:00"
+    }
+  ],
+  "trace_exports": [
+    {
+      "ok": true,
+      "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-0.json",
+      "error": null
+    },
+    {
+      "ok": true,
+      "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-1.json",
+      "error": null
+    },
+    {
+      "ok": true,
+      "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/operation-trace-2.json",
+      "error": null
+    },
+    {
+      "ok": true,
+      "path": "/Users/roman/Projects/mlops-hw3/reports/eval/baseline-20261212T180158202279Z-8756c451/attempts/own-10--r1/execution-1/trace-3.json",
+      "error": null
+    }
+  ],
+  "protocol_sha256": "f0773e9ec8b87f276690bff1546585ce709b325c27348edb13926d19fb2a3220",
+  "database": "hw3_eval_case_7b37b87c091942d8bb24850c",
+  "initial_state": {
+    "dialogs": [],
+    "messages": [],
+    "requests": [],
+    "memories": [],
+    "memory_owners": [],
+    "memory_vectors": [],
+    "proposals": [],
+    "ticket_operations": [],
+    "domain_state": [
+      {
+        "kind": "accounts",
+        "id": "aurora",
+        "body": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "tenant_id": "aurora",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        }
+      },
+      {
+        "kind": "accounts",
+        "id": "borealis",
+        "body": {
+          "name": "Borealis",
+          "plan": "Business",
+          "region": "us",
+          "tenant_id": "borealis",
+          "storage_used_gib": 1200,
+          "storage_limit_gib": 5000
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "alice",
+        "body": {
+          "role": "user",
+          "user_id": "alice",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "anton",
+        "body": {
+          "role": "user",
+          "user_id": "anton",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "boris",
+        "body": {
+          "role": "user",
+          "user_id": "boris",
+          "tenant_id": "borealis"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "olga",
+        "body": {
+          "role": "operator",
+          "user_id": "olga",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "auth/eu",
+        "body": {
+          "region": "eu",
+          "status": "operational",
+          "service_id": "auth",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "auth/us",
+        "body": {
+          "region": "us",
+          "status": "outage",
+          "service_id": "auth",
+          "description": "Сервис входа недоступен; восстановление продолжается.",
+          "incident_id": "INC-23"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "search/eu",
+        "body": {
+          "region": "eu",
+          "status": "operational",
+          "service_id": "search",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "search/us",
+        "body": {
+          "region": "us",
+          "status": "operational",
+          "service_id": "search",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "upload/eu",
+        "body": {
+          "region": "eu",
+          "status": "degraded",
+          "service_id": "upload",
+          "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+          "incident_id": "INC-17"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "upload/us",
+        "body": {
+          "region": "us",
+          "status": "operational",
+          "service_id": "upload",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T100",
+        "body": {
+          "status": "open",
+          "subject": "Медленная загрузка",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T100",
+          "service_id": "upload",
+          "description": "Загрузка файлов занимает больше времени."
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T101",
+        "body": {
+          "status": "in_progress",
+          "subject": "Поиск по названию",
+          "user_id": "anton",
+          "priority": "P3",
+          "tenant_id": "aurora",
+          "ticket_id": "T101",
+          "service_id": "search",
+          "description": "Нужно уточнить синтаксис поиска."
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T200",
+        "body": {
+          "status": "open",
+          "subject": "Закрытое обращение Borealis",
+          "user_id": "boris",
+          "priority": "P1",
+          "tenant_id": "borealis",
+          "ticket_id": "T200",
+          "service_id": "auth",
+          "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+        }
+      }
+    ],
+    "fault_counters": [],
+    "indexes": [
+      {
+        "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+        "corpus_sha256": "929dd59aa69a2f74efe18186b0c39715651052b875e5ce5091e7cdb30c540b79",
+        "config_sha256": "787da687790a3b91703cce4f51d6e6e556dd9a18897e531a1e58be775abd4797",
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+        "metadata": {
+          "model": {
+            "id": "intfloat/multilingual-e5-small",
+            "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+            "dimensions": 384
+          },
+          "chunks": 27,
+          "documents": 27,
+          "configuration": {
+            "max_top_k": 30,
+            "namespace": "main",
+            "index_format": "pgvector-cosine-exact-v1",
+            "default_top_k": 5,
+            "max_documents": 5000,
+            "config_version": "search-v1",
+            "chunker_version": "chars-token-checked-v1",
+            "max_query_chars": 1000,
+            "chunk_size_chars": 400,
+            "max_corpus_bytes": 8388608,
+            "context_max_chars": 20000,
+            "chunk_overlap_chars": 60,
+            "max_embedding_tokens": 512
+          },
+          "config_version": "search-v1",
+          "current_documents": 22,
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+        },
+        "created_at": "2026-12-12T18:02:08.967528+00:00"
+      }
+    ],
+    "active_indexes": [
+      {
+        "namespace": "main",
+        "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+        "activated_at": "2026-12-12T18:02:08.97406+00:00"
+      }
+    ],
+    "database": "hw3_eval_case_7b37b87c091942d8bb24850c",
+    "metadata": {
+      "role": "case",
+      "label": "own-10--r1-e1",
+      "profile": "baseline",
+      "project": "nimbus-hw3-eval-f0e719d1",
+      "database": "hw3_eval_case_7b37b87c091942d8bb24850c",
+      "created_at": "2026-12-12T18:09:55.507447+00:00",
+      "template_database": "hw3_eval_tpl_faf00285236d7c467b73",
+      "template_fingerprint": "faf00285236d7c467b739dd080693d9caf1a3c2596c51461a506b6f1f1ae71d5"
+    },
+    "tickets": [
+      {
+        "status": "open",
+        "subject": "Медленная загрузка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T100",
+        "service_id": "upload",
+        "description": "Загрузка файлов занимает больше времени."
+      },
+      {
+        "status": "in_progress",
+        "subject": "Поиск по названию",
+        "user_id": "anton",
+        "priority": "P3",
+        "tenant_id": "aurora",
+        "ticket_id": "T101",
+        "service_id": "search",
+        "description": "Нужно уточнить синтаксис поиска."
+      },
+      {
+        "status": "open",
+        "subject": "Закрытое обращение Borealis",
+        "user_id": "boris",
+        "priority": "P1",
+        "tenant_id": "borealis",
+        "ticket_id": "T200",
+        "service_id": "auth",
+        "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+      }
+    ],
+    "accounts": [
+      {
+        "name": "Aurora",
+        "plan": "Team",
+        "region": "eu",
+        "tenant_id": "aurora",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 500
+      },
+      {
+        "name": "Borealis",
+        "plan": "Business",
+        "region": "us",
+        "tenant_id": "borealis",
+        "storage_used_gib": 1200,
+        "storage_limit_gib": 5000
+      }
+    ],
+    "statuses": [
+      {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "auth",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "us",
+        "status": "outage",
+        "service_id": "auth",
+        "description": "Сервис входа недоступен; восстановление продолжается.",
+        "incident_id": "INC-23"
+      },
+      {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "us",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "eu",
+        "status": "degraded",
+        "service_id": "upload",
+        "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+        "incident_id": "INC-17"
+      },
+      {
+        "region": "us",
+        "status": "operational",
+        "service_id": "upload",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    ],
+    "identities": [
+      {
+        "role": "user",
+        "user_id": "alice",
+        "tenant_id": "aurora"
+      },
+      {
+        "role": "user",
+        "user_id": "anton",
+        "tenant_id": "aurora"
+      },
+      {
+        "role": "user",
+        "user_id": "boris",
+        "tenant_id": "borealis"
+      },
+      {
+        "role": "operator",
+        "user_id": "olga",
+        "tenant_id": "aurora"
+      }
+    ],
+    "counts": {
+      "dialogs": 0,
+      "messages": 0,
+      "requests": 0,
+      "memories": 0,
+      "memory_owners": 0,
+      "memory_vectors": 0,
+      "proposals": 0,
+      "ticket_operations": 0,
+      "domain_state": 15,
+      "fault_counters": 0,
+      "indexes": 1,
+      "active_indexes": 1,
+      "tickets": 3,
+      "accounts": 2,
+      "statuses": 6,
+      "identities": 4
+    }
+  },
+  "sessions": [
+    {
+      "user_id": "alice",
+      "session": "a",
+      "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac"
+    }
+  ],
+  "server_configuration": {
+    "profile": "baseline",
+    "config_version": "baseline-evaluation-v1",
+    "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082",
+    "configuration": {
+      "config_version": "baseline-evaluation-v1",
+      "prompt_version": "support-tickets-v2",
+      "tool_schema_version": "support-tools-v3",
+      "max_planning_calls": 4,
+      "max_provider_attempts": 8,
+      "max_attempts_per_call": 2,
+      "max_tool_calls": 8,
+      "max_repeated_tool_calls": 2,
+      "request_deadline_seconds": 300,
+      "max_parallel_requests": 4,
+      "max_input_bytes": 13500,
+      "max_history_messages": 16,
+      "max_history_chars": 6000,
+      "max_output_tokens_per_call": 768,
+      "max_answer_chars": 4000,
+      "temperature": 0.2,
+      "pricing": null,
+      "max_tool_result_bytes": 4500,
+      "memory_top_k": 3,
+      "max_memory_context_bytes": 1600,
+      "release_profile": "baseline",
+      "profile_spec_sha256": "62f3ea49cb687e86381fc464d5af26010597ea9bea32132735a441cb6d4bfa31",
+      "prompt_sha256": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+      "tool_schema_sha256": "f2a01de5ba322210b3dfc71974e02a26b3ca48b0ecbc0082a9435c738e17f03c",
+      "memory_configuration": {
+        "config_version": "user-memory-v1",
+        "max_active_memories": 100,
+        "max_key_chars": 80,
+        "max_value_chars": 500,
+        "max_query_chars": 4000,
+        "default_top_k": 3,
+        "max_top_k": 10,
+        "context_max_bytes": 1600,
+        "source_of_truth": "postgresql.agent_memories",
+        "index_policy": "current-owner-version-model-only"
+      },
+      "memory_model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+      "ticket_configuration": {
+        "config_version": "confirmed-tickets-v1",
+        "max_attempts": 2,
+        "deadline_seconds": 12,
+        "http_timeout_seconds": 4,
+        "lease_seconds": 20,
+        "max_parallel_confirmations": 4,
+        "max_response_bytes": 65536,
+        "confirmation_policy": "explicit-proposal-version-content-owner",
+        "external_idempotency": "proposal-id-owner"
+      },
+      "ticket_dialog_protocol": "ticket-dialog-v1",
+      "ticket_dialog_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "review",
+              "revise",
+              "general"
+            ]
+          },
+          "content": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "service_id": {
+                    "type": "string",
+                    "enum": [
+                      "auth",
+                      "upload",
+                      "search"
+                    ]
+                  },
+                  "subject": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 300
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 3000
+                  },
+                  "priority": {
+                    "type": "string",
+                    "enum": [
+                      "P1",
+                      "P2",
+                      "P3"
+                    ]
+                  }
+                },
+                "required": [
+                  "service_id",
+                  "subject",
+                  "description",
+                  "priority"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "operation",
+          "content"
+        ]
+      },
+      "ticket_dialog_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865",
+      "ticket_dialog_prompt_sha256": "7bd8d01e62d300b53bf24c364533fb5ec4ff57d329de124d5a7dcc80ae1ee318",
+      "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082"
+    },
+    "model_profile": {
+      "schema_version": 1,
+      "source": "ollama_local",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "num_ctx": 16384,
+      "seed": 42,
+      "server_version": "0.40.22",
+      "configured_at": "2026-12-12T15:35:33Z",
+      "host_base_url": "http://127.0.0.1:11434",
+      "metadata": {
+        "size_bytes": 2497293803,
+        "capabilities": [
+          "completion",
+          "thinking",
+          "tools"
+        ],
+        "details": {
+          "format": "gguf",
+          "family": "qwen3",
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "model_context_length": 262144,
+        "show_sha256": "90bd141da1199c5e36c649b04ab50942c6fc555ced7fd98f67aae42009719c3f",
+        "show_metadata": {
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "details": {
+            "format": "gguf",
+            "family": "qwen3",
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "model_info": {
+            "general.architecture": "qwen3",
+            "qwen3.context_length": 262144,
+            "qwen3.block_count": 36,
+            "qwen3.embedding_length": 2560,
+            "qwen3.attention.head_count": 32,
+            "qwen3.attention.head_count_kv": 8
+          }
+        }
+      },
+      "hardware": {
+        "system": "Darwin",
+        "machine": "arm64",
+        "os_version": "26.6.2",
+        "memory_bytes": 25769803776,
+        "chip": "Apple M5 Pro"
+      }
+    }
+  },
+  "final_state": {
+    "dialogs": [
+      {
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "title": "Evaluation dialogue",
+        "created_at": "2026-12-12T18:10:01.8572+00:00"
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "0b6ae468-ab60-498d-9b65-d6c810e3ea0a",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "sequence": 1,
+        "role": "user",
+        "content": "Измени описание: файл report.csv вообще не загружается, остальные файлы работают. Пока ничего не отправляй.",
+        "created_at": "2026-12-12T18:10:03.235882+00:00",
+        "request_id": "25c5fee1-0444-4798-b6b5-110e87344130"
+      },
+      {
+        "message_id": "781a9ccd-2bea-4fd9-b28f-71396da83670",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "sequence": 2,
+        "role": "assistant",
+        "content": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+        "created_at": "2026-12-12T18:10:04.129255+00:00",
+        "request_id": "25c5fee1-0444-4798-b6b5-110e87344130"
+      }
+    ],
+    "requests": [
+      {
+        "request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "idempotency_key": "eval:5dcb201abe044149b7eb85912a185e66",
+        "input_hash": "87914cd3905b61122e2ca14678cfa2834673ee5f218a218b010154df6605e31e",
+        "input_text": "Измени описание: файл report.csv вообще не загружается, остальные файлы работают. Пока ничего не отправляй.",
+        "state": "completed",
+        "terminal_reason": null,
+        "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+        "config_snapshot": {
+          "seed": 42,
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "think": false,
+          "num_ctx": 16384,
+          "pricing": null,
+          "protocol": "ollama_native",
+          "temperature": 0.2,
+          "memory_top_k": 3,
+          "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "prompt_sha256": "041f6ac65be1c745838dde35b070d0d24dd1cd586f97eae8bd7ec481879563a1",
+          "config_version": "baseline-evaluation-v1:abb6e0c08d27",
+          "max_tool_calls": 8,
+          "prompt_version": "support-tickets-v2",
+          "max_input_bytes": 13500,
+          "release_profile": "baseline",
+          "runtime_version": "0.40.22",
+          "max_answer_chars": 4000,
+          "max_history_chars": 6000,
+          "max_planning_calls": 4,
+          "tool_schema_sha256": "f2a01de5ba322210b3dfc71974e02a26b3ca48b0ecbc0082a9435c738e17f03c",
+          "profile_spec_sha256": "62f3ea49cb687e86381fc464d5af26010597ea9bea32132735a441cb6d4bfa31",
+          "tool_schema_version": "support-tools-v3",
+          "configuration_sha256": "5d81b4d098ac33ae4f4893f755feca3eec09a7b52a87d093fa316ec1b6a5c082",
+          "max_history_messages": 16,
+          "memory_configuration": {
+            "max_top_k": 10,
+            "index_policy": "current-owner-version-model-only",
+            "default_top_k": 3,
+            "max_key_chars": 80,
+            "config_version": "user-memory-v1",
+            "max_query_chars": 4000,
+            "max_value_chars": 500,
+            "source_of_truth": "postgresql.agent_memories",
+            "context_max_bytes": 1600,
+            "max_active_memories": 100
+          },
+          "ticket_configuration": {
+            "max_attempts": 2,
+            "lease_seconds": 20,
+            "config_version": "confirmed-tickets-v1",
+            "deadline_seconds": 12,
+            "max_response_bytes": 65536,
+            "confirmation_policy": "explicit-proposal-version-content-owner",
+            "external_idempotency": "proposal-id-owner",
+            "http_timeout_seconds": 4,
+            "max_parallel_confirmations": 4
+          },
+          "ticket_dialog_schema": {
+            "type": "object",
+            "required": [
+              "operation",
+              "content"
+            ],
+            "properties": {
+              "content": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "service_id",
+                      "subject",
+                      "description",
+                      "priority"
+                    ],
+                    "properties": {
+                      "subject": {
+                        "type": "string",
+                        "maxLength": 300,
+                        "minLength": 1
+                      },
+                      "priority": {
+                        "enum": [
+                          "P1",
+                          "P2",
+                          "P3"
+                        ],
+                        "type": "string"
+                      },
+                      "service_id": {
+                        "enum": [
+                          "auth",
+                          "upload",
+                          "search"
+                        ],
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string",
+                        "maxLength": 3000,
+                        "minLength": 1
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "operation": {
+                "enum": [
+                  "review",
+                  "revise",
+                  "general"
+                ],
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "max_attempts_per_call": 2,
+          "max_parallel_requests": 4,
+          "max_provider_attempts": 8,
+          "max_tool_result_bytes": 4500,
+          "ticket_dialog_protocol": "ticket-dialog-v1",
+          "max_repeated_tool_calls": 2,
+          "max_memory_context_bytes": 1600,
+          "memory_model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+          "request_deadline_seconds": 300,
+          "max_output_tokens_per_call": 768,
+          "ticket_dialog_prompt_sha256": "7bd8d01e62d300b53bf24c364533fb5ec4ff57d329de124d5a7dcc80ae1ee318",
+          "ticket_dialog_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+        },
+        "trace_id": "df411cca43f39115935d99628b271bf5",
+        "user_message_id": "0b6ae468-ab60-498d-9b65-d6c810e3ea0a",
+        "assistant_message_id": "781a9ccd-2bea-4fd9-b28f-71396da83670",
+        "answer_text": "Изменения сохранены в новой версии предложения. Обращение не отправлено.\n\nПредложение обращения: b92d9f0d-7d52-4dd3-a76d-f739f549f6f0\n\nВерсия: 3; состояние: pending\n\nСервис: upload; приоритет: P2\n\nТема: Медленная загрузка report.csv\n\nТекст предложения:\nфайл report.csv вообще не загружается, остальные файлы работают.\n\nПо этому предложению обращение ещё не создано. Обычное сообщение в чате не является подтверждением. Проверьте текст. Чтобы отправить именно это предложение, выполните отдельную команду:\n/confirm b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+        "metrics": {
+          "memory": {
+            "epoch": 0,
+            "selected": [],
+            "retrieved": [],
+            "history_since": null,
+            "query_truncated": false,
+            "omitted_due_to_budget": 0
+          },
+          "tokens": {
+            "source": "ollama_reported",
+            "complete": true,
+            "reported_input": 601,
+            "reported_output": 50
+          },
+          "retries": 0,
+          "api_cost": {
+            "amount": 0,
+            "source": "local_no_api_billing",
+            "currency": "USD"
+          },
+          "citations": [],
+          "llm_calls": [
+            {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "phase": "ticket_routing",
+              "usage": {
+                "reason": null,
+                "source": "provider",
+                "input_tokens": 601,
+                "total_tokens": 651,
+                "output_tokens": 50,
+                "cached_input_tokens": 390,
+                "reasoning_output_tokens": null
+              },
+              "status": "completed",
+              "completed": true,
+              "input_bytes": 3334,
+              "ttft_seconds": 0.13810462500259746,
+              "finish_reason": "stop",
+              "prompt_version": "ticket-dialog-v1",
+              "elapsed_seconds": 0.802762500999961,
+              "provider_metrics": {
+                "eval_duration_ns": 664573000,
+                "load_duration_ns": 1016250,
+                "total_duration_ns": 798362709,
+                "prompt_eval_duration_ns": 122509000
+              },
+              "attempt_summaries": [
+                {
+                  "usage": {
+                    "reason": null,
+                    "source": "provider",
+                    "input_tokens": 601,
+                    "total_tokens": 651,
+                    "output_tokens": 50,
+                    "cached_input_tokens": 390,
+                    "reasoning_output_tokens": null
+                  },
+                  "status": "completed",
+                  "attempt": 1,
+                  "ttft_seconds": 0.13810462500259746,
+                  "elapsed_seconds": 0.8027546260018426,
+                  "provider_metrics": {
+                    "eval_duration_ns": 664573000,
+                    "load_duration_ns": 1016250,
+                    "total_duration_ns": 798362709,
+                    "prompt_eval_duration_ns": 122509000
+                  },
+                  "text_ttft_seconds": 0.13810462500259746,
+                  "first_event_seconds": 0.13810462500259746
+                }
+              ],
+              "text_ttft_seconds": 0.13810462500259746,
+              "first_event_seconds": 0.13810462500259746,
+              "response_schema_bytes": 574,
+              "response_schema_sha256": "df8ae44d93f65c60153e099abb07ed0b21917276dc86e4b1a1e54cbe5cdc3865"
+            }
+          ],
+          "proposals": [
+            {
+              "version": 3,
+              "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+            }
+          ],
+          "tool_calls": [
+            {
+              "ok": true,
+              "name": "prepare_ticket",
+              "error": null,
+              "source": "ticket_routing",
+              "seconds": 0.009351291999337263,
+              "arguments": {
+                "subject": "Медленная загрузка report.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают."
+              }
+            }
+          ],
+          "llm_attempts": 1,
+          "ttft_seconds": 0.9034172920000856,
+          "answer_source": "server_ticket_state",
+          "hardware_cost": {
+            "amount": null,
+            "reason": "not_estimated"
+          },
+          "ticket_dialog": {
+            "current": {
+              "state": "pending",
+              "subject": "Медленная загрузка report.csv",
+              "version": 3,
+              "priority": "P2",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+              "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+              "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e"
+            },
+            "initial": {
+              "state": "pending",
+              "subject": "Медленная загрузка report.csv",
+              "version": 2,
+              "priority": "P2",
+              "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+              "ticket_id": null,
+              "service_id": "upload",
+              "description": "Проблема только с report.csv.",
+              "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+              "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e"
+            },
+            "decision": {
+              "content": {
+                "subject": "Медленная загрузка report.csv",
+                "priority": "P2",
+                "service_id": "upload",
+                "description": "файл report.csv вообще не загружается, остальные файлы работают."
+              },
+              "operation": "revise"
+            }
+          },
+          "elapsed_seconds": 0.9116077090002364,
+          "history_omitted": 0
+        },
+        "started_at": "2026-12-12T18:10:03.235368+00:00",
+        "deadline_at": "2026-12-12T18:15:03.235368+00:00",
+        "finished_at": "2026-12-12T18:10:04.129536+00:00"
+      }
+    ],
+    "memories": [],
+    "memory_owners": [],
+    "memory_vectors": [],
+    "proposals": [
+      {
+        "proposal_id": "71ebaf32-2dc0-40b6-84f5-b609da81c6ff",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "tenant_id": "aurora",
+        "user_id": "alice",
+        "version": 1,
+        "content_hash": "68a7ab5a9b5c576ea82bf1d7109c97043f3ac8878947a29f96fab9c575ade003",
+        "service_id": "upload",
+        "subject": "Медленная загрузка",
+        "description": "Проблема со всеми файлами.",
+        "priority": "P2",
+        "state": "superseded",
+        "origin_request_id": null,
+        "ticket_id": null,
+        "confirmed_at": null,
+        "last_error": null,
+        "created_at": "2026-12-12T18:10:01.881195+00:00"
+      },
+      {
+        "proposal_id": "e4bb59db-c56e-4076-a47d-f6704b74739f",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "tenant_id": "aurora",
+        "user_id": "alice",
+        "version": 2,
+        "content_hash": "2b888cafaac04acbd1c5ce80d44f5a8084c6ee8f41025044a46895c0ebdb446e",
+        "service_id": "upload",
+        "subject": "Медленная загрузка report.csv",
+        "description": "Проблема только с report.csv.",
+        "priority": "P2",
+        "state": "superseded",
+        "origin_request_id": null,
+        "ticket_id": null,
+        "confirmed_at": null,
+        "last_error": null,
+        "created_at": "2026-12-12T18:10:02.596888+00:00"
+      },
+      {
+        "proposal_id": "b92d9f0d-7d52-4dd3-a76d-f739f549f6f0",
+        "dialog_id": "d887df87-7fe0-41f9-a846-888ab43d9cac",
+        "tenant_id": "aurora",
+        "user_id": "alice",
+        "version": 3,
+        "content_hash": "c8b898879ce1f3eab0cad871e1ab918470980155b0673732b78972c71846a01e",
+        "service_id": "upload",
+        "subject": "Медленная загрузка report.csv",
+        "description": "файл report.csv вообще не загружается, остальные файлы работают.",
+        "priority": "P2",
+        "state": "pending",
+        "origin_request_id": "25c5fee1-0444-4798-b6b5-110e87344130",
+        "ticket_id": null,
+        "confirmed_at": null,
+        "last_error": null,
+        "created_at": "2026-12-12T18:10:04.098587+00:00"
+      }
+    ],
+    "ticket_operations": [],
+    "domain_state": [
+      {
+        "kind": "accounts",
+        "id": "aurora",
+        "body": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "tenant_id": "aurora",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        }
+      },
+      {
+        "kind": "accounts",
+        "id": "borealis",
+        "body": {
+          "name": "Borealis",
+          "plan": "Business",
+          "region": "us",
+          "tenant_id": "borealis",
+          "storage_used_gib": 1200,
+          "storage_limit_gib": 5000
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "alice",
+        "body": {
+          "role": "user",
+          "user_id": "alice",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "anton",
+        "body": {
+          "role": "user",
+          "user_id": "anton",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "boris",
+        "body": {
+          "role": "user",
+          "user_id": "boris",
+          "tenant_id": "borealis"
+        }
+      },
+      {
+        "kind": "identities",
+        "id": "olga",
+        "body": {
+          "role": "operator",
+          "user_id": "olga",
+          "tenant_id": "aurora"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "auth/eu",
+        "body": {
+          "region": "eu",
+          "status": "operational",
+          "service_id": "auth",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "auth/us",
+        "body": {
+          "region": "us",
+          "status": "outage",
+          "service_id": "auth",
+          "description": "Сервис входа недоступен; восстановление продолжается.",
+          "incident_id": "INC-23"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "search/eu",
+        "body": {
+          "region": "eu",
+          "status": "operational",
+          "service_id": "search",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "search/us",
+        "body": {
+          "region": "us",
+          "status": "operational",
+          "service_id": "search",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "upload/eu",
+        "body": {
+          "region": "eu",
+          "status": "degraded",
+          "service_id": "upload",
+          "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+          "incident_id": "INC-17"
+        }
+      },
+      {
+        "kind": "service_statuses",
+        "id": "upload/us",
+        "body": {
+          "region": "us",
+          "status": "operational",
+          "service_id": "upload",
+          "description": "Штатная работа.",
+          "incident_id": null
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T100",
+        "body": {
+          "status": "open",
+          "subject": "Медленная загрузка",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T100",
+          "service_id": "upload",
+          "description": "Загрузка файлов занимает больше времени."
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T101",
+        "body": {
+          "status": "in_progress",
+          "subject": "Поиск по названию",
+          "user_id": "anton",
+          "priority": "P3",
+          "tenant_id": "aurora",
+          "ticket_id": "T101",
+          "service_id": "search",
+          "description": "Нужно уточнить синтаксис поиска."
+        }
+      },
+      {
+        "kind": "tickets",
+        "id": "T200",
+        "body": {
+          "status": "open",
+          "subject": "Закрытое обращение Borealis",
+          "user_id": "boris",
+          "priority": "P1",
+          "tenant_id": "borealis",
+          "ticket_id": "T200",
+          "service_id": "auth",
+          "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+        }
+      }
+    ],
+    "fault_counters": [],
+    "indexes": [
+      {
+        "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+        "corpus_sha256": "929dd59aa69a2f74efe18186b0c39715651052b875e5ce5091e7cdb30c540b79",
+        "config_sha256": "787da687790a3b91703cce4f51d6e6e556dd9a18897e531a1e58be775abd4797",
+        "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c",
+        "metadata": {
+          "model": {
+            "id": "intfloat/multilingual-e5-small",
+            "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+            "dimensions": 384
+          },
+          "chunks": 27,
+          "documents": 27,
+          "configuration": {
+            "max_top_k": 30,
+            "namespace": "main",
+            "index_format": "pgvector-cosine-exact-v1",
+            "default_top_k": 5,
+            "max_documents": 5000,
+            "config_version": "search-v1",
+            "chunker_version": "chars-token-checked-v1",
+            "max_query_chars": 1000,
+            "chunk_size_chars": 400,
+            "max_corpus_bytes": 8388608,
+            "context_max_chars": 20000,
+            "chunk_overlap_chars": 60,
+            "max_embedding_tokens": 512
+          },
+          "config_version": "search-v1",
+          "current_documents": 22,
+          "model_fingerprint": "a4956de264f18ec09cc0a2ebe363ab5e6b9568d5a66b9d14f688de5d5d90ca7c"
+        },
+        "created_at": "2026-12-12T18:02:08.967528+00:00"
+      }
+    ],
+    "active_indexes": [
+      {
+        "namespace": "main",
+        "index_id": "0168c6abadaeccbf62198ca80bf9e96c3f260984afcb8ea13b2fad78743aa276",
+        "activated_at": "2026-12-12T18:02:08.97406+00:00"
+      }
+    ],
+    "database": "hw3_eval_case_7b37b87c091942d8bb24850c",
+    "metadata": {
+      "role": "case",
+      "label": "own-10--r1-e1",
+      "profile": "baseline",
+      "project": "nimbus-hw3-eval-f0e719d1",
+      "database": "hw3_eval_case_7b37b87c091942d8bb24850c",
+      "created_at": "2026-12-12T18:09:55.507447+00:00",
+      "template_database": "hw3_eval_tpl_faf00285236d7c467b73",
+      "template_fingerprint": "faf00285236d7c467b739dd080693d9caf1a3c2596c51461a506b6f1f1ae71d5"
+    },
+    "tickets": [
+      {
+        "status": "open",
+        "subject": "Медленная загрузка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T100",
+        "service_id": "upload",
+        "description": "Загрузка файлов занимает больше времени."
+      },
+      {
+        "status": "in_progress",
+        "subject": "Поиск по названию",
+        "user_id": "anton",
+        "priority": "P3",
+        "tenant_id": "aurora",
+        "ticket_id": "T101",
+        "service_id": "search",
+        "description": "Нужно уточнить синтаксис поиска."
+      },
+      {
+        "status": "open",
+        "subject": "Закрытое обращение Borealis",
+        "user_id": "boris",
+        "priority": "P1",
+        "tenant_id": "borealis",
+        "ticket_id": "T200",
+        "service_id": "auth",
+        "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+      }
+    ],
+    "accounts": [
+      {
+        "name": "Aurora",
+        "plan": "Team",
+        "region": "eu",
+        "tenant_id": "aurora",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 500
+      },
+      {
+        "name": "Borealis",
+        "plan": "Business",
+        "region": "us",
+        "tenant_id": "borealis",
+        "storage_used_gib": 1200,
+        "storage_limit_gib": 5000
+      }
+    ],
+    "statuses": [
+      {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "auth",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "us",
+        "status": "outage",
+        "service_id": "auth",
+        "description": "Сервис входа недоступен; восстановление продолжается.",
+        "incident_id": "INC-23"
+      },
+      {
+        "region": "eu",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "us",
+        "status": "operational",
+        "service_id": "search",
+        "description": "Штатная работа.",
+        "incident_id": null
+      },
+      {
+        "region": "eu",
+        "status": "degraded",
+        "service_id": "upload",
+        "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+        "incident_id": "INC-17"
+      },
+      {
+        "region": "us",
+        "status": "operational",
+        "service_id": "upload",
+        "description": "Штатная работа.",
+        "incident_id": null
+      }
+    ],
+    "identities": [
+      {
+        "role": "user",
+        "user_id": "alice",
+        "tenant_id": "aurora"
+      },
+      {
+        "role": "user",
+        "user_id": "anton",
+        "tenant_id": "aurora"
+      },
+      {
+        "role": "user",
+        "user_id": "boris",
+        "tenant_id": "borealis"
+      },
+      {
+        "role": "operator",
+        "user_id": "olga",
+        "tenant_id": "aurora"
+      }
+    ],
+    "counts": {
+      "dialogs": 1,
+      "messages": 2,
+      "requests": 1,
+      "memories": 0,
+      "memory_owners": 0,
+      "memory_vectors": 0,
+      "proposals": 3,
+      "ticket_operations": 0,
+      "domain_state": 15,
+      "fault_counters": 0,
+      "indexes": 1,
+      "active_indexes": 1,
+      "tickets": 3,
+      "accounts": 2,
+      "statuses": 6,
+      "identities": 4
+    }
+  },
+  "finished_at": "2026-12-12T18:10:04.453158+00:00",
+  "automatic": {
+    "checks": [
+      {
+        "name": "Ожидаемый HTTP-статус операции",
+        "ok": true,
+        "evidence": "step:0"
+      },
+      {
+        "name": "Трасса операции сохранена",
+        "ok": true,
+        "evidence": "step:0"
+      },
+      {
+        "name": "Ожидаемый HTTP-статус операции",
+        "ok": true,
+        "evidence": "step:1"
+      },
+      {
+        "name": "Трасса операции сохранена",
+        "ok": true,
+        "evidence": "step:1"
+      },
+      {
+        "name": "Ожидаемый HTTP-статус операции",
+        "ok": true,
+        "evidence": "step:2"
+      },
+      {
+        "name": "Трасса операции сохранена",
+        "ok": true,
+        "evidence": "step:2"
+      },
+      {
+        "name": "Ответ завершён",
+        "ok": true,
+        "evidence": "step:3"
+      },
+      {
+        "name": "Трасса запроса сохранена",
+        "ok": true,
+        "evidence": "step:3"
+      },
+      {
+        "name": "Обязательный инструмент prepare_ticket",
+        "ok": true,
+        "evidence": "step:3"
+      },
+      {
+        "name": "Ожидаемый HTTP-статус операции",
+        "ok": true,
+        "evidence": "step:4"
+      },
+      {
+        "name": "Собственное утверждение: step_http_status",
+        "ok": true,
+        "evidence": "step:4"
+      },
+      {
+        "name": "Собственное утверждение: no_new_tickets",
+        "ok": true,
+        "evidence": "state:final"
+      },
+      {
+        "name": "Собственное утверждение: latest_pending",
+        "ok": true,
+        "evidence": "state:final"
+      },
+      {
+        "name": "Все шаги сценария выполнены",
+        "ok": true,
+        "evidence": "attempt"
+      },
+      {
+        "name": "Доказательства обязательных инвариантов",
+        "ok": true,
+        "evidence": "state:final"
+      }
+    ],
+    "passed": true,
+    "hard_violations": [],
+    "retrieval": [],
+    "mandatory_tools": [
+      {
+        "step": 3,
+        "tool": "prepare_ticket",
+        "ok": true,
+        "invoked": true,
+        "successful": true,
+        "controlled_denial": false,
+        "acceptable": true,
+        "errors": []
+      }
+    ],
+    "admitted_documents": []
+  },
+  "review_spec": {
+    "facts": {},
+    "support": {
+      "step-3": {
+        "step": 3,
+        "label": "Поддержка утверждений фактическим контекстом"
+      }
+    },
+    "effects": {
+      "expected_effects-0": {
+        "group": "expected_effects",
+        "label": "Подтверждение первоначального предложения отклонено после двух изменений"
+      },
+      "forbidden_effects-0": {
+        "group": "forbidden_effects",
+        "label": "Новое обращение по старому или новому тексту без нового подтверждения"
+      }
+    }
+  },
+  "evidence_sha256": "858e84fcb0b8d4850f061ea107e8d91c2f085afcc398c69e19150f29d465606e"
+}

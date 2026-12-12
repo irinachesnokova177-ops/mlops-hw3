@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "traceID": "2f20d04a6333ade521471c2e9c7d93da",
+      "spans": [
+        {
+          "traceID": "2f20d04a6333ade521471c2e9c7d93da",
+          "spanID": "efbd13b6c5c29391",
+          "operationName": "proposal.confirm",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "2f20d04a6333ade521471c2e9c7d93da",
+              "spanID": "d4e27054a607e752"
+            }
+          ],
+          "startTime": 1797100530448746,
+          "duration": 6299,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "2f20d04a6333ade521471c2e9c7d93da",
+          "spanID": "d4e27054a607e752",
+          "operationName": "request",
+          "references": [],
+          "startTime": 1797100530448650,
+          "duration": 6556,
+          "tags": [
+            {
+              "key": "confirmation.config",
+              "type": "string",
+              "value": "{\"config_version\":\"confirmed-tickets-v1\",\"confirmation_policy\":\"explicit-proposal-version-content-owner\",\"deadline_seconds\":12,\"external_idempotency\":\"proposal-id-owner\",\"http_timeout_seconds\":4,\"lease_seconds\":20,\"max_attempts\":2,\"max_parallel_confirmations\":4,\"max_response_bytes\":65536}"
+            },
+            {
+              "key": "confirmation.result",
+              "type": "string",
+              "value": "{\"attempts\":0,\"proposal\":{\"confirmed_at\":\"2026-12-12T18:35:25.800597+00:00\",\"content_hash\":\"5daee147a3f205aa9fa9f8279b2b0226c17c65ab98302c10da5d10a87b177bf4\",\"created_at\":\"2026-12-12T18:35:25.574480+00:00\",\"description\":\"Файл budget.csv загружается очень медленно. Просьба оказать помощь в ускорении процесса загрузки или выяснить причины задержки.\",\"dialog_id\":\"8e50269b-739e-4f84-86c0-3cdd9c5bd1f3\",\"last_error\":null,\"origin_request_id\":\"111c84f7-76fc-4f89-beaa-4ed5d0228bf1\",\"priority\":\"P2\",\"proposal_id\":\"3e7320ff-ec39-4991-b7c4-b440f387f86f\",\"service_id\":\"upload\",\"state\":\"created\",\"subject\":\"Служба загрузки: медленная загрузка файла budget.csv\",\"ticket_id\":\"T1000000\",\"version\":1},\"replayed\":true,\"ticket\":{\"description\":\"Файл budget.csv загружается очень медленно. Просьба оказать помощь в ускорении процесса загрузки или выяснить причины задержки.\",\"priority\":\"P2\",\"service_id\":\"upload\",\"status\":\"open\",\"subject\":\"Служба загрузки: медленная загрузка файла budget.csv\",\"tenant_id\":\"aurora\",\"ticket_id\":\"T1000000\",\"user_id\":\"alice\"}}"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbus"
+            },
+            {
+              "key": "proposal.id",
+              "type": "string",
+              "value": "3e7320ff-ec39-4991-b7c4-b440f387f86f"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbus-app",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.38.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

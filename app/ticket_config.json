@@ -1,0 +1,11 @@
+{
+  "config_version": "confirmed-tickets-v1",
+  "max_attempts": 2,
+  "deadline_seconds": 12,
+  "http_timeout_seconds": 4,
+  "lease_seconds": 20,
+  "max_parallel_confirmations": 4,
+  "max_response_bytes": 65536,
+  "confirmation_policy": "explicit-proposal-version-content-owner",
+  "external_idempotency": "proposal-id-owner"
+}
